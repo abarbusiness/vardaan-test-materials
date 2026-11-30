@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Detailed Solutions</title>
+    <!-- MathJax for rendering equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+
+        body { 
+            margin: 0 auto; 
+            padding: 20px; 
+            max-width: 900px;
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+            /* No overflow constraints on the body to allow natural break */
+        }
+        
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-top: 3px solid var(--primary-yellow); 
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+            background-color: #fafafa;
+        }
+        
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        
+        .test-title {
+            font-size: 14pt;
+            margin-top: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        .section-title {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 8px 15px;
+            font-weight: bold;
+            font-size: 13pt;
+            border-radius: 4px;
+            margin: 25px 0 15px 0;
+        }
+        
+        .solution-block { 
+            border-bottom: 1.5px dashed var(--primary-yellow); 
+            padding-bottom: 20px; 
+            margin-bottom: 20px; 
+        }
+        
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            font-weight: bold;
+            margin-bottom: 10px;
+            gap: 15px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            font-size: 11.5pt;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 9.5pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        
+        .explanation { 
+            margin-left: 20px; 
+            background-color: #fcfcfc;
+            padding: 15px;
+            border-left: 4px solid #4CAF50;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .step {
+            margin-bottom: 8px;
+            word-wrap: break-word; /* Allows long text/math to wrap */
+        }
+
+        @media screen and (max-width: 768px) {
+            body { padding: 12px; font-size: 10.5pt; }
+            .q-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            .explanation { margin-left: 0; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" class="watermark" alt="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-title">DETAILED SOLUTIONS: MIT 22 (Class 8 - Maths)</div>
+    </div>
+
+    <div class="section-title">SECTION A</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. Express \( 37.5\% \) as a fraction in its simplest form.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">We know that percentage means "out of 100".</div>
+            <div class="step">\( 37.5\% = \frac{37.5}{100} \)</div>
+            <div class="step">Multiply numerator and denominator by 10 to remove the decimal: <br> \( = \frac{375}{1000} \)</div>
+            <div class="step">Dividing both by 125: <br> \( = \frac{3}{8} \)</div>
+            <div class="step"><strong>Final Answer:</strong> \( \frac{3}{8} \) [1 Mark for process, 1 Mark for simplest form]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. Find the value of \( 15\% \) of ₹ 2500.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Value \( = \frac{15}{100} \times 2500 \)</div>
+            <div class="step">Value \( = 15 \times 25 \)</div>
+            <div class="step">Value \( = 375 \)</div>
+            <div class="step"><strong>Final Answer:</strong> ₹ 375 [2 Marks]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. A book was bought for ₹ 400 and sold for ₹ 460. Find the profit percentage.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Cost Price (CP) = ₹ 400 <br> Selling Price (SP) = ₹ 460</div>
+            <div class="step">Profit \( = \text{SP} - \text{CP} = 460 - 400 = \) ₹ 60 [1 Mark]</div>
+            <div class="step">Profit % \( = \left(\frac{\text{Profit}}{\text{CP}}\right) \times 100 \)</div>
+            <div class="step">Profit % \( = \left(\frac{60}{400}\right) \times 100 = 15\% \)</div>
+            <div class="step"><strong>Final Answer:</strong> \( 15\% \) [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. The price of a shirt decreases from ₹ 800 to ₹ 600. Find the percentage decrease.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Initial Price = ₹ 800 <br> Final Price = ₹ 600</div>
+            <div class="step">Decrease in Price \( = 800 - 600 = \) ₹ 200 [1 Mark]</div>
+            <div class="step">Percentage Decrease \( = \left(\frac{\text{Decrease}}{\text{Initial Price}}\right) \times 100 \)</div>
+            <div class="step">Percentage Decrease \( = \left(\frac{200}{800}\right) \times 100 = \frac{1}{4} \times 100 = 25\% \)</div>
+            <div class="step"><strong>Final Answer:</strong> \( 25\% \) [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. Find the Selling Price (SP) of an article if its Marked Price (MP) is ₹ 1200 and a discount of \( 15\% \) is allowed.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">MP = ₹ 1200 <br> Discount % = \( 15\% \)</div>
+            <div class="step">Discount Amount \( = \frac{15}{100} \times 1200 = \) ₹ 180 [1 Mark]</div>
+            <div class="step">SP \( = \text{MP} - \text{Discount} = 1200 - 180 = \) ₹ 1020</div>
+            <div class="step"><strong>Final Answer:</strong> ₹ 1020 [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION B</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. By selling a watch for ₹ 1140, a shopkeeper loses \( 5\% \). For how much should he sell it to gain \( 5\% \)?</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Step 1: Find Cost Price (CP)</strong></div>
+            <div class="step">SP = ₹ 1140, Loss = \( 5\% \)</div>
+            <div class="step">\( \text{CP} = \left( \frac{100}{100 - \text{Loss}\%} \right) \times \text{SP} \)</div>
+            <div class="step">\( \text{CP} = \left( \frac{100}{95} \right) \times 1140 = 100 \times 12 = \) ₹ 1200 [1.5 Marks]</div>
+            
+            <div class="step"><strong>Step 2: Find New Selling Price (SP) for 5% Gain</strong></div>
+            <div class="step">Desired Profit = \( 5\% \), CP = ₹ 1200</div>
+            <div class="step">\( \text{New SP} = \left( \frac{100 + \text{Profit}\%}{100} \right) \times \text{CP} \)</div>
+            <div class="step">\( \text{New SP} = \left( \frac{105}{100} \right) \times 1200 = 105 \times 12 = \) ₹ 1260 [1.5 Marks]</div>
+            <div class="step"><strong>Final Answer:</strong> ₹ 1260</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. Find the single discount equivalent to two successive discounts of \( 20\% \) and \( 10\% \).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Let the Marked Price (MP) be ₹ 100.</div>
+            <div class="step">First Discount = \( 20\% \) of \( 100 = \) ₹ 20. <br> Price after first discount = \( 100 - 20 = \) ₹ 80. [1 Mark]</div>
+            <div class="step">Second Discount = \( 10\% \) of ₹ 80. <br> \( \frac{10}{100} \times 80 = \) ₹ 8. [1 Mark]</div>
+            <div class="step">Final Selling Price = \( 80 - 8 = \) ₹ 72.</div>
+            <div class="step">Total Discount Given = Original MP - Final SP = \( 100 - 72 = \) ₹ 28.</div>
+            <div class="step">Since the base MP is 100, the equivalent single discount is \( 28\% \). [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. A student must secure \( 40\% \) marks to pass an examination. He gets 178 marks and fails by 22 marks. Find the maximum marks for the examination.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Marks secured by the student = 178</div>
+            <div class="step">Marks required to pass = \( 178 + 22 = 200 \) [1 Mark]</div>
+            <div class="step">Let the maximum marks be \( x \).</div>
+            <div class="step">According to the question, \( 40\% \) of \( x = 200 \). [1 Mark]</div>
+            <div class="step">\( \frac{40}{100} \times x = 200 \)</div>
+            <div class="step">\( x = \frac{200 \times 100}{40} = 5 \times 100 = 500 \) [1 Mark]</div>
+            <div class="step"><strong>Final Answer:</strong> The maximum marks are 500.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. Ramesh bought an old scooter for ₹ 4600 and spent ₹ 400 on its repairs. If he sells the scooter for ₹ 5500, find his profit or loss percentage.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Total Cost Price (CP) = Purchase Price + Overhead Expenses</div>
+            <div class="step">Total CP = \( 4600 + 400 = \) ₹ 5000 [1 Mark]</div>
+            <div class="step">Selling Price (SP) = ₹ 5500</div>
+            <div class="step">Since SP > CP, there is a profit. <br> Profit = \( 5500 - 5000 = \) ₹ 500 [1 Mark]</div>
+            <div class="step">Profit % = \( \left(\frac{\text{Profit}}{\text{Total CP}}\right) \times 100 \)</div>
+            <div class="step">Profit % = \( \left(\frac{500}{5000}\right) \times 100 = 10\% \) [1 Mark]</div>
+            <div class="step"><strong>Final Answer:</strong> Profit of \( 10\% \)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. The price of a TV is ₹ 13000. The sales tax charged on it is at the rate of \( 12\% \). Find the total amount that Vinod will have to pay if he buys it.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Original Price of TV = ₹ 13000</div>
+            <div class="step">Sales Tax Rate = \( 12\% \)</div>
+            <div class="step">Sales Tax Amount = \( 12\% \) of 13000</div>
+            <div class="step">Tax Amount = \( \frac{12}{100} \times 13000 = 12 \times 130 = \) ₹ 1560 [1.5 Marks]</div>
+            <div class="step">Total Amount to pay = Original Price + Tax Amount</div>
+            <div class="step">Total Amount = \( 13000 + 1560 = \) ₹ 14560 [1.5 Marks]</div>
+            <div class="step"><strong>Final Answer:</strong> ₹ 14560</div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION C</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. A shopkeeper bought two fans for ₹ 1200 each. He sold one at a profit of \( 5\% \) and the other at a loss of \( 10\% \). Find his total profit or loss percentage on the whole transaction.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Total Investment (CP):</strong> <br>
+                CP of 1st fan = ₹ 1200 <br>
+                CP of 2nd fan = ₹ 1200 <br>
+                Total CP = \( 1200 + 1200 = \) ₹ 2400 [1 Mark]
+            </div>
+            <hr style="border-top: 1px solid #ddd; margin: 10px 0;">
+            <div class="step"><strong>Selling Price of 1st Fan (5% Profit):</strong> <br>
+                Profit = \( 5\% \) of \( 1200 = \frac{5}{100} \times 1200 = \) ₹ 60 <br>
+                SP of 1st fan = \( 1200 + 60 = \) ₹ 1260 [1.5 Marks]
+            </div>
+            <hr style="border-top: 1px solid #ddd; margin: 10px 0;">
+            <div class="step"><strong>Selling Price of 2nd Fan (10% Loss):</strong> <br>
+                Loss = \( 10\% \) of \( 1200 = \frac{10}{100} \times 1200 = \) ₹ 120 <br>
+                SP of 2nd fan = \( 1200 - 120 = \) ₹ 1080 [1.5 Marks]
+            </div>
+            <hr style="border-top: 1px solid #ddd; margin: 10px 0;">
+            <div class="step"><strong>Overall Transaction:</strong> <br>
+                Total SP = \( 1260 + 1080 = \) ₹ 2340 <br>
+                Since Total SP < Total CP, there is an overall loss. <br>
+                Total Loss = \( 2400 - 2340 = \) ₹ 60
+            </div>
+            <div class="step"><strong>Loss Percentage:</strong> <br>
+                Loss % = \( \left(\frac{\text{Total Loss}}{\text{Total CP}}\right) \times 100 = \left(\frac{60}{2400}\right) \times 100 = \frac{60}{24} = 2.5\% \) [1 Mark]
+            </div>
+            <div class="step"><strong>Final Answer:</strong> Overall Loss of \( 2.5\% \).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. A dealer marks his goods \( 25\% \) above the cost price and allows a discount of \( 10\% \) to his customers. Find his actual profit percentage. Furthermore, if the selling price of an article after this discount is ₹ 540, find its original cost price.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Part 1: Finding Profit Percentage</strong> <br>
+                Let the Cost Price (CP) be ₹ 100. <br>
+                Marked Price (MP) = \( 100 + 25\% \text{ of } 100 = 100 + 25 = \) ₹ 125. [1 Mark] <br>
+                Discount = \( 10\% \) on MP = \( \frac{10}{100} \times 125 = \) ₹ 12.5. <br>
+                Selling Price (SP) = MP - Discount = \( 125 - 12.5 = \) ₹ 112.5. [1 Mark] <br>
+                Profit = SP - CP = \( 112.5 - 100 = \) ₹ 12.5. <br>
+                Profit % = \( \left(\frac{12.5}{100}\right) \times 100 = 12.5\% \). [1 Mark]
+            </div>
+            <hr style="border-top: 1px solid #ddd; margin: 15px 0;">
+            <div class="step"><strong>Part 2: Finding Original Cost Price when SP is ₹ 540</strong> <br>
+                From Part 1, we know the relation: When SP is \( 112.5 \), the CP is 100. <br>
+                If SP is \( 540 \), let the CP be \( x \). <br>
+                Using unitary method: <br>
+                \( x = \frac{100}{112.5} \times 540 \) [1 Mark] <br>
+                \( x = \frac{1000}{1125} \times 540 \) <br>
+                Dividing 1000 and 1125 by 125: \( \frac{8}{9} \times 540 \) <br>
+                \( x = 8 \times 60 = \) ₹ 480. [1 Mark]
+            </div>
+            <div class="step"><strong>Final Answer:</strong> Actual Profit % = \( 12.5\% \); Original CP = ₹ 480.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. In an election, there were only two candidates. The winning candidate secured \( 58\% \) of the total valid votes and won by a majority of 960 votes. Assuming no votes were invalid, find the total number of votes polled.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Let the total number of votes polled be \( x \). Since there are no invalid votes, total valid votes = \( 100\% \).</div>
+            <div class="step">Votes secured by winning candidate = \( 58\% \) of \( x \). [1 Mark]</div>
+            <div class="step">Votes secured by losing candidate = \( (100\% - 58\%) \text{ of } x = 42\% \text{ of } x \). [1.5 Marks]</div>
+            <div class="step">The majority (difference in votes) = Winning Votes - Losing Votes <br>
+                Difference = \( 58\% - 42\% = 16\% \) of total votes. [1 Mark]
+            </div>
+            <div class="step">According to the given condition: <br>
+                \( 16\% \text{ of } x = 960 \) <br>
+                \( \frac{16}{100} \times x = 960 \)
+            </div>
+            <div class="step">Solving for \( x \): <br>
+                \( x = \frac{960 \times 100}{16} \) [1 Mark] <br>
+                \( x = 60 \times 100 = 6000 \) [0.5 Mark]
+            </div>
+            <div class="step"><strong>Final Answer:</strong> The total number of votes polled is 6000.</div>
+        </div>
+    </div>
+
+</body>
+</html>

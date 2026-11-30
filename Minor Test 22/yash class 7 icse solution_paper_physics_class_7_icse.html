@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering equations and symbols -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0 0 5px 0; 
+            letter-spacing: 1px; 
+        }
+        .doc-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .solution-block {
+            border-bottom: 1.5px dashed var(--primary-yellow);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            gap: 15px;
+        }
+        .question-text {
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1a1a1a;
+        }
+        .marks-badge {
+            background-color: #fff8e1;
+            border: 1px solid var(--primary-yellow);
+            color: #d84315;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-content {
+            margin-left: 20px;
+            padding: 12px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4caf50;
+            border-radius: 0 4px 4px 0;
+        }
+        .step {
+            margin-bottom: 8px;
+        }
+        .final-answer {
+            color: #2e7d32;
+            font-weight: bold;
+            margin-top: 8px;
+            display: inline-block;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f1f1;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .institute-name { font-size: 18pt; }
+            .solution-content { margin-left: 0; }
+            .question-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            .MathJax_Display {
+                overflow-x: auto;
+                overflow-y: hidden;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: MIT 22 (Class 7 ICSE - Physics: Sound)</div>
+    </div>
+
+    <!-- Section A Solutions -->
+    <h3 style="text-decoration: underline; color: #444;">SECTION A</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">1. How is sound produced? Give one example of a vibrating body producing sound.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Production of sound:</strong> Sound is produced by the rapid back and forth motion (vibrations) of an object. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Example:</strong> A plucked rubber band, a ringing school bell, or vocal cords vibrating when speaking. (Any one valid example) <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">2. Can sound travel through a vacuum? State the reason for your answer.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>No</strong>, sound cannot travel through a vacuum. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Reason:</strong> Sound is a mechanical wave that requires a material medium (solid, liquid, or gas) for its propagation because it travels by transferring energy from one particle to the next. A vacuum has no particles. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">3. Define 'frequency' of an oscillation. What is its SI unit?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Frequency:</strong> The number of oscillations (or vibrations) completed by an object in one second is called its frequency. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>SI Unit:</strong> The SI unit of frequency is <strong>Hertz (Hz)</strong>. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">4. State two differences between musical sound and noise.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <table>
+                <tr>
+                    <th>Musical Sound</th>
+                    <th>Noise</th>
+                </tr>
+                <tr>
+                    <td>1. It has a pleasing effect on the ears.</td>
+                    <td>1. It has a jarring and unpleasant effect on the ears.</td>
+                </tr>
+                <tr>
+                    <td>2. Produced by regular, periodic vibrations.</td>
+                    <td>2. Produced by irregular, non-periodic vibrations.</td>
+                </tr>
+            </table>
+            <div class="step"><span class="final-answer">(1 Mark for each difference = 2 Marks)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">5. A simple pendulum makes 40 oscillations in 20 seconds. Calculate its frequency and time period.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Number of oscillations = 40</div>
+            <div class="step">Time taken = 20 s</div>
+            <div class="step"><strong>Frequency (\( f \)):</strong> \( f = \frac{\text{Number of oscillations}}{\text{Time taken}} = \frac{40}{20} = 2 \text{ Hz} \) <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Time Period (\( T \)):</strong> \( T = \frac{1}{f} = \frac{1}{2} = 0.5 \text{ seconds} \) <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <!-- Section B Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION B</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">6. Explain why we see lightning before we hear the thunder during a thunderstorm, even though both occur simultaneously.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">During a thunderstorm, lightning (light) and thunder (sound) are produced at the same time and place. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">However, the <strong>speed of light is exceptionally fast</strong> (\( 3 \times 10^8 \text{ m/s} \)), whereas the <strong>speed of sound is relatively very slow</strong> (approx \( 340 \text{ m/s} \) in air). <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">Because light travels much faster than sound, the light from the lightning reaches our eyes almost instantly, while the sound of thunder takes some time to reach our ears. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">7. How does the pitch of a sound depend on its frequency? Give one example each of a high pitch sound and a low pitch sound.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Dependence:</strong> The pitch of a sound is directly proportional to its frequency. A higher frequency produces a high-pitched (shrill) sound, while a lower frequency produces a low-pitched (flat/hoarse) sound. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>High pitch example:</strong> The buzzing of a mosquito, a whistle, or a woman's voice. (Any one) <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Low pitch example:</strong> The roar of a lion, beating a drum, or a man's voice. (Any one) <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">8. Name three types of musical instruments and explain briefly how sound is produced in each.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">1. <strong>Stringed Instruments:</strong> Sound is produced by plucking or bowing stretched strings, which causes them to vibrate (e.g., Guitar, Violin, Sitar). <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">2. <strong>Wind Instruments:</strong> Sound is produced by vibrating a column of air inside a hollow tube (e.g., Flute, Trumpet). <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">3. <strong>Percussion Instruments:</strong> Sound is produced by striking a stretched skin or membrane, causing it to vibrate (e.g., Tabla, Drum). <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">9. What is an echo? State the minimum distance required between the observer and the reflecting surface to hear a distinct echo in air.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Echo:</strong> An echo is the repetition of sound heard after the sound is reflected from a hard surface (like a mountain, tall building, etc.). <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Minimum Distance:</strong> To hear a distinct echo, the original sound and the reflected sound must reach the ear with a time interval of at least 0.1 seconds. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">Based on the speed of sound in air (approx \( 340 \text{ m/s} \)), the minimum distance required between the observer and the obstacle is approximately <strong>\( 17 \text{ meters} \)</strong>. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">10. Arrange the speed of sound in the following media in ascending order: Water, Iron, Air. Give a scientific reason for this particular order.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Ascending Order:</strong> Air < Water < Iron. (Gas < Liquid < Solid) <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Reason:</strong> Sound propagates by passing vibrations from molecule to molecule. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">In solids (Iron), molecules are packed very tightly, so vibrations transfer quickly. In liquids (Water), molecules are further apart, so transfer is slower. In gases (Air), molecules are furthest apart, making the transfer of vibrations the slowest. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <!-- Section C Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION C</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">11. (a) Define amplitude of a wave. (b) How is loudness related to amplitude? (c) If amplitude is doubled, how does loudness change? (d) Quality of sound.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Amplitude:</strong> The maximum displacement of a vibrating particle from its mean (rest) position is called its amplitude. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>(b) Loudness and Amplitude:</strong> The loudness of sound depends on the amplitude of the vibration. Larger amplitude produces a louder sound, and smaller amplitude produces a feeble sound. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>(c) If amplitude is doubled:</strong> Loudness is directly proportional to the <em>square</em> of the amplitude (\( L \propto A^2 \)). </div>
+            <div class="step">Therefore, if the amplitude is doubled (\( 2A \)), the loudness increases by a factor of \( (2)^2 = 4 \). The sound becomes <strong>4 times louder</strong>. <span class="final-answer">(2 Marks)</span></div>
+            <div class="step"><strong>(d) Quality (Timber):</strong> Quality depends on the waveform (or the combination of frequencies/overtones present in the sound). <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">12. Describe the 'bell jar experiment' to prove that sound requires a material medium for its propagation.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Apparatus required:</strong> An electric bell, an airtight glass bell jar, a vacuum pump, and a power source. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Procedure:</strong></div>
+            <div class="step">1. Suspend the electric bell inside the airtight bell jar. Connect the bell jar to a vacuum pump. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">2. Turn on the electric circuit. The bell's hammer strikes the gong, and the ringing sound is clearly heard because there is air inside the jar. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">3. Now, turn on the vacuum pump to gradually remove the air from the bell jar. As the air is pumped out, the sound of the bell becomes fainter and fainter, even though the hammer is still seen striking the gong. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>Conclusion:</strong> When the jar is completely evacuated (a vacuum is created), no sound is heard. This proves that sound cannot travel through a vacuum and strictly requires a material medium (like air) for its propagation. <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">13. (a) Audible range? (b) Ultrasonic and infrasonic sounds? (c) Echo numerical.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Audible Range:</strong> The normal human ear can hear sounds with frequencies between <strong>\( 20 \text{ Hz} \) and \( 20,000 \text{ Hz} \)</strong>. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>(b) Infrasonic & Ultrasonic:</strong> </div>
+            <div class="step">Sounds with frequencies below \( 20 \text{ Hz} \) are called <strong>infrasonic</strong> sounds. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">Sounds with frequencies above \( 20,000 \text{ Hz} \) are called <strong>ultrasonic</strong> sounds. <span class="final-answer">(1 Mark)</span></div>
+            <div class="step"><strong>(c) Echo calculation:</strong></div>
+            <div class="step">Time taken to hear echo (\( t \)) = \( 4 \text{ s} \)</div>
+            <div class="step">Speed of sound (\( v \)) = \( 340 \text{ m/s} \)</div>
+            <div class="step">In an echo, sound travels to the cliff and back. So, total distance traveled = \( 2 \times d \).</div>
+            <div class="step">\( \text{Speed } (v) = \frac{\text{Total Distance } (2d)}{\text{Time } (t)} \Rightarrow d = \frac{v \times t}{2} \) <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">\( d = \frac{340 \times 4}{2} = \frac{1360}{2} = \mathbf{680 \text{ meters}} \). <span class="final-answer">(1 Mark)</span></div>
+        </div>
+    </div>
+
+</body>
+</html>

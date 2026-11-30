@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering equations and symbols -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0 0 5px 0; 
+            letter-spacing: 1px; 
+        }
+        .doc-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .solution-block {
+            border-bottom: 1.5px dashed var(--primary-yellow);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            gap: 15px;
+        }
+        .question-text {
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1a1a1a;
+        }
+        .marks-badge {
+            background-color: #fff8e1;
+            border: 1px solid var(--primary-yellow);
+            color: #d84315;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-content {
+            margin-left: 20px;
+            padding: 12px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4caf50;
+            border-radius: 0 4px 4px 0;
+        }
+        .step {
+            margin-bottom: 8px;
+        }
+        .final-answer {
+            color: #2e7d32;
+            font-weight: bold;
+            margin-top: 8px;
+            display: inline-block;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .institute-name { font-size: 18pt; }
+            .solution-content { margin-left: 0; }
+            .question-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            .MathJax_Display {
+                overflow-x: auto;
+                overflow-y: hidden;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: MIT 22 (Class 7 CBSE - Math: Exponents & Triangles)</div>
+    </div>
+
+    <!-- Section A Solutions -->
+    <h3 style="text-decoration: underline; color: #444;">SECTION A</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">1. Evaluate \( 3^0 \times 4^0 \times 5^0 \) and express \( 729 \) as a power of \( 3 \).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">We know that \( a^0 = 1 \) for any non-zero rational number \( a \).</div>
+            <div class="step">So, \( 3^0 \times 4^0 \times 5^0 = 1 \times 1 \times 1 = 1 \). <span class="final-answer">(1 Mark)</span></div>
+            <div class="step">For \( 729 \): Prime factorization of \( 729 \) is \( 3 \times 3 \times 3 \times 3 \times 3 \times 3 \).</div>
+            <div class="step">Therefore, <span class="final-answer">\( 729 = 3^6 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">2. Find the value of \( x \) if the angles of a triangle are \( x^\circ \), \( 2x^\circ \), and \( 90^\circ \).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">By the Angle Sum Property of a triangle, the sum of all interior angles is \( 180^\circ \).</div>
+            <div class="step">\( x + 2x + 90^\circ = 180^\circ \) (1 Mark)</div>
+            <div class="step">\( 3x = 180^\circ - 90^\circ \Rightarrow 3x = 90^\circ \)</div>
+            <div class="step"><span class="final-answer">\( x = 30^\circ \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">3. Simplify and write the answer in exponential form: \( (2^3 \times 2^4) \div 2^5 \).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Using the law \( a^m \times a^n = a^{m+n} \):</div>
+            <div class="step">\( 2^3 \times 2^4 = 2^{3+4} = 2^7 \) (1 Mark)</div>
+            <div class="step">Now, using the law \( a^m \div a^n = a^{m-n} \):</div>
+            <div class="step">\( 2^7 \div 2^5 = 2^{7-5} \)</div>
+            <div class="step"><span class="final-answer">\( = 2^2 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">4. Is it possible to have a triangle with sides measuring \( 3 \text{ cm} \), \( 4 \text{ cm} \), and \( 8 \text{ cm} \)? Give a mathematical reason.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Property: The sum of the lengths of any two sides of a triangle must be strictly greater than the third side.</div>
+            <div class="step">Here, let's check the two smallest sides: \( 3 \text{ cm} + 4 \text{ cm} = 7 \text{ cm} \). (1 Mark)</div>
+            <div class="step">Since \( 7 \text{ cm} \) is NOT greater than the third side (\( 8 \text{ cm} \)),</div>
+            <div class="step"><span class="final-answer">No, such a triangle is not possible. (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">5. Write the number \( 3456000 \) in standard form.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Standard form is written as \( k \times 10^n \), where \( 1 \le k < 10 \).</div>
+            <div class="step">We move the decimal point 6 places to the left.</div>
+            <div class="step"><span class="final-answer">\( 3456000 = 3.456 \times 10^6 \) (2 Marks)</span></div>
+        </div>
+    </div>
+
+    <!-- Section B Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION B</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">6. Simplify using laws of exponents: \( \displaystyle \frac{2^5 \times 3^4 \times 4}{3^2 \times 32} \)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">First, express all numbers as powers of prime bases:</div>
+            <div class="step">\( 4 = 2^2 \) and \( 32 = 2^5 \) (1 Mark)</div>
+            <div class="step">Substitute these into the expression:</div>
+            <div class="step">\( \displaystyle \frac{2^5 \times 3^4 \times 2^2}{3^2 \times 2^5} \)</div>
+            <div class="step">Group the bases: \( \displaystyle \frac{2^{5+2} \times 3^4}{2^5 \times 3^2} = \frac{2^7 \times 3^4}{2^5 \times 3^2} \) (1 Mark)</div>
+            <div class="step">Apply quotient law (\( a^m / a^n = a^{m-n} \)):</div>
+            <div class="step">\( = 2^{7-5} \times 3^{4-2} = 2^2 \times 3^2 \)</div>
+            <div class="step"><span class="final-answer">\( = 4 \times 9 = 36 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">7. An exterior angle of a triangle measures \( 110^\circ \), and one of its interior opposite angles is \( 40^\circ \). Find the measure of the other two angles.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Property:</strong> Exterior Angle = Sum of Interior Opposite Angles.</div>
+            <div class="step">Let the unknown interior opposite angle be \( y \).</div>
+            <div class="step">\( 110^\circ = 40^\circ + y \) (1 Mark)</div>
+            <div class="step">\( y = 110^\circ - 40^\circ = 70^\circ \) (1 Mark)</div>
+            <div class="step">Let the third angle (adjacent to the exterior angle) be \( z \). By linear pair:</div>
+            <div class="step">\( z + 110^\circ = 180^\circ \Rightarrow z = 70^\circ \)</div>
+            <div class="step"><span class="final-answer">The other two angles are \( 70^\circ \) and \( 70^\circ \). (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">8. A \( 15 \text{ m} \) long ladder is placed against a wall to reach a window \( 12 \text{ m} \) high. Find the distance of the foot of the ladder from the wall.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">The wall, the ground, and the ladder form a right-angled triangle.</div>
+            <div class="step">Let the distance of the foot of the ladder from the wall be \( a \).</div>
+            <div class="step">Hypotenuse (ladder) \( = 15 \text{ m} \), Perpendicular (wall) \( = 12 \text{ m} \).</div>
+            <div class="step">By Pythagoras Theorem: \( \text{Base}^2 + \text{Perpendicular}^2 = \text{Hypotenuse}^2 \) (1 Mark)</div>
+            <div class="step">\( a^2 + 12^2 = 15^2 \)</div>
+            <div class="step">\( a^2 + 144 = 225 \) (1 Mark)</div>
+            <div class="step">\( a^2 = 225 - 144 = 81 \)</div>
+            <div class="step">\( a = \sqrt{81} = 9 \text{ m} \)</div>
+            <div class="step"><span class="final-answer">The distance is \( 9 \text{ m} \). (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">9. Compare \( 2.7 \times 10^{12} \) and \( 1.5 \times 10^{8} \). Also, expand \( 104278 \) using exponents.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Comparison:</strong> Compare the exponents of 10.</div>
+            <div class="step">Since \( 12 > 8 \), the number with \( 10^{12} \) is significantly larger.</div>
+            <div class="step"><span class="final-answer">\( 2.7 \times 10^{12} > 1.5 \times 10^{8} \) (1 Mark)</span></div>
+            <div class="step"><strong>Expansion:</strong> Place values are based on powers of 10.</div>
+            <div class="step">\( 104278 = 1 \times 100000 + 0 \times 10000 + 4 \times 1000 + 2 \times 100 + 7 \times 10 + 8 \times 1 \) (1 Mark)</div>
+            <div class="step"><span class="final-answer">\( = 1 \times 10^5 + 0 \times 10^4 + 4 \times 10^3 + 2 \times 10^2 + 7 \times 10^1 + 8 \times 10^0 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">10. In \( \triangle PQR \), \( PQ = PR \) and \( \angle Q = 50^\circ \). Find \( \angle P \) and \( \angle R \).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Since \( PQ = PR \), \( \triangle PQR \) is an isosceles triangle.</div>
+            <div class="step">Angles opposite to equal sides are equal. Therefore, \( \angle R = \angle Q \). (1 Mark)</div>
+            <div class="step"><span class="final-answer">\( \angle R = 50^\circ \) (1 Mark)</span></div>
+            <div class="step">By the Angle Sum Property: \( \angle P + \angle Q + \angle R = 180^\circ \)</div>
+            <div class="step">\( \angle P + 50^\circ + 50^\circ = 180^\circ \)</div>
+            <div class="step">\( \angle P + 100^\circ = 180^\circ \Rightarrow \angle P = 80^\circ \)</div>
+            <div class="step"><span class="final-answer">\( \angle P = 80^\circ \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <!-- Section C Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION C</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">11. (a) Simplify: \( \displaystyle \frac{25 \times 5^2 \times t^8}{10^3 \times t^4} \) <br> (b) Find \( m \) so that \( (-3)^{m+1} \times (-3)^5 = (-3)^7 \).</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Part (a) [3 Marks]:</strong></div>
+            <div class="step">Convert composite numbers to prime bases: \( 25 = 5^2 \) and \( 10 = 2 \times 5 \), so \( 10^3 = 2^3 \times 5^3 \). (1 Mark)</div>
+            <div class="step">Substitute: \( \displaystyle \frac{5^2 \times 5^2 \times t^8}{(2^3 \times 5^3) \times t^4} = \frac{5^{2+2} \times t^8}{2^3 \times 5^3 \times t^4} = \frac{5^4 \times t^8}{2^3 \times 5^3 \times t^4} \) (1 Mark)</div>
+            <div class="step">Apply quotient law: \( \displaystyle \frac{5^{4-3} \times t^{8-4}}{2^3} = \frac{5^1 \times t^4}{8} \)</div>
+            <div class="step"><span class="final-answer">\( = \frac{5t^4}{8} \) (1 Mark)</span></div>
+            <div class="step"><strong>Part (b) [2 Marks]:</strong></div>
+            <div class="step">Base is same, apply product law: \( (-3)^{(m+1) + 5} = (-3)^7 \)</div>
+            <div class="step">\( (-3)^{m+6} = (-3)^7 \) (1 Mark)</div>
+            <div class="step">Equating exponents: \( m + 6 = 7 \Rightarrow m = 7 - 6 \)</div>
+            <div class="step"><span class="final-answer">\( m = 1 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">12. A tree is broken by the wind at a height of \( 5 \text{ m} \) from the ground. Its top touches the ground at a distance of \( 12 \text{ m} \) from the base. Calculate the original height.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Let the unbroken part of the tree be the perpendicular \( (P = 5 \text{ m}) \).</div>
+            <div class="step">Let the distance from base to where top touches ground be the base \( (B = 12 \text{ m}) \).</div>
+            <div class="step">The broken part forms the hypotenuse \( (H) \) of a right-angled triangle. (1 Mark)</div>
+            <div class="step">By Pythagoras Theorem: \( H^2 = P^2 + B^2 \)</div>
+            <div class="step">\( H^2 = 5^2 + 12^2 = 25 + 144 = 169 \) (2 Marks)</div>
+            <div class="step">\( H = \sqrt{169} = 13 \text{ m} \) (1 Mark)</div>
+            <div class="step">The original height of the tree = Unbroken part + Broken part</div>
+            <div class="step">\( \text{Original Height} = P + H = 5 \text{ m} + 13 \text{ m} \)</div>
+            <div class="step"><span class="final-answer">\( \text{Original Height} = 18 \text{ m} \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">13. (a) In right \( \triangle ABC \), \( \angle B = 90^\circ \), \( AB = 6 \text{ cm} \), \( BC = 8 \text{ cm} \). Find \( AC \). (b) Can a triangle have two right angles? Give reason.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Part (a) [3 Marks]:</strong></div>
+            <div class="step">By Pythagoras Theorem in right-angled \( \triangle ABC \):</div>
+            <div class="step">\( AC^2 = AB^2 + BC^2 \) (1 Mark)</div>
+            <div class="step">\( AC^2 = 6^2 + 8^2 = 36 + 64 = 100 \) (1 Mark)</div>
+            <div class="step">\( AC = \sqrt{100} = 10 \text{ cm} \)</div>
+            <div class="step"><span class="final-answer">\( AC = 10 \text{ cm} \) (1 Mark)</span></div>
+            <div class="step"><strong>Part (b) [2 Marks]:</strong></div>
+            <div class="step">If a triangle had two right angles (\( 90^\circ \) each), the sum of just those two angles would be \( 90^\circ + 90^\circ = 180^\circ \). (1 Mark)</div>
+            <div class="step">By the Angle Sum Property, the sum of all three angles must be exactly \( 180^\circ \). This would leave \( 0^\circ \) for the third angle, which is impossible for a closed polygon.</div>
+            <div class="step"><span class="final-answer">No, a triangle cannot have two right angles. (1 Mark)</span></div>
+        </div>
+    </div>
+
+</body>
+</html>

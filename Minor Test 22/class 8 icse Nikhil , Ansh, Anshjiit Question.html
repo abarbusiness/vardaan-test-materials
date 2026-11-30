@@ -1,0 +1,144 @@
+<!-- question_paper.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Rapid MCQ Test</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            color: var(--text-main); 
+            margin: 0 auto; 
+            padding: 20px;
+            max-width: 210mm;
+            position: relative;
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none;
+        }
+        .header { 
+            text-align: center; 
+            border-top: 3px solid var(--primary-yellow); 
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+            margin-bottom: 25px; 
+        }
+        .institute-name { 
+            margin: 0; 
+            font-size: 22pt; 
+            font-weight: bold; 
+            letter-spacing: 1px;
+        }
+        .test-name { 
+            font-size: 14pt; 
+            font-weight: bold; 
+            margin-top: 8px; 
+        }
+        .exam-details { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-top: 15px; 
+            font-weight: bold; 
+            font-size: 11pt; 
+        }
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 13pt;
+            margin: 20px 0;
+            text-decoration: underline;
+            text-decoration-color: var(--primary-yellow);
+            text-decoration-thickness: 2px;
+        }
+        .mcq-container { 
+            column-count: 2; 
+            column-gap: 40px; 
+            column-rule: 1.5px solid var(--primary-yellow); 
+        }
+        .question-block { 
+            break-inside: avoid; 
+            margin-bottom: 18px; 
+        }
+        .q-text {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .options-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 4px 10px; 
+            padding-left: 25px; 
+            margin-top: 8px; 
+        }
+        .option-item {
+            display: flex;
+            align-items: flex-start;
+        }
+        .footer { 
+            margin-top: 40px; 
+            text-align: center; 
+            font-size: 10pt; 
+            font-weight: bold; 
+            border-top: 1px solid #ccc; 
+            padding-top: 10px; 
+            color: #555; 
+        }
+        @media print { 
+            body { width: 100%; margin: 0; padding: 0; -webkit-print-color-adjust: exact; } 
+        }
+        @media (max-width: 768px) {
+            .mcq-container { column-count: 1; column-rule: none; }
+            .options-grid { grid-template-columns: 1fr; }
+            .exam-details { flex-direction: column; align-items: center; gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST 22 - RAPID MCQ TEST</div>
+        <div class="exam-details">
+            <span>Class: 8 ICSE</span>
+            <span>Subjects: Physics & Mathematics</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION A: PHYSICS - LIGHT (10 × 2 = 20 Marks)</div>
+    
+    <div class="mcq-container">
+        <!-- Q1 -->
+        <div class="question-block">
+            <div class="q-text">1. A ray of light passing through the center of curvature of a concave mirror reflects back along the same path. This is because the ray strikes the mirror:</div>
+            <div class="options-grid">
+                <div class="option-item">(a) Parallel to the principal axis</div>
+                <div class="option-item">(b) Normally (at 90 degrees)</div>
+                <div class="option-item">(c) At an angle of 45 degrees</div>
+                <div class="option-item">(d) Through the focus</div>
+            </div>
+        </div>
+        <!-- Q2 -->
+        <div class="question-block">
+            <div class="q-text">2. Which of the following mirrors is always used as a rear-view mirror in vehicles to get a wider field of view?</div>
+            <div class="options-grid">
+                <div class="option-item">(a) Plane mirror</div>
+                <div class="option-item">(b) Concave mirror</div>

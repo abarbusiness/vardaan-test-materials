@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Question Paper</title>
+    <!-- MathJax for rendering any scientific or mathematical equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: "Times New Roman", Times, serif; 
+            font-size: 12pt; 
+            line-height: 1.5; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 80%; 
+            opacity: 0.08; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 20px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding-bottom: 10px; 
+            padding-top: 10px;
+        }
+        .institute-name { 
+            font-size: 24pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        .test-name { 
+            font-size: 14pt; 
+            font-weight: bold; 
+            margin-top: 5px; 
+            text-decoration: underline; 
+        }
+        .exam-details { 
+            display: flex; 
+            justify-content: space-between; 
+            flex-wrap: wrap;
+            margin-top: 15px; 
+            font-weight: bold; 
+            font-size: 11pt; 
+            border-top: 1px solid #000; 
+            border-bottom: 1px solid #000; 
+            padding: 8px 0; 
+            gap: 10px;
+        }
+        .instructions { 
+            margin-top: 10px; 
+            font-size: 10pt; 
+            font-style: italic; 
+            text-align: left;
+        }
+        .instructions ul { 
+            margin: 5px 0; 
+            padding-left: 20px; 
+        }
+        .section-header { 
+            text-align: center; 
+            font-weight: bold; 
+            margin-top: 25px; 
+            margin-bottom: 15px; 
+            text-decoration: underline; 
+            font-size: 13pt; 
+        }
+        .marks-info { 
+            font-size: 10pt; 
+            font-weight: normal; 
+            font-style: italic; 
+            display: block; 
+            margin-top: 2px; 
+        }
+        .question-container { 
+            margin-bottom: 15px; 
+            display: flex; 
+            page-break-inside: avoid;
+        }
+        .q-num { 
+            font-weight: bold; 
+            width: 30px; 
+            flex-shrink: 0; 
+        }
+        .q-content { 
+            flex-grow: 1; 
+        }
+        .sub-question { 
+            margin-left: 15px; 
+            margin-top: 5px; 
+        }
+        .footer { 
+            margin-top: 40px; 
+            text-align: center; 
+            font-size: 10pt; 
+            font-weight: bold; 
+            border-top: 1px solid #ccc; 
+            padding-top: 10px; 
+            color: #555; 
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; font-size: 11pt; }
+            .institute-name { font-size: 18pt; }
+            .exam-details { flex-direction: column; text-align: left; }
+            .q-num { width: 25px; }
+            .watermark { width: 90%; }
+            /* MathJax responsive overflow */
+            .MathJax_Display {
+                overflow-x: auto;
+                overflow-y: hidden;
+            }
+        }
+        @media print { 
+            body { width: 100%; margin: 0; padding: 0; -webkit-print-color-adjust: exact; } 
+            .watermark { opacity: 0.1; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MIT 22</div>
+        <div class="exam-details">
+            <span>Class: 6 ICSE</span>
+            <span>Subject: Mathematics - Sets</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The paper is divided into three sections: A, B, and C.</li>
+                <li>Write your answers neatly and show necessary working.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A -->
+    <div class="section-header">SECTION A (10 Marks)<span class="marks-info">(Attempt all questions - 2 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">1.</div>
+        <div class="q-content">Define a 'Set' in mathematics. Give one example of a well-defined collection.</div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">2.</div>
+        <div class="q-content">Write the set \( A = \{ \text{vowels in the English alphabet} \} \) in tabular (roster) form and find its cardinal number \( n(A) \).</div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">3.</div>
+        <div class="q-content">Identify whether the following are finite or infinite sets:<br>
+        (a) Set of all natural numbers.<br>
+        (b) Set of days in a week.</div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">4.</div>
+        <div class="q-content">Insert the correct symbol \( \in \) (belongs to) or \( \notin \) (does not belong to) in the blanks. Given \( B = \{2, 4, 6, 8, 10\} \):<br>
+        (a) \( 4 \) _____ \( B \)<br>
+        (b) \( 5 \) _____ \( B \)</div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">5.</div>
+        <div class="q-content">Write the following set in set-builder form:<br>
+        \( C = \{2, 4, 6, 8, 10, \dots\} \)</div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section-header">SECTION B (15 Marks)<span class="marks-info">(Short Answer Type - 3 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">6.</div>
+        <div class="q-content">
+            Given \( P = \{x \mid x \text{ is an integer and } -3 < x \le 2\} \). Write set \( P \) in roster form and find its cardinal number \( n(P) \).
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">7.</div>
+        <div class="q-content">
+            Classify the following sets as empty set, singleton set, or finite set:<br>
+            (a) \( A = \{x \mid x \text{ is an even prime number}\} \)<br>
+            (b) \( B = \{\text{Months of a year containing 32 days}\} \)<br>
+            (c) \( C = \{\text{Factors of 12}\} \)
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">8.</div>
+        <div class="q-content">
+            Write the following sets in Descriptive form:<br>
+            (a) \( X = \{a, e, i, o, u\} \)<br>
+            (b) \( Y = \{1, 3, 5, 7, 9\} \)<br>
+            (c) \( Z = \{\text{Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday}\} \)
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">9.</div>
+        <div class="q-content">
+            Write the set \( D = \{x \mid x \text{ is a multiple of 5 and } x < 30\} \) in roster form. Is 15 an element of set \( D \)? Justify.
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">10.</div>
+        <div class="q-content">
+            Are the sets \( A = \{1, 2, 3, 4\} \) and \( B = \{4, 3, 2, 1\} \) equal? Give a valid reason for your answer.
+        </div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section-header">SECTION C (15 Marks)<span class="marks-info">(Long Answer Type - 5 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">11.</div>
+        <div class="q-content">
+            Let the Universal set \( U = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\} \). Let \( A \) be the set of even numbers from \( U \), and \( B \) be the set of prime numbers from \( U \).<br>
+            (a) Write sets \( A \) and \( B \) in roster form.<br>
+            (b) List the elements that belong to both set \( A \) and set \( B \).<br>
+            (c) Find the cardinal numbers \( n(A) \) and \( n(B) \).
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">12.</div>
+        <div class="q-content">
+            State whether the following collections form a set or not. Give reasons for your answers.<br>
+            (a) The collection of the 5 most difficult topics in Mathematics.<br>
+            (b) The collection of all prime numbers less than 20.<br>
+            (c) The collection of all intelligent students in your class.<br>
+            (d) The collection of all vowels in the word "MATHEMATICS".
+        </div>
+    </div>
+    
+    <div class="question-container">
+        <div class="q-num">13.</div>
+        <div class="q-content">
+            Let \( M = \{x \mid x \text{ is a letter in the word 'TRIGONOMETRY'}\} \).<br>
+            (a) Write set \( M \) in tabular (roster) form. (Remember the rule for writing elements).<br>
+            (b) Find the cardinal number of set \( M \).<br>
+            (c) Write down any two English alphabets that do not belong to set \( M \).
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

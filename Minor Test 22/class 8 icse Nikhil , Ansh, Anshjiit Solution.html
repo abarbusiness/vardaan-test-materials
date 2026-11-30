@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Detailed Solutions</title>
+    <!-- MathJax for rendering equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+
+        body { 
+            margin: 0 auto; 
+            padding: 20px; 
+            max-width: 900px;
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-top: 3px solid var(--primary-yellow); 
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+            background-color: #fafafa;
+        }
+        
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        
+        .test-title {
+            font-size: 14pt;
+            margin-top: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        .section-title {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 8px 15px;
+            font-weight: bold;
+            font-size: 13pt;
+            border-radius: 4px;
+            margin: 25px 0 15px 0;
+        }
+        
+        .solution-block { 
+            border-bottom: 1.5px dashed var(--primary-yellow); 
+            padding-bottom: 20px; 
+            margin-bottom: 20px; 
+        }
+        
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            font-weight: bold;
+            margin-bottom: 10px;
+            gap: 15px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            font-size: 11.5pt;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 9.5pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        
+        .explanation { 
+            margin-left: 20px; 
+            background-color: #fcfcfc;
+            padding: 15px;
+            border-left: 4px solid #4CAF50;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .step {
+            margin-bottom: 8px;
+        }
+
+        .math-scroll {
+            overflow-x: auto;
+            max-width: 100%;
+            padding: 5px 0;
+        }
+
+        /* Drawing representation styling */
+        .diagram-box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+            background-color: #fff;
+            margin: 10px 0;
+            font-style: italic;
+            color: #555;
+        }
+
+        table.diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        
+        table.diff-table th, table.diff-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        table.diff-table th {
+            background-color: #f2f2f2;
+        }
+
+        @media screen and (max-width: 768px) {
+            body { padding: 12px; font-size: 10.5pt; }
+            .q-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            .explanation { margin-left: 0; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" class="watermark" alt="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-title">DETAILED SOLUTIONS: MIT 22 (Class 8 - Physics & Maths)</div>
+    </div>
+
+    <div class="section-title">SECTION A</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. Define the refraction of light. State the primary cause of refraction.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Refraction:</strong> The phenomenon of bending of light from its straight-line path when it passes obliquely from one transparent medium to another is called refraction of light. [1 Mark]</div>
+            <div class="step"><strong>Cause:</strong> The primary cause of refraction is the change in the speed of light when it goes from one transparent medium to another. [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. Find the product using a suitable algebraic identity: \(\left(2ab + \frac{3}{2}\right)\left(2ab - \frac{3}{2}\right)\)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">We use the identity: \( (x + y)(x - y) = x^2 - y^2 \)</div>
+            <div class="step">Here, \( x = 2ab \) and \( y = \frac{3}{2} \)</div>
+            <div class="step math-scroll">
+                \( = (2ab)^2 - \left(\frac{3}{2}\right)^2 \) <br>
+                \( = 4a^2b^2 - \frac{9}{4} \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> \( 4a^2b^2 - \frac{9}{4} \)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. What is meant by the term 'dispersion of light'? Name the band of seven colours obtained.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Dispersion:</strong> The phenomenon of splitting of white light into its constituent seven colours when passed through a transparent medium like a glass prism is called dispersion. [1 Mark]</div>
+            <div class="step"><strong>Band of Colours (Spectrum):</strong> The band of seven colours is called a spectrum. The colours in order are VIBGYOR (Violet, Indigo, Blue, Green, Yellow, Orange, Red). [1 Mark]</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. Evaluate using a special product identity: \( 52 \times 48 \)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">We can rewrite the numbers as: \( (50 + 2) \times (50 - 2) \)</div>
+            <div class="step">Using the identity: \( (a + b)(a - b) = a^2 - b^2 \)</div>
+            <div class="step math-scroll">
+                \( = (50)^2 - (2)^2 \) <br>
+                \( = 2500 - 4 \) <br>
+                \( = 2496 \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> 2496</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. Expand using a suitable identity: \( (x + 7)(x + 3) \)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Using the identity: \( (x + a)(x + b) = x^2 + (a + b)x + ab \)</div>
+            <div class="step">Here, \( a = 7 \) and \( b = 3 \)</div>
+            <div class="step math-scroll">
+                \( = x^2 + (7 + 3)x + (7 \times 3) \) <br>
+                \( = x^2 + 10x + 21 \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> \( x^2 + 10x + 21 \)</div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION B</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. Draw a neat, labelled ray diagram showing refraction through a rectangular glass slab.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="diagram-box">
+                [Student should draw a rectangular block ABCD representing the glass slab. A ray entering obliquely (Incident ray) bends towards the normal inside the glass (Refracted ray), and then bends away from the normal as it exits into the air (Emergent ray). The emergent ray must be parallel to the initial incident ray's direction. Labels required: Incident Ray, Refracted Ray, Emergent Ray, Angle of incidence (i), Angle of refraction (r), Angle of emergence (e), and Normal.]
+            </div>
+            <div class="step"><em>Marking Scheme:</em> Correct ray path (1 mark), Correct direction/arrows (1 mark), Proper labelling (1 mark).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. Simplify: \(\left(x + \frac{1}{x}\right) \left(x - \frac{1}{x}\right) \left(x^2 + \frac{1}{x^2}\right)\)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">First, multiply the first two brackets using the identity \( (a+b)(a-b) = a^2 - b^2 \):</div>
+            <div class="step math-scroll">
+                \( \left(x + \frac{1}{x}\right) \left(x - \frac{1}{x}\right) = x^2 - \left(\frac{1}{x}\right)^2 = x^2 - \frac{1}{x^2} \)
+            </div>
+            <div class="step">Now, multiply this result with the third bracket:</div>
+            <div class="step math-scroll">
+                \( \left(x^2 - \frac{1}{x^2}\right) \left(x^2 + \frac{1}{x^2}\right) \)
+            </div>
+            <div class="step">Apply the same identity \( (a-b)(a+b) = a^2 - b^2 \) again, where \( a = x^2 \) and \( b = \frac{1}{x^2} \):</div>
+            <div class="step math-scroll">
+                \( = (x^2)^2 - \left(\frac{1}{x^2}\right)^2 \) <br>
+                \( = x^4 - \frac{1}{x^4} \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> \( x^4 - \frac{1}{x^4} \)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. Define refractive index. Calculate RI of glass if speed of light in vacuum is \(3 \times 10^8\) m/s and in glass is \(2 \times 10^8\) m/s.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>Definition:</strong> The refractive index of a medium is defined as the ratio of the speed of light in vacuum (or air) to the speed of light in that medium. [1 Mark]</div>
+            <div class="step"><strong>Formula:</strong> \( \mu = \frac{\text{Speed of light in vacuum (c)}}{\text{Speed of light in medium (v)}} \)</div>
+            <div class="step math-scroll">
+                <strong>Calculation:</strong> <br>
+                \( \mu = \frac{3 \times 10^8 \text{ m/s}}{2 \times 10^8 \text{ m/s}} \) <br>
+                \( \mu = \frac{3}{2} = 1.5 \) [2 Marks]
+            </div>
+            <div class="step"><strong>Final Answer:</strong> The refractive index of glass is 1.5. (Note: Refractive index has no unit).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. Find the product: \((8x - 3ab)(8x + ab)\)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Using the identity: \( (y + p)(y + q) = y^2 + (p + q)y + pq \)</div>
+            <div class="step">Here, \( y = 8x \), \( p = -3ab \), and \( q = ab \)</div>
+            <div class="step math-scroll">
+                \( = (8x)^2 + (-3ab + ab)(8x) + (-3ab)(ab) \) <br>
+                \( = 64x^2 + (-2ab)(8x) - 3a^2b^2 \) <br>
+                \( = 64x^2 - 16abx - 3a^2b^2 \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> \( 64x^2 - 16abx - 3a^2b^2 \)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. Evaluate: \( 403 \times 397 \)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step">Rewrite the numbers as: \( (400 + 3) \times (400 - 3) \)</div>
+            <div class="step">Using the identity: \( (a + b)(a - b) = a^2 - b^2 \)</div>
+            <div class="step math-scroll">
+                \( = (400)^2 - (3)^2 \) <br>
+                \( = 160000 - 9 \) <br>
+                \( = 159991 \)
+            </div>
+            <div class="step"><strong>Final Answer:</strong> 159991</div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION C</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. (a) Differentiate between real and virtual image. (b) Characteristics of plane mirror image.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>(a) Differences (3 Marks):</strong>
+                <table class="diff-table">
+                    <tr>
+                        <th>Real Image</th>
+                        <th>Virtual Image</th>
+                    </tr>
+                    <tr>
+                        <td>1. Formed by actual intersection of reflected/refracted rays.</td>
+                        <td>1. Formed when rays appear to intersect when produced backwards.</td>
+                    </tr>
+                    <tr>
+                        <td>2. It can be obtained on a screen.</td>
+                        <td>2. It cannot be obtained on a screen.</td>
+                    </tr>
+                    <tr>
+                        <td>3. It is always inverted.</td>
+                        <td>3. It is always erect.</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="step"><strong>(b) Characteristics of Plane Mirror Image (2 Marks):</strong><br>
+                1. The image is virtual and erect.<br>
+                2. The size of the image is equal to the size of the object.<br>
+                (Other acceptable answers: Laterally inverted, formed at the same distance behind the mirror as the object is in front of it).
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. (a) Simplify: \((2a^2 + 3b^2)(5a^2 - 6b^2)\) <br> (b) Product: \((3l - 0.2)(3l - 0.3)\)</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>(a) Using Distributive Law (3 Marks):</strong></div>
+            <div class="step math-scroll">
+                \( = 2a^2(5a^2 - 6b^2) + 3b^2(5a^2 - 6b^2) \) <br>
+                \( = (10a^4 - 12a^2b^2) + (15a^2b^2 - 18b^4) \) <br>
+                Group like terms: <br>
+                \( = 10a^4 + (-12a^2b^2 + 15a^2b^2) - 18b^4 \) <br>
+                \( = 10a^4 + 3a^2b^2 - 18b^4 \)
+            </div>
+            
+            <hr style="border-top: 1px solid #ddd; margin: 15px 0;">
+            
+            <div class="step"><strong>(b) Using Special Product (2 Marks):</strong></div>
+            <div class="step math-scroll">
+                Identity: \( (x + a)(x + b) = x^2 + (a+b)x + ab \) <br>
+                Here \( x = 3l \), \( a = -0.2 \), \( b = -0.3 \) <br>
+                \( = (3l)^2 + (-0.2 - 0.3)(3l) + (-0.2)(-0.3) \) <br>
+                \( = 9l^2 + (-0.5)(3l) + 0.06 \) <br>
+                \( = 9l^2 - 1.5l + 0.06 \)
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) What is a spherical mirror? Name types. (b) Define Pole, Centre of Curvature, Principal axis.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="explanation">
+            <div class="step"><strong>(a) Spherical Mirror (2 Marks):</strong> <br>
+                A mirror whose reflecting surface is a part of a hollow sphere of glass is known as a spherical mirror. <br>
+                The two types are: (i) Concave mirror (ii) Convex mirror.
+            </div>
+            <div class="step"><strong>(b) Definitions (3 Marks):</strong> <br>
+                <strong>(i) Pole (P):</strong> The geometric center of the reflecting surface of a spherical mirror is called its pole. <br>
+                <strong>(ii) Centre of Curvature (C):</strong> It is the center of the hollow glass sphere of which the mirror is a part. <br>
+                <strong>(iii) Principal Axis:</strong> The straight line passing through the pole and the centre of curvature of the spherical mirror is called the principal axis.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

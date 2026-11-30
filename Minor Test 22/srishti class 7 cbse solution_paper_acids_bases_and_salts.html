@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering equations and symbols -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0 0 5px 0; 
+            letter-spacing: 1px; 
+        }
+        .doc-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .solution-block {
+            border-bottom: 1.5px dashed var(--primary-yellow);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            gap: 15px;
+        }
+        .question-text {
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1a1a1a;
+        }
+        .marks-badge {
+            background-color: #fff8e1;
+            border: 1px solid var(--primary-yellow);
+            color: #d84315;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-content {
+            margin-left: 20px;
+            padding: 12px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4caf50;
+            border-radius: 0 4px 4px 0;
+        }
+        .step {
+            margin-bottom: 8px;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .institute-name { font-size: 18pt; }
+            .solution-content { margin-left: 0; }
+            .question-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            
+            /* Responsive table for question 6 */
+            table { font-size: 10pt; }
+            th, td { padding: 3px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: Minor Test 22 (Class 7 - Acids, Bases and Salts)</div>
+    </div>
+
+    <!-- Section A Solutions -->
+    <h3 style="text-decoration: underline; color: #444;">SECTION A</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">1. Define indicators. Give one example of a naturally occurring indicator.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (1 Mark):</strong> Special types of substances used to test whether a substance is acidic or basic by changing their colour are known as indicators.</div>
+            <div class="step"><strong>Example (1 Mark):</strong> Turmeric / Litmus / China rose petals (Any one valid natural indicator).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">2. State the effect of an acidic solution on (i) blue litmus paper and (ii) red litmus paper.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(i) Blue litmus (1 Mark):</strong> An acidic solution turns blue litmus paper <strong>red</strong>.</div>
+            <div class="step"><strong>(ii) Red litmus (1 Mark):</strong> There is <strong>no color change</strong> on red litmus paper (it remains red).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">3. Name the acid naturally present in: (i) Lemon juice, (ii) Curd.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(i) Lemon juice (1 Mark):</strong> Citric acid</div>
+            <div class="step"><strong>(ii) Curd (1 Mark):</strong> Lactic acid</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">4. What are neutral substances? Give one example of a neutral substance.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (1 Mark):</strong> The substances which are neither acidic nor basic in nature are called neutral substances. They do not change the colour of indicators.</div>
+            <div class="step"><strong>Example (1 Mark):</strong> Distilled water / Sugar solution / Common salt solution.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">5. Why is calamine solution applied on the skin when an ant bites? Give a scientific reason.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Reason (2 Marks):</strong> The sting of an ant contains <strong>formic acid</strong>, which causes irritation on the skin. Calamine solution contains zinc carbonate, which is <strong>basic</strong> in nature. It <strong>neutralizes</strong> the effect of the acidic sting and provides relief.</div>
+        </div>
+    </div>
+
+    <!-- Section B Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION B</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">6. Differentiate between acids and bases on the basis of their taste, touch, and effect on litmus paper.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <table style="width:100%; border-collapse: collapse; margin-top: 10px;" border="1">
+                <tr style="background-color: #eee;">
+                    <th style="padding: 5px;">Property</th>
+                    <th style="padding: 5px;">Acids</th>
+                    <th style="padding: 5px;">Bases</th>
+                </tr>
+                <tr>
+                    <td style="padding: 5px; font-weight: bold;">Taste</td>
+                    <td style="padding: 5px;">Sour in taste.</td>
+                    <td style="padding: 5px;">Bitter in taste.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 5px; font-weight: bold;">Touch</td>
+                    <td style="padding: 5px;">Not soapy to touch.</td>
+                    <td style="padding: 5px;">Soapy or slippery to touch.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 5px; font-weight: bold;">Litmus Test</td>
+                    <td style="padding: 5px;">Turns blue litmus red.</td>
+                    <td style="padding: 5px;">Turns red litmus blue.</td>
+                </tr>
+            </table>
+            <div class="step" style="margin-top: 5px; font-size: 0.9em;"><em>(1 mark for each correct row)</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">7. What is a neutralization reaction? Write a general word equation to represent this reaction.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (2 Marks):</strong> The reaction between an acid and a base is known as a neutralization reaction. In this process, both the acidic and basic natures are destroyed, and salt and water are produced with the evolution of heat.</div>
+            <div class="step"><strong>Word Equation (1 Mark):</strong> <br> Acid + Base \(\rightarrow\) Salt + Water (Heat is evolved)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">8. Describe how turmeric can be used as an indicator to test whether a given solution is basic or not. What color change is observed?</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Procedure (2 Marks):</strong> Make a paste of turmeric powder with water and apply it on blotting paper/filter paper to make turmeric paper strips. Put a drop of the given solution on the yellow turmeric paper strip.</div>
+            <div class="step"><strong>Observation (1 Mark):</strong> If the yellow turmeric paper turns <strong>red</strong>, it indicates that the given solution is <strong>basic</strong> in nature. (If it remains yellow, it is acidic or neutral).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">9. Factory waste is often treated with basic substances before discharging it into water bodies. Explain the reason behind this practice.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Explanation (3 Marks):</strong> The wastes of many factories contain strong <strong>acids</strong>. If they are allowed to flow directly into the water bodies (like rivers or lakes), the acids will kill fish and other aquatic organisms. To prevent this, factory wastes are treated with <strong>basic substances</strong> to <strong>neutralize</strong> the harmful acids before disposal.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">10. Phenolphthalein is added to a transparent solution, and it turns pink. What is the nature of the solution? What will happen to the color if a few drops of dilute hydrochloric acid are added to this pink solution?</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Nature of solution (1.5 Marks):</strong> Phenolphthalein turns pink in a <strong>basic</strong> (alkaline) medium. Therefore, the original solution is basic in nature.</div>
+            <div class="step"><strong>Effect of adding acid (1.5 Marks):</strong> When dilute hydrochloric acid (an acid) is added to the pink basic solution, a neutralization reaction occurs. The solution will eventually turn <strong>colorless</strong> again because the acid neutralizes the base, making the medium acidic or neutral, where phenolphthalein is colorless.</div>
+        </div>
+    </div>
+
+    <!-- Section C Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION C</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">11. (a) Explain how soil is treated if it is (i) too acidic, and (ii) too basic. (b) Name the base found in 'Milk of Magnesia' and state its common use.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Soil Treatment (3 Marks):</strong> 
+                <br><em>(i) Too Acidic (1.5 Marks):</em> If the soil is too acidic, it is treated with bases like <strong>quicklime</strong> (calcium oxide) or <strong>slaked lime</strong> (calcium hydroxide) to neutralize the excess acid.
+                <br><em>(ii) Too Basic (1.5 Marks):</em> If the soil is too basic, <strong>organic matter (compost)</strong> is added to it. Organic matter releases acids which neutralize the basic nature of the soil.
+            </div>
+            <div class="step"><strong>(b) Milk of Magnesia (2 Marks):</strong> 
+                <br><em>Base (1 Mark):</em> <strong>Magnesium hydroxide</strong>.
+                <br><em>Use (1 Mark):</em> It is used as an <strong>antacid</strong> to relieve indigestion caused by excess acid in the stomach by neutralizing it.
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">12. (a) A shopkeeper has three unlabeled soft drink bottles (acidic, basic, neutral). He has only turmeric paper. Explain how he will identify them. (b) Name the acid present in Tamarind and the base present in common Soap.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Identification Process (3 Marks):</strong> 
+                <br>1. First, he will test all three drinks with the turmeric paper. The drink that turns the yellow turmeric paper <strong>red</strong> is the <strong>basic</strong> drink (1 Mark).
+                <br>2. Now, he will mix a few drops of this identified basic drink with the other two drinks in separate containers, and test them again with turmeric paper.
+                <br>3. The drink which, when mixed with the basic drink, neutralizes it (meaning the mixture does NOT turn turmeric red anymore) is the <strong>acidic</strong> drink (1 Mark).
+                <br>4. The remaining drink, which does not neutralize the base (mixture still turns turmeric red), is the <strong>neutral</strong> drink (1 Mark).
+            </div>
+            <div class="step"><strong>(b) Acid and Base Names (2 Marks):</strong> 
+                <br><em>Tamarind (1 Mark):</em> <strong>Tartaric acid</strong>.
+                <br><em>Soap (1 Mark):</em> <strong>Sodium hydroxide</strong> (or Potassium hydroxide).
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">13. (a) Describe an activity to demonstrate the process of neutralization using dilute HCl, dilute NaOH, and phenolphthalein. (b) What happens to the temperature of the reaction mixture? Why?</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Neutralization Activity (3 Marks):</strong> 
+                <br>1. Take a test tube and fill one-fourth of it with dilute hydrochloric acid (HCl).
+                <br>2. Add 2-3 drops of phenolphthalein indicator to the acid. The solution remains <strong>colorless</strong> (since it is acidic).
+                <br>3. Using a dropper, add dilute sodium hydroxide (NaOH) solution to the test tube drop by drop while gently shaking the tube.
+                <br>4. Continue adding NaOH until the pink color just begins to appear. At this point, the acid is completely neutralized by the base. The sudden appearance of pink color indicates the solution has just become slightly basic, demonstrating neutralization.
+            </div>
+            <div class="step"><strong>(b) Temperature Change (2 Marks):</strong> 
+                <br><em>Observation (1 Mark):</em> The temperature of the reaction mixture <strong>increases</strong> (the test tube feels warm).
+                <br><em>Reason (1 Mark):</em> This is because neutralization is an exothermic reaction, meaning <strong>heat is always evolved (released)</strong> during the process.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

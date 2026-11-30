@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering equations and symbols -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0 0 5px 0; 
+            letter-spacing: 1px; 
+        }
+        .doc-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .solution-block {
+            border-bottom: 1.5px dashed var(--primary-yellow);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            gap: 15px;
+        }
+        .question-text {
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1a1a1a;
+        }
+        .marks-badge {
+            background-color: #fff8e1;
+            border: 1px solid var(--primary-yellow);
+            color: #d84315;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-content {
+            margin-left: 20px;
+            padding: 12px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4caf50;
+            border-radius: 0 4px 4px 0;
+        }
+        .step {
+            margin-bottom: 8px;
+        }
+        .final-answer {
+            color: #2e7d32;
+            font-weight: bold;
+            margin-top: 8px;
+            display: inline-block;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .institute-name { font-size: 18pt; }
+            .solution-content { margin-left: 0; }
+            .question-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+            .MathJax_Display {
+                overflow-x: auto;
+                overflow-y: hidden;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: MIT 22 (Class 6 ICSE - Mathematics: Sets)</div>
+    </div>
+
+    <!-- Section A Solutions -->
+    <h3 style="text-decoration: underline; color: #444;">SECTION A</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">1. Define a 'Set' in mathematics. Give one example of a well-defined collection.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition:</strong> A set is a well-defined collection of distinct objects. (1 Mark)</div>
+            <div class="step"><strong>Example:</strong> The collection of all even natural numbers less than 10. (or any valid well-defined collection). (1 Mark)</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">2. Write the set \( A = \{ \text{vowels in the English alphabet} \} \) in tabular (roster) form and find its cardinal number \( n(A) \).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">In roster form, we list all the elements separated by commas inside curly brackets.</div>
+            <div class="step"><span class="final-answer">Roster Form: \( A = \{a, e, i, o, u\} \) (1 Mark)</span></div>
+            <div class="step">The cardinal number is the number of distinct elements in the set.</div>
+            <div class="step"><span class="final-answer">\( n(A) = 5 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">3. Identify whether the following are finite or infinite sets: (a) Set of all natural numbers. (b) Set of days in a week.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">(a) The set of natural numbers is \( \{1, 2, 3, \dots\} \), which has no end.</div>
+            <div class="step"><span class="final-answer">Therefore, it is an <strong>Infinite set</strong>. (1 Mark)</span></div>
+            <div class="step">(b) The set of days in a week has exactly 7 elements.</div>
+            <div class="step"><span class="final-answer">Therefore, it is a <strong>Finite set</strong>. (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">4. Insert the correct symbol \( \in \) or \( \notin \) in the blanks. Given \( B = \{2, 4, 6, 8, 10\} \): (a) 4 _____ B, (b) 5 _____ B</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">The symbol \( \in \) means "belongs to", and \( \notin \) means "does not belong to".</div>
+            <div class="step">(a) 4 is present in set B. <span class="final-answer">Answer: \( 4 \in B \) (1 Mark)</span></div>
+            <div class="step">(b) 5 is not present in set B. <span class="final-answer">Answer: \( 5 \notin B \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">5. Write the following set in set-builder form: \( C = \{2, 4, 6, 8, 10, \dots\} \)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">The elements 2, 4, 6, 8... are all even natural numbers.</div>
+            <div class="step"><span class="final-answer">Set-builder form: \( C = \{x \mid x \text{ is an even natural number}\} \) (2 Marks)</span></div>
+            <div class="step"><em>(Acceptable alternative: \( C = \{x \mid x = 2n, n \in \mathbb{N}\} \))</em></div>
+        </div>
+    </div>
+
+    <!-- Section B Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION B</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">6. Given \( P = \{x \mid x \text{ is an integer and } -3 < x \le 2\} \). Write set \( P \) in roster form and find its cardinal number \( n(P) \).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">The integers strictly greater than -3 and less than or equal to 2 are: -2, -1, 0, 1, 2. (1.5 Marks for identifying)</div>
+            <div class="step"><span class="final-answer">Roster form: \( P = \{-2, -1, 0, 1, 2\} \) (1 Mark)</span></div>
+            <div class="step">The number of elements in set P is 5.</div>
+            <div class="step"><span class="final-answer">Cardinal Number: \( n(P) = 5 \) (0.5 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">7. Classify the following sets as empty set, singleton set, or finite set. (a) A = {x | x is an even prime number}, (b) B = {Months of a year containing 32 days}, (c) C = {Factors of 12}</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">(a) The only even prime number is 2. So, \( A = \{2\} \), which has only one element.</div>
+            <div class="step"><span class="final-answer">Classification: Singleton set (1 Mark)</span></div>
+            <div class="step">(b) There are no months in a year with 32 days. So, \( B = \{ \} \) or \( \emptyset \).</div>
+            <div class="step"><span class="final-answer">Classification: Empty set (or Null set) (1 Mark)</span></div>
+            <div class="step">(c) Factors of 12 are 1, 2, 3, 4, 6, 12. Since it has a countable and fixed number of elements, it is finite.</div>
+            <div class="step"><span class="final-answer">Classification: Finite set (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">8. Write the following sets in Descriptive form: (a) X = {a, e, i, o, u}, (b) Y = {1, 3, 5, 7, 9}, (c) Z = {Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday}</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><span class="final-answer">(a) \( X = \) Set of all vowels in the English alphabet. (1 Mark)</span></div>
+            <div class="step"><span class="final-answer">(b) \( Y = \) Set of first five odd natural numbers. (1 Mark)</span></div>
+            <div class="step"><span class="final-answer">(c) \( Z = \) Set of all days in a week. (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">9. Write the set \( D = \{x \mid x \text{ is a multiple of 5 and } x < 30\} \) in roster form. Is 15 an element of set \( D \)? Justify.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">The multiples of 5 less than 30 are 5, 10, 15, 20, 25.</div>
+            <div class="step"><span class="final-answer">Roster form: \( D = \{5, 10, 15, 20, 25\} \) (2 Marks)</span></div>
+            <div class="step">Looking at the set, 15 is listed as an element.</div>
+            <div class="step"><span class="final-answer">Yes, 15 is an element of set D because \( 15 \in \{5, 10, 15, 20, 25\} \). (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">10. Are the sets \( A = \{1, 2, 3, 4\} \) and \( B = \{4, 3, 2, 1\} \) equal? Give a valid reason for your answer.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Sets are considered equal if they contain exactly the same elements, regardless of the order in which they are written.</div>
+            <div class="step">Every element of set A (1, 2, 3, 4) is present in set B, and every element of set B is present in set A.</div>
+            <div class="step"><span class="final-answer">Yes, the sets are equal (\( A = B \)). (2 Marks)</span></div>
+            <div class="step"><strong>Reason:</strong> The order of elements does not matter in a set. (1 Mark)</div>
+        </div>
+    </div>
+
+    <!-- Section C Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION C</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">11. Let \( U = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\} \). Let \( A \) be the set of even numbers from \( U \), and \( B \) be the set of prime numbers from \( U \). (a) Roster form, (b) Elements in both, (c) Cardinal numbers.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Roster Form (2 Marks):</strong></div>
+            <div class="step">Even numbers in U: 2, 4, 6, 8, 10. <span class="final-answer">\( A = \{2, 4, 6, 8, 10\} \) (1 Mark)</span></div>
+            <div class="step">Prime numbers in U: 2, 3, 5, 7. <span class="final-answer">\( B = \{2, 3, 5, 7\} \) (1 Mark)</span></div>
+            <div class="step"><strong>(b) Elements in both (1 Mark):</strong></div>
+            <div class="step">The only element common to both set A and set B is 2.</div>
+            <div class="step"><span class="final-answer">Element: 2</span></div>
+            <div class="step"><strong>(c) Cardinal Numbers (2 Marks):</strong></div>
+            <div class="step">Set A has 5 elements. <span class="final-answer">\( n(A) = 5 \) (1 Mark)</span></div>
+            <div class="step">Set B has 4 elements. <span class="final-answer">\( n(B) = 4 \) (1 Mark)</span></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">12. State whether the following collections form a set or not. Give reasons for your answers.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) 5 most difficult topics in Mathematics:</strong> (1.5 Marks)</div>
+            <div class="step"><span class="final-answer">Not a set.</span> Reason: The concept of "difficult" is subjective and varies from person to person. It is not well-defined.</div>
+            <div class="step"><strong>(b) All prime numbers less than 20:</strong> (1.5 Marks)</div>
+            <div class="step"><span class="final-answer">It is a set.</span> Reason: The collection is well-defined. We can definitively say which numbers belong (2, 3, 5, 7, 11, 13, 17, 19).</div>
+            <div class="step"><strong>(c) All intelligent students in your class:</strong> (1 Mark)</div>
+            <div class="step"><span class="final-answer">Not a set.</span> Reason: "Intelligent" is a subjective attribute. It is not a well-defined criterion.</div>
+            <div class="step"><strong>(d) All vowels in the word "MATHEMATICS":</strong> (1 Mark)</div>
+            <div class="step"><span class="final-answer">It is a set.</span> Reason: The vowels are clearly identifiable (A, E, I) without any ambiguity. It is well-defined.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">13. Let \( M = \{x \mid x \text{ is a letter in the word 'TRIGONOMETRY'}\} \). (a) Tabular form, (b) Cardinal number, (c) Two elements not belonging to M.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Tabular Form (2 Marks):</strong></div>
+            <div class="step">The word is T, R, I, G, O, N, O, M, E, T, R, Y.</div>
+            <div class="step">Rule: In a set, elements are not repeated.</div>
+            <div class="step"><span class="final-answer">\( M = \{T, R, I, G, O, N, M, E, Y\} \)</span> (Order may vary, but all 9 distinct letters must be present).</div>
+            <div class="step"><strong>(b) Cardinal Number (1.5 Marks):</strong></div>
+            <div class="step">Counting the distinct letters in set M.</div>
+            <div class="step"><span class="final-answer">\( n(M) = 9 \)</span></div>
+            <div class="step"><strong>(c) Elements not belonging to M (1.5 Marks):</strong></div>
+            <div class="step">We need to pick any two letters of the English alphabet that are not in {T, R, I, G, O, N, M, E, Y}.</div>
+            <div class="step"><span class="final-answer">Examples: A, B, C, D, P, S, Z. (Any two valid letters, e.g., 'A' and 'B')</span></div>
+        </div>
+    </div>
+
+</body>
+</html>

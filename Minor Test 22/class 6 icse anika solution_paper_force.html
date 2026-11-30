@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering equations and symbols -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 25px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0 0 5px 0; 
+            letter-spacing: 1px; 
+        }
+        .doc-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .solution-block {
+            border-bottom: 1.5px dashed var(--primary-yellow);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+            gap: 15px;
+        }
+        .question-text {
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1a1a1a;
+        }
+        .marks-badge {
+            background-color: #fff8e1;
+            border: 1px solid var(--primary-yellow);
+            color: #d84315;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-content {
+            margin-left: 20px;
+            padding: 12px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4caf50;
+            border-radius: 0 4px 4px 0;
+        }
+        .step {
+            margin-bottom: 8px;
+        }
+        .math-equation {
+            overflow-x: auto;
+            display: block;
+            padding: 5px 0;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            body { padding: 15px; }
+            .institute-name { font-size: 18pt; }
+            .solution-content { margin-left: 0; }
+            .question-header { flex-direction: column; }
+            .marks-badge { align-self: flex-start; margin-top: 5px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: Minor Test 22 (Class 6 - Force)</div>
+    </div>
+
+    <!-- Section A Solutions -->
+    <h3 style="text-decoration: underline; color: #444;">SECTION A</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">1. Define force. State its SI unit.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (1 Mark):</strong> A push or a pull acting on an object that tends to change its state of rest or motion is called force.</div>
+            <div class="step"><strong>SI Unit (1 Mark):</strong> The standard International (SI) unit of force is <strong>Newton</strong>, denoted by the symbol \( N \).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">2. Differentiate between contact and non-contact forces with one example of each.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Contact Force (1 Mark):</strong> Forces that act only when two interacting objects are in physical contact with each other. <br><em>Example:</em> Muscular force (pushing a door) or Frictional force.</div>
+            <div class="step"><strong>Non-Contact Force (1 Mark):</strong> Forces that can act on an object from a distance without any physical contact. <br><em>Example:</em> Gravitational force (apple falling from a tree) or Magnetic force.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">3. Name the invisible force exerted by the earth on all objects. Is it a push or a pull?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Force Name (1 Mark):</strong> The invisible force exerted by the earth is called <strong>Gravitational Force</strong> (or gravity).</div>
+            <div class="step"><strong>Nature of Force (1 Mark):</strong> It is always a <strong>pull</strong>, as the earth pulls objects towards its center.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">4. A boy stretches a rubber band. Which effect of force is observed here? Mention the type of force applied by the boy.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Effect (1 Mark):</strong> The force changes the <strong>shape and size</strong> of the rubber band.</div>
+            <div class="step"><strong>Type of Force (1 Mark):</strong> The boy is applying <strong>Muscular Force</strong> (a type of contact force) using his hands.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">5. What is meant by muscular force? Can a muscular force act from a distance?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (1 Mark):</strong> The force applied by the action of muscles in our body is called muscular force.</div>
+            <div class="step"><strong>Action from Distance (1 Mark):</strong> <strong>No</strong>, muscular force is a contact force. It cannot act from a distance; physical contact is strictly required.</div>
+        </div>
+    </div>
+
+    <!-- Section B Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION B</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">6. List any three main effects a force can produce on a body. Provide one real-life example for each effect.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><em>(1 mark for each correct effect with example)</em></div>
+            <div class="step">1. <strong>Force can change the state of motion (start or stop a body):</strong> A stationary football moves when kicked.</div>
+            <div class="step">2. <strong>Force can change the direction of motion:</strong> A batsman hitting an incoming ball with his bat, changing its direction.</div>
+            <div class="step">3. <strong>Force can change the shape or size of a body:</strong> Squeezing a toothpaste tube or stretching a spring.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">7. Define frictional force. Why does a rolling ball eventually come to a stop on the ground even if no one stops it?</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Definition (1.5 Marks):</strong> Frictional force is a contact force that acts between two surfaces in contact and opposes the relative motion between them.</div>
+            <div class="step"><strong>Reason (1.5 Marks):</strong> When a ball rolls on the ground, the surface of the ground exerts a frictional force on the ball in the direction <strong>opposite</strong> to its motion. This opposing force gradually reduces the speed of the ball until it eventually stops.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">8. A magnet is able to attract iron nails placed a few centimeters away. Explain which type of force is involved and why it is categorized under its specific group (contact or non-contact).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Type of Force (1 Mark):</strong> The force involved is <strong>Magnetic Force</strong>.</div>
+            <div class="step"><strong>Categorization & Reason (2 Marks):</strong> It is categorized as a <strong>Non-Contact Force</strong>. This is because the magnet exerts its attractive force on the iron nails from a distance without touching them. The force acts through the magnetic field generated by the magnet.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">9. Identify the exact type of force acting in the following situations: (a) A bullock pulling a cart. (b) A plastic comb attracting paper. (c) A coconut falling.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) (1 Mark):</strong> <strong>Muscular Force</strong> (the bullock uses its muscles to pull).</div>
+            <div class="step"><strong>(b) (1 Mark):</strong> <strong>Electrostatic Force</strong> (the comb acquires an electric charge on rubbing).</div>
+            <div class="step"><strong>(c) (1 Mark):</strong> <strong>Gravitational Force</strong> (the earth pulls the coconut downwards).</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">10. Imagine you are swinging on a park swing. How can applying a force change the motion of the swing? Explain based on direction.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>Concept (1 Mark):</strong> Force can change the speed of a moving object.</div>
+            <div class="step"><strong>Speeding Up (1 Mark):</strong> If a force (push) is applied in the <strong>same direction</strong> as the motion of the swing, the speed of the swing increases, and it goes higher.</div>
+            <div class="step"><strong>Slowing Down (1 Mark):</strong> If a force (push or pull) is applied in the <strong>opposite direction</strong> to the motion of the swing, it acts as an opposing force, slowing the swing down and eventually stopping it.</div>
+        </div>
+    </div>
+
+    <!-- Section C Solutions -->
+    <h3 style="text-decoration: underline; color: #444; margin-top: 30px;">SECTION C</h3>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">11. (a) Define Electrostatic force. (b) Describe a simple experiment to demonstrate electrostatic force.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Definition (2 Marks):</strong> The force exerted by a charged body on another charged or uncharged body is known as electrostatic force. It acts from a distance, making it a non-contact force.</div>
+            <div class="step"><strong>(b) Experiment (3 Marks):</strong> 
+                <br><em>Materials needed:</em> A plastic comb, dry hair, tiny pieces of paper.
+                <br><em>Procedure:</em> 
+                1. Take the plastic comb and rub it vigorously against dry hair for a few seconds. (This causes the comb to become electrically charged).
+                <br>2. Bring the rubbed comb near the tiny pieces of paper scattered on a table without touching them.
+                <br><em>Observation/Conclusion:</em> The bits of paper are instantly attracted and leap up to stick to the comb. This demonstrates electrostatic force acting from a distance.
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">12. (a) What is magnetic force? Which materials are affected? (b) How does it differ from gravitational force?</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Magnetic Force (2 Marks):</strong> The force of attraction or repulsion exerted by a magnet is called magnetic force. It generally affects magnetic materials such as <strong>iron, nickel, and cobalt</strong>.</div>
+            <div class="step"><strong>(b) Differences (3 Marks - 1 point each):</strong>
+                <table style="width:100%; border-collapse: collapse; margin-top: 10px;" border="1">
+                    <tr style="background-color: #eee;">
+                        <th style="padding: 5px;">Magnetic Force</th>
+                        <th style="padding: 5px;">Gravitational Force</th>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">1. Can be attractive or repulsive (e.g., like poles repel).</td>
+                        <td style="padding: 5px;">1. Always attractive in nature.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">2. Acts only on specific magnetic materials (iron, steel, etc.).</td>
+                        <td style="padding: 5px;">2. Acts on all bodies in the universe having mass.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px;">3. Caused by magnetic poles.</td>
+                        <td style="padding: 5px;">3. Caused by the mass of an object.</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="question-text">13. Situations: (i) Potter shaping pot (ii) Batsman hitting ball (iii) Man pushing immovable wall.<br>(a) Identify effects in (i) and (ii). (b) Can force exist without motion? Explain via (iii).</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Identification (2 Marks):</strong> 
+                <br><em>Situation (i):</em> The force applied by the potter's hands changes the <strong>shape and size</strong> of the clay.
+                <br><em>Situation (ii):</em> The force applied by the bat changes the <strong>direction of motion</strong> and speed of the cricket ball.
+            </div>
+            <div class="step"><strong>(b) Explanation (3 Marks):</strong> 
+                <br><strong>Yes, force can exist without producing any motion.</strong> 
+                <br><em>Reasoning:</em> In situation (iii), the man is applying significant muscular force (push) against the heavy concrete wall. However, the force applied by the man is not sufficient to overcome the enormous opposing forces (like inertia and static friction) of the heavy wall. 
+                <br>Therefore, the wall remains at rest. This proves that while force <em>tends</em> to move an object, application of force does not always guarantee motion.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
