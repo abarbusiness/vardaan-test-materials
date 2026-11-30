@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 7 ICSE: Physics &amp; Mathematics)</title>
+    
+    <!-- MathJax for Mathematical & Scientific Notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .subject-banner {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            font-size: 13.5pt;
+            background-color: #eef3f8;
+            border-top: 1.5px solid #000;
+            border-bottom: 1.5px solid #000;
+            padding: 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 16px;
+            margin-bottom: 12px;
+            text-decoration: underline;
+            font-size: 12pt;
+            background-color: #f9f9f9;
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header, .subject-banner {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (ICSE)</span>
+            <span>Subjects: Physics (Heat) &amp; Mathematics (Sets)</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory and strictly based on the Class 7 ICSE curriculum.</li>
+                <li>The question paper is divided into two parts: <strong>Part I: Physics — Heat (20 Marks)</strong> and <strong>Part II: Mathematics — Sets (20 Marks)</strong>.</li>
+                <li>Write neat, step-by-step answers with proper units for Physics numericals and proper set notation ($\{\}$, $\in$, $\subset$, $\cup$, $\cap$) for Mathematics.</li>
+                <li>Marks allotted to each question are indicated in brackets on the right-hand side.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PART I: PHYSICS (HEAT) - 20 MARKS                                   -->
+    <!-- =================================================================== -->
+    <div class="subject-banner">PART I: PHYSICS — HEAT (20 Marks)</div>
+
+    <div class="section-header">
+        SECTION A (8 Marks)
+        <span class="marks-info">(Short Answer &amp; Numerical Questions — 2 Marks Each)</span>
+    </div>
+
+    <!-- P-Q1 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Convert a temperature of $104^\circ\text{F}$ into the Celsius scale ($^\circ\text{C}$) and Kelvin scale ($\text{K}$).
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- P-Q2 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                State two points of difference between <strong>Heat</strong> and <strong>Temperature</strong>.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- P-Q3 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                Why does a clinical thermometer have a <strong>kink (constriction)</strong> near the bulb, whereas a laboratory thermometer does not?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- P-Q4 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                Give a scientific reason for each of the following:
+                <div class="sub-question">(a) Small gaps are left between adjacent rails on a railway track.</div>
+                <div class="sub-question">(b) Cooking utensils are made of metals like aluminium or copper, while their handles are made of Bakelite or wood.</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="section-header">
+        SECTION B (12 Marks)
+        <span class="marks-info">(Descriptive &amp; Conceptual Questions — 3 Marks Each)</span>
+    </div>
+
+    <!-- P-Q5 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                Name the three modes of heat transfer. Distinguish between <strong>Conduction</strong> and <strong>Convection</strong> in any two points, and give one practical application of <strong>Radiation</strong>.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- P-Q6 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                Explain the formation of <strong>Sea Breeze</strong> during the daytime in coastal areas with reference to convection currents in air.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- P-Q7 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                Define the following terms related to change of state of matter:
+                <div class="sub-question">(a) Melting point</div>
+                <div class="sub-question">(b) Boiling (Vaporisation)</div>
+                <div class="sub-question">(c) Sublimation (give one example)</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- P-Q8 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                Explain how a <strong>Thermos Flask</strong> minimizes heat loss or gain by all three modes of heat transfer (conduction, convection, and radiation).
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PART II: MATHEMATICS (SETS) - 20 MARKS                              -->
+    <!-- =================================================================== -->
+    <div class="subject-banner">PART II: MATHEMATICS — SETS (20 Marks)</div>
+
+    <div class="section-header">
+        SECTION C (8 Marks)
+        <span class="marks-info">(Short Answer Questions — 2 Marks Each)</span>
+    </div>
+
+    <!-- M-Q9 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                Write each of the following sets in <strong>Roster (Tabular) Form</strong> and state its <strong>Cardinal Number</strong>:
+                <div class="sub-question">(a) $A = \{x : x \text{ is a prime factor of } 60\}$</div>
+                <div class="sub-question">(b) $B = \{x : x \in \mathbb{Z} \text{ and } -3 \le x &lt; 2\}$</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- M-Q10 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                Write each of the following sets in <strong>Set-Builder Form</strong>:
+                <div class="sub-question">(a) $P = \{1, 4, 9, 16, 25, 36\}$</div>
+                <div class="sub-question">(b) $Q = \{2, 4, 6, 8, 10, 12\}$</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- M-Q11 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                Identify whether the following pairs of sets are <strong>Equal</strong>, <strong>Equivalent</strong>, or <strong>Neither</strong>. Give reasons:
+                <div class="sub-question">(a) $X = \{\text{letters of the word 'ALLAHABAD'}\}$ and $Y = \{\text{letters of the word 'BALD'}\}$</div>
+                <div class="sub-question">(b) $M = \{1, 3, 5, 7\}$ and $N = \{a, e, i, o\}$</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- M-Q12 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                Write down all possible <strong>subsets</strong> of the set $S = \{a, b, c\}$. Also state how many of them are <strong>proper subsets</strong>.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="section-header">
+        SECTION D (12 Marks)
+        <span class="marks-info">(Application &amp; Set Operations Questions — 3 Marks Each)</span>
+    </div>
+
+    <!-- M-Q13 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                If Universal Set $\xi = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$, $A = \{2, 4, 6, 8, 10\}$, and $B = \{3, 6, 9\}$, find:
+                <div class="sub-question">(a) $A \cup B$</div>
+                <div class="sub-question">(b) $A \cap B$</div>
+                <div class="sub-question">(c) $A'$ (Complement of set $A$)</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- M-Q14 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q14.</div>
+            <div class="q-content">
+                Let $P = \{x : x \text{ is a factor of } 18\}$ and $Q = \{x : x \text{ is a factor of } 24\}$.
+                <div class="sub-question">(a) Express both sets $P$ and $Q$ in Roster Form.</div>
+                <div class="sub-question">(b) Find $P - Q$ and $Q - P$.</div>
+                <div class="sub-question">(c) Verify that $n(P \cup Q) = n(P) + n(Q) - n(P \cap Q)$.</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- M-Q15 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q15.</div>
+            <div class="q-content">
+                Classify each of the following sets as <strong>Empty (Null) Set</strong>, <strong>Singleton Set</strong>, <strong>Finite Set</strong>, or <strong>Infinite Set</strong> with justification:
+                <div class="sub-question">(a) $C = \{x : x \in \mathbb{N} \text{ and } 5 &lt; x &lt; 6\}$</div>
+                <div class="sub-question">(b) $D = \{x : x \text{ is an even prime number}\}$</div>
+                <div class="sub-question">(c) $E = \{x : x \text{ is a multiple of } 7\}$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- M-Q16 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q16.</div>
+            <div class="q-content">
+                If $n(\xi) = 40$, $n(A) = 24$, $n(B) = 18$, and $n(A \cap B) = 7$, find:
+                <div class="sub-question">(a) $n(A \cup B)$</div>
+                <div class="sub-question">(b) $n(A - B)$ (number of elements in $A$ only)</div>
+                <div class="sub-question">(c) $n((A \cup B)')$ (number of elements in neither $A$ nor $B$)</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

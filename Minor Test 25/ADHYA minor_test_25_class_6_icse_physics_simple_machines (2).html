@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 6 ICSE Physics - Simple Machines)</title>
+    <!-- MathJax Configuration with Automatic Line Breaking -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 15px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 20px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        .diagram-box {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        .diagram-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25 (DETAILED SOLUTIONS)</div>
+        <div class="exam-details">
+            <span>Class: Class 6 (ICSE)</span>
+            <span>Subject: Physics</span>
+            <span>Topic: Simple Machines</span>
+            <span>Duration: 1 Hour | Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A — SOLUTIONS (10 Marks)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Define a simple machine. State two ways in which it helps us in daily work.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Simple Machine:</strong> A simple machine is a device that makes our work easier and faster by changing the magnitude or direction of the applied force.<br>
+            <strong>Two Functions:</strong><br>
+            1. It acts as a <strong>force multiplier</strong> (lifts a heavy load by applying a smaller effort, e.g., crowbar).<br>
+            2. It changes the <strong>direction of effort</strong> into a more convenient direction (e.g., single fixed pulley used to draw water from a well).
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Define: (a) Fulcrum &emsp; (b) Mechanical Advantage (M.A.)</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Fulcrum ($F$):</strong> The fixed point about which a rigid rod (lever) turns freely is called the fulcrum.<br>
+            <strong>(b) Mechanical Advantage (M.A.):</strong> The ratio of the load ($L$) to the effort ($E$) is called the mechanical advantage of a machine ($\text{M.A.} = \frac{\text{Load}}{\text{Effort}}$). It has no unit.
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Name the type of simple machine used in: (a) Winding staircase (b) Axe (c) Flag pole top (d) Doorknob</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Winding staircase:</strong> Screw (or Inclined plane)<br>
+            <strong>(b) An axe used for splitting wood:</strong> Wedge<br>
+            <strong>(c) A flag pole top:</strong> Pulley (Single fixed pulley)<br>
+            <strong>(d) A doorknob:</strong> Wheel and axle
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. State the Principle of a Lever and write the formulae for Mechanical Advantage.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Principle of a Lever:</strong> In equilibrium, the product of Load and Load Arm is equal to the product of Effort and Effort Arm:<br>
+            $$\text{Load} \times \text{Load Arm} = \text{Effort} \times \text{Effort Arm}$$
+            <strong>Formulae for Mechanical Advantage:</strong><br>
+            $$\text{M.A.} = \frac{\text{Load } (L)}{\text{Effort } (E)} = \frac{\text{Effort Arm}}{\text{Load Arm}}$$
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Why is a Class II lever always a force multiplier (M.A. &gt; 1)?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            In a Class II lever, the <strong>Load ($L$) lies between the Fulcrum ($F$) and the Effort ($E$)</strong>. Because of this arrangement, the <strong>Effort Arm is always longer than the Load Arm</strong>.<br>
+            Since $\text{M.A.} = \frac{\text{Effort Arm}}{\text{Load Arm}}$, the Mechanical Advantage of a Class II lever is always greater than $1$, making it a force multiplier.
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. Classify the six given objects into Class I, Class II, and Class III levers.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>• Class I Levers (Fulcrum in the middle):</strong> Pair of scissors, See-saw<br>
+            <strong>• Class II Levers (Load in the middle):</strong> Nutcracker, Wheelbarrow<br>
+            <strong>• Class III Levers (Effort in the middle):</strong> Sugar tongs, Human forearm
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. What is an inclined plane? Why is it easier to roll a heavy drum up a wooden plank onto a truck?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Inclined Plane:</strong> An inclined plane is a smooth, flat sloping surface tilted at an angle to the horizontal, used to raise heavy loads with less effort.<br><br>
+            <strong>Reason:</strong> When a wooden plank is placed as a slope onto a truck, its length (slope) is greater than the vertical height of the truck ($\text{M.A.} = \frac{\text{Length of slope } (l)}{\text{Height } (h)} &gt; 1$). Thus, the force required to roll the drum up the plank is much less than the weight of the drum lifted vertically.
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. Numerical: Crowbar of length 150 cm, Load = 600 N, Load arm = 30 cm. Find (a) arms, (b) M.A., (c) Effort.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Total length of crowbar $= 150\text{ cm}$, Load ($L$) $= 600\text{ N}$, Load arm $= 30\text{ cm}$.<br><br>
+            <strong>(a)</strong> $\text{Load Arm} = 30\text{ cm}$<br>
+            $\text{Effort Arm} = \text{Total length} - \text{Load Arm} = 150\text{ cm} - 30\text{ cm} = 120\text{ cm}$<br><br>
+            <strong>(b)</strong> $\text{Mechanical Advantage (M.A.)} = \frac{\text{Effort Arm}}{\text{Load Arm}} = \frac{120\text{ cm}}{30\text{ cm}} = 4$<br><br>
+            <strong>(c)</strong> $\text{Effort } (E) = \frac{\text{Load } (L)}{\text{M.A.}} = \frac{600\text{ N}}{4} = 150\text{ N}$
+            <div class="final-ans">Answers: (a) Load arm = $30\text{ cm}$, Effort arm = $120\text{ cm}$ &nbsp;|&nbsp; (b) M.A. = $4$ &nbsp;|&nbsp; (c) Effort = $150\text{ N}$</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Give three differences between a Single Fixed Pulley and a Single Movable Pulley.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>1. Axis of Rotation:</strong> In a single fixed pulley, the axis of rotation is fixed to a rigid support. In a single movable pulley, the axis of rotation moves along with the load.<br>
+            <strong>2. Mechanical Advantage:</strong> The ideal M.A. of a single fixed pulley is $1$, whereas the ideal M.A. of a single movable pulley is $2$.<br>
+            <strong>3. Direction of Effort:</strong> A single fixed pulley changes the direction of effort (effort is applied downwards), whereas a single movable pulley does not change the direction of effort (effort is applied upwards).
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. What is a wedge? Explain how it works with two everyday examples.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Wedge:</strong> A wedge is a double inclined plane having two sloping surfaces that meet to form a sharp cutting edge.<br>
+            <strong>Working &amp; Examples:</strong> When a force is applied to the blunt end of a wedge, its sharp edge concentrates the force over a very small area, splitting or piercing objects easily. <br>
+            <em>Examples:</em> (1) A <strong>knife</strong> used to cut fruits and vegetables; (2) A <strong>chisel</strong> or <strong>axe</strong> used to split wood.
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. Draw neat, labelled line diagrams for Class I, Class II, and Class III levers and give one human body example for each.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <div class="diagram-box">
+                <svg width="480" height="145" viewBox="0 0 480 145">
+                    <!-- Class I -->
+                    <text x="45" y="16" font-size="12" font-weight="bold">Class I Lever</text>
+                    <line x1="15" y1="65" x2="145" y2="65" stroke="#000" stroke-width="3" />
+                    <polygon points="80,67 72,85 88,85" fill="#1b4f72" />
+                    <text x="76" y="100" font-size="11" font-weight="bold">F</text>
+                    <line x1="20" y1="65" x2="20" y2="90" stroke="#000" stroke-width="2" />
+                    <text x="15" y="104" font-size="11" font-weight="bold">L</text>
+                    <line x1="140" y1="65" x2="140" y2="90" stroke="#c0392b" stroke-width="2" />
+                    <text x="135" y="104" font-size="11" font-weight="bold" fill="#c0392b">E</text>
+                    <text x="20" y="128" font-size="10" font-style="italic">Body: Nodding head</text>
+
+                    <!-- Class II -->
+                    <text x="195" y="16" font-size="12" font-weight="bold">Class II Lever</text>
+                    <line x1="175" y1="65" x2="305" y2="65" stroke="#000" stroke-width="3" />
+                    <polygon points="180,67 172,85 188,85" fill="#1b4f72" />
+                    <text x="176" y="100" font-size="11" font-weight="bold">F</text>
+                    <line x1="240" y1="65" x2="240" y2="90" stroke="#000" stroke-width="2" />
+                    <text x="236" y="104" font-size="11" font-weight="bold">L</text>
+                    <line x1="300" y1="65" x2="300" y2="38" stroke="#c0392b" stroke-width="2" />
+                    <text x="296" y="34" font-size="11" font-weight="bold" fill="#c0392b">E</text>
+                    <text x="175" y="128" font-size="10" font-style="italic">Body: Standing on tiptoes</text>
+
+                    <!-- Class III -->
+                    <text x="350" y="16" font-size="12" font-weight="bold">Class III Lever</text>
+                    <line x1="335" y1="65" x2="465" y2="65" stroke="#000" stroke-width="3" />
+                    <polygon points="340,67 332,85 348,85" fill="#1b4f72" />
+                    <text x="336" y="100" font-size="11" font-weight="bold">F</text>
+                    <line x1="400" y1="65" x2="400" y2="38" stroke="#c0392b" stroke-width="2" />
+                    <text x="396" y="34" font-size="11" font-weight="bold" fill="#c0392b">E</text>
+                    <line x1="460" y1="65" x2="460" y2="90" stroke="#000" stroke-width="2" />
+                    <text x="456" y="104" font-size="11" font-weight="bold">L</text>
+                    <text x="335" y="128" font-size="10" font-style="italic">Body: Lifting weight with hand</text>
+                </svg>
+            </div>
+            <strong>Examples in the Human Body:</strong><br>
+            1. <strong>Class I Lever:</strong> Nodding action of the head (neck joint is Fulcrum, weight of head is Load, neck muscles apply Effort).<br>
+            2. <strong>Class II Lever:</strong> Raising the body on tiptoes (toes act as Fulcrum, body weight is Load, calf muscles apply Effort).<br>
+            3. <strong>Class III Lever:</strong> Raising a load in the palm of the hand (elbow joint is Fulcrum, biceps apply Effort in the middle, object in hand is Load).
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. (a) Diagram-based lever calculation &emsp; (b) Two ways to take care and maintain machines.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a)</strong><br>
+            (i) Since the <strong>Load ($L$) lies between the Fulcrum ($F$) and Effort ($E$)</strong>, it is a <strong>Class II Lever</strong>.<br>
+            (ii) $\text{Load Arm} = 40\text{ cm}$, &nbsp; $\text{Effort Arm} = 120\text{ cm}$.<br>
+            $$\text{M.A.} = \frac{\text{Effort Arm}}{\text{Load Arm}} = \frac{120\text{ cm}}{40\text{ cm}} = 3$$
+            (iii) Given Load ($L$) $= 240\text{ N}$:<br>
+            $$\text{Effort } (E) = \frac{\text{Load}}{\text{M.A.}} = \frac{240\text{ N}}{3} = 80\text{ N}$$<br>
+            <strong>(b) Two Ways to Maintain Machines:</strong><br>
+            1. Moving parts of machines should be regularly <strong>oiled or greased (lubricated)</strong> to reduce friction and wear and tear.<br>
+            2. Iron parts of machines should be <strong>painted or kept dry</strong> to prevent rusting.
+            <div class="final-ans">Answers (a): (i) Class II Lever &nbsp;|&nbsp; (ii) M.A. = $3$ &nbsp;|&nbsp; (iii) Effort = $80\text{ N}$</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) Wheel and axle with two examples &emsp; (b) Efficiency of a machine and why it is less than 100%.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Wheel and Axle:</strong> A wheel and axle consists of a large wheel rigidly attached to a smaller cylinder (rod) called an axle, such that both rotate together about the same axis.<br>
+            <em>Two Daily-Life Examples:</em> (1) Steering wheel of a car; (2) Screwdriver (or bicycle pedal).<br><br>
+            <strong>(b) Efficiency of a Machine:</strong> Efficiency is defined as the ratio of useful work output done by a machine to the total work input supplied to it, usually expressed as a percentage ($\text{Efficiency} = \frac{\text{Work Output}}{\text{Work Input}} \times 100\%$).<br>
+            <strong>Reason:</strong> No practical machine can have $100\%$ efficiency because a part of the input energy is always wasted in <strong>overcoming friction</strong> between its moving parts and in lifting the weight of the moving parts themselves.
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

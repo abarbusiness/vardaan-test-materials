@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Wave Optics Detailed Solutions (Class XII CBSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --answer-bg: #e8f5e9;
+            --answer-text: #1b5e20;
+            --step-bg: #fafafa;
+            --border-color: #dcdcdc;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Centered fixed watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header branding */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2.5px solid var(--primary-yellow);
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 21pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .doc-title {
+            font-size: 13.5pt;
+            font-weight: bold;
+            margin-top: 6px;
+            text-decoration: underline;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 6px 14px;
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-weight: bold;
+            background-color: #fffdf5;
+            border: 1px solid #f0e0a0;
+            padding: 6px 10px;
+        }
+
+        /* Section banner */
+        .section-banner {
+            margin-top: 24px;
+            margin-bottom: 14px;
+            padding: 7px 12px;
+            background-color: #fff8e1;
+            border-left: 5px solid var(--primary-yellow);
+            font-weight: bold;
+            font-size: 12pt;
+            text-transform: uppercase;
+        }
+
+        /* Solution card */
+        .solution-block {
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary-yellow);
+            border-radius: 4px;
+            padding: 12px 14px;
+            margin-bottom: 18px;
+            background-color: #ffffff;
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #cccccc;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex: 1;
+            min-width: 0;
+            font-weight: bold;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000000;
+            font-weight: bold;
+            font-size: 10pt;
+            padding: 3px 9px;
+            border-radius: 4px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .final-box {
+            background-color: var(--answer-bg);
+            color: var(--answer-text);
+            border-left: 4px solid #2e7d32;
+            padding: 8px 12px;
+            margin: 10px 0 2px 0;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .steps {
+            margin-top: 6px;
+        }
+
+        .steps p {
+            margin: 6px 0;
+        }
+
+        /* Horizontal scroll wrapper for display equations on smaller screens */
+        .eq-chunk {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 8px 0;
+            padding: 4px 2px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 0 !important;
+            padding: 2px 0;
+        }
+
+        /* SVG diagram container */
+        .diagram-box {
+            margin: 10px 0;
+            padding: 8px;
+            background-color: var(--step-bg);
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            text-align: center;
+            overflow-x: auto;
+        }
+
+        .diagram-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 18.5pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15pt;
+            }
+            .doc-title {
+                font-size: 11.5pt;
+            }
+            .meta-bar {
+                flex-direction: column;
+                font-size: 10pt;
+            }
+            .q-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+            .solution-block {
+                padding: 10px;
+            }
+        }
+
+        /* A4 Print styles */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Document Header -->
+    <header class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: WAVE OPTICS (CLASS XII CBSE)</div>
+        <div class="meta-bar">
+            <span>Chapter: Wave Optics</span>
+            <span>Duration: 1 Hour</span>
+            <span>Total Marks: 50</span>
+            <span>Pattern: CBSE Subjective</span>
+        </div>
+    </header>
+
+    <!-- SECTION A -->
+    <div class="section-banner">Section A – Detailed Solutions (10 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. In Young's double-slit experiment (YDSE), what happens to the fringe width if: (a) the distance between the slits and the screen is doubled, and (b) the entire apparatus is immersed in a liquid of refractive index $\mu = \frac{4}{3}$?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Fringe width in air is given by:</p>
+            <div class="eq-chunk">$$\beta = \frac{\lambda D}{d}$$</div>
+            <p><strong>(a)</strong> When the screen distance is doubled ($D' = 2D$), keeping $\lambda$ and $d$ constant:</p>
+            <div class="eq-chunk">
+                $$\beta' = \frac{\lambda (2D)}{d} = 2\beta$$
+            </div>
+            <p><strong>(b)</strong> When immersed in a medium of refractive index $\mu = \frac{4}{3}$, the wavelength becomes $\lambda' = \frac{\lambda}{\mu}$:</p>
+            <div class="eq-chunk">
+                $$\beta'' = \frac{\lambda' D}{d} = \frac{\lambda D}{\mu d} = \frac{\beta}{\mu}$$
+            </div>
+            <div class="eq-chunk">
+                $$\beta'' = \frac{\beta}{4/3} = \frac{3}{4}\beta = 0.75\beta$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Fringe width becomes double ($2\beta$). (b) Fringe width decreases to $\frac{3}{4}\beta$ ($0.75\beta$).</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. State Malus's law for plane-polarised light. If unpolarised light of intensity $I_0$ is incident on a polaroid and the emergent light passes through a second polaroid whose pass-axis makes an angle of $60^\circ$ with the first, find the intensity of light emerging from the second polaroid.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Malus's Law:</strong> When completely plane-polarised light of intensity $I_1$ is incident on an analyser, the intensity $I$ of the light transmitted by the analyser is directly proportional to the square of the cosine of the angle $\theta$ between the transmission (pass) axes of the analyser and the polariser:</p>
+            <div class="eq-chunk">$$I = I_1 \cos^2\theta$$</div>
+            <p>Intensity of light emerging from the first polaroid when unpolarised light of intensity $I_0$ is incident:</p>
+            <div class="eq-chunk">$$I_1 = \frac{I_0}{2}$$</div>
+            <p>Intensity emerging from the second polaroid ($\theta = 60^\circ$):</p>
+            <div class="eq-chunk">
+                $$I_2 = I_1 \cos^2 60^\circ = \left(\frac{I_0}{2}\right)\left(\frac{1}{2}\right)^2$$
+            </div>
+            <div class="eq-chunk">
+                $$I_2 = \frac{I_0}{2} \times \frac{1}{4} = \frac{I_0}{8}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Intensity emerging from the second polaroid is $\frac{I_0}{8}$ ($0.125\,I_0$).</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. Define Brewster's angle. When light is incident at the polarising angle on a transparent medium, what is the angle between the reflected ray and the refracted ray? Give a brief reason.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Brewster's Angle ($i_p$):</strong> It is the angle of incidence at which unpolarised light falling on a transparent dielectric surface produces reflected light that is completely plane-polarised (with electric field vibrations perpendicular to the plane of incidence).</p>
+            <p>By Brewster's law, $\mu = \tan i_p$, and by Snell's law, $\mu = \frac{\sin i_p}{\sin r}$. Equating both:</p>
+            <div class="eq-chunk">
+                $$\frac{\sin i_p}{\cos i_p} = \frac{\sin i_p}{\sin r} \implies \sin r = \cos i_p = \sin(90^\circ - i_p)$$
+            </div>
+            <div class="eq-chunk">
+                $$r = 90^\circ - i_p \implies i_p + r = 90^\circ$$
+            </div>
+            <p>Since the angle of reflection equals $i_p$ and the angle of refraction is $r$ on the opposite side of the normal, the angle between the reflected ray and the refracted ray is $180^\circ - (i_p + r) = 90^\circ$.</p>
+        </div>
+        <div class="final-box">Answer: The angle between the reflected ray and the refracted ray is $90^\circ$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. Why is the central bright fringe in a single-slit diffraction pattern wider than any other secondary maximum on either side?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>For a single slit of width $a$, the angular position of the $n^{\text{th}}$ minimum is given by:</p>
+            <div class="eq-chunk">$$a \sin\theta_n = n\lambda \quad (n = 1, 2, 3, \dots)$$</div>
+            <p>The central bright maximum lies between the first-order minima on either side ($-\theta_1$ and $+\theta_1$), so its angular width is:</p>
+            <div class="eq-chunk">$$2\theta_1 \approx \frac{2\lambda}{a}$$</div>
+            <p>On the other hand, each $n^{\text{th}}$ secondary maximum ($n \ge 2$) is bounded between two successive minima ($\theta_n$ and $\theta_{n+1}$), giving an angular width of:</p>
+            <div class="eq-chunk">$$\Delta\theta_n \approx \theta_{n+1} - \theta_n = \frac{\lambda}{a}$$</div>
+            <p>Hence, the central bright fringe is twice as wide as any secondary maximum.</p>
+        </div>
+        <div class="final-box">Answer: Because the central maximum spans between the first-order minima on both sides ($\approx \frac{2\lambda}{a}$), whereas every secondary maximum lies between consecutive minima with angular width $\approx \frac{\lambda}{a}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. Two coherent sources produce interference fringes on a screen. If the ratio of intensities of the two sources is $9 : 1$, find the ratio of maximum to minimum intensity in the resulting interference pattern.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given $\frac{I_1}{I_2} = \frac{9}{1}$. Since intensity is proportional to the square of amplitude ($I \propto a^2$):</p>
+            <div class="eq-chunk">
+                $$\frac{a_1}{a_2} = \sqrt{\frac{I_1}{I_2}} = \sqrt{\frac{9}{1}} = \frac{3}{1}$$
+            </div>
+            <p>The ratio of maximum intensity to minimum intensity in the interference pattern is:</p>
+            <div class="eq-chunk">
+                $$\frac{I_{\max}}{I_{\min}} = \left(\frac{a_1 + a_2}{a_1 - a_2}\right)^2$$
+            </div>
+            <div class="eq-chunk">
+                $$\frac{I_{\max}}{I_{\min}} = \left(\frac{3 + 1}{3 - 1}\right)^2 = \left(\frac{4}{2}\right)^2 = 2^2 = 4$$
+            </div>
+        </div>
+        <div class="final-box">Answer: $I_{\max} : I_{\min} = 4 : 1$.</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-banner">Section B – Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. Derive the expression for fringe width ($\beta$) in Young's double-slit experiment for bright fringes, clearly stating the assumptions used.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Assumptions:</strong> (1) The separation between the two coherent slits $d$ is much smaller than the distance $D$ of the screen from the slits ($d \ll D$). (2) The observation point $P$ lies close to the central axis ($y \ll D$).</p>
+            <p>The geometrical path difference between light waves reaching point $P$ (at distance $y$ from the centre $O$) from slits $S_1$ and $S_2$ is:</p>
+            <div class="eq-chunk">$$\Delta x = S_2 P - S_1 P \approx \frac{y\,d}{D}$$</div>
+            <p>For the $n^{\text{th}}$ bright fringe (constructive interference), path difference $\Delta x = n\lambda$ ($n = 0, 1, 2, \dots$):</p>
+            <div class="eq-chunk">
+                $$\frac{y_n d}{D} = n\lambda \implies y_n = \frac{n\lambda D}{d}$$
+            </div>
+            <p>Similarly, the position of the $(n+1)^{\text{th}}$ bright fringe is:</p>
+            <div class="eq-chunk">$$y_{n+1} = \frac{(n+1)\lambda D}{d}$$</div>
+            <p>Fringe width ($\beta$) is the separation between two consecutive bright fringes:</p>
+            <div class="eq-chunk">
+                $$\beta = y_{n+1} - y_n = \frac{(n+1)\lambda D}{d} - \frac{n\lambda D}{d} = \frac{\lambda D}{d}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: $\beta = \frac{\lambda D}{d}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. In a single-slit diffraction experiment, monochromatic light of wavelength $600\text{ nm}$ is incident normally on a slit of width $0.4\text{ mm}$. Calculate: (a) the angular position of the first dark fringe, and (b) the linear width of the central bright maximum on a screen placed $1.5\text{ m}$ away from the slit.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: $\lambda = 600\text{ nm} = 6 \times 10^{-7}\text{ m}$, $a = 0.4\text{ mm} = 4 \times 10^{-4}\text{ m}$, $D = 1.5\text{ m}$.</p>
+            <p><strong>(a)</strong> Condition for the first dark fringe ($n = 1$):</p>
+            <div class="eq-chunk">
+                $$a \sin\theta_1 = \lambda \implies \sin\theta_1 = \frac{6 \times 10^{-7}}{4 \times 10^{-4}} = 1.5 \times 10^{-3}$$
+            </div>
+            <div class="eq-chunk">
+                $$\theta_1 \approx 1.5 \times 10^{-3}\text{ rad}$$
+            </div>
+            <p><strong>(b)</strong> Linear width of the central bright maximum ($W_0 = 2 D \theta_1$):</p>
+            <div class="eq-chunk">
+                $$W_0 = \frac{2\lambda D}{a} = \frac{2 \times 6 \times 10^{-7} \times 1.5}{4 \times 10^{-4}}$$
+            </div>
+            <div class="eq-chunk">
+                $$W_0 = \frac{1.8 \times 10^{-6}}{4 \times 10^{-4}} = 4.5 \times 10^{-3}\text{ m} = 4.5\text{ mm}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $\theta_1 = 1.5 \times 10^{-3}\text{ rad}$. (b) Linear width of central bright maximum $= 4.5\text{ mm}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. Unpolarised light is incident on a glass slab of refractive index $1.5$. Find: (a) the polarising (Brewster) angle of incidence, and (b) the angle of refraction corresponding to this incidence.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given refractive index of glass, $\mu = 1.5$.</p>
+            <p><strong>(a)</strong> According to Brewster's law:</p>
+            <div class="eq-chunk">
+                $$\tan i_p = \mu = 1.5 \implies i_p = \tan^{-1}(1.5) \approx 56.31^\circ$$
+            </div>
+            <p><strong>(b)</strong> At the polarising angle of incidence, $i_p + r = 90^\circ$:</p>
+            <div class="eq-chunk">
+                $$r = 90^\circ - i_p = 90^\circ - 56.31^\circ = 33.69^\circ$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Polarising angle $i_p \approx 56.31^\circ$. (b) Angle of refraction $r \approx 33.69^\circ$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. Write three distinct points of difference between interference (YDSE) and single-slit diffraction.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>1. <strong>Cause / Origin:</strong> Interference occurs due to the superposition of secondary wavelets originating from two distinct coherent sources (two slits), whereas single-slit diffraction occurs due to the superposition of secondary wavelets originating from different points of the same wavefront within a single slit.</p>
+            <p>2. <strong>Fringe Width:</strong> In YDSE, all bright and dark fringes are of equal width ($\beta = \frac{\lambda D}{d}$). In single-slit diffraction, the central bright maximum is twice as wide as any secondary maximum on either side.</p>
+            <p>3. <strong>Intensity of Maxima:</strong> In YDSE, all bright fringes have equal maximum intensity ($I_{\max}$). In single-slit diffraction, the intensity of secondary maxima decreases rapidly as the order increases ($I_0 > I_1 > I_2 \dots$).</p>
+        </div>
+        <div class="final-box">Answer: Three distinct differences presented based on origin, fringe width, and intensity variation.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. Two ideal polaroids $P_1$ and $P_2$ are kept with their pass-axes inclined at an angle $\theta$ to each other. A beam of plane-polarised light of intensity $I_1$ is incident on $P_1$ such that its plane of vibration makes an angle $\alpha$ with the pass-axis of $P_1$. Obtain the expression for the intensity of light emerging from $P_2$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>When plane-polarised light of intensity $I_1$ is incident on polaroid $P_1$ at angle $\alpha$ with its pass-axis, by Malus's law, the intensity emerging from $P_1$ is:</p>
+            <div class="eq-chunk">$$I_A = I_1 \cos^2\alpha$$</div>
+            <p>The emergent light from $P_1$ is plane-polarised parallel to the pass-axis of $P_1$. It now passes through $P_2$, whose pass-axis makes an angle $\theta$ with that of $P_1$.</p>
+            <p>Applying Malus's law at $P_2$:</p>
+            <div class="eq-chunk">
+                $$I_B = I_A \cos^2\theta = I_1 \cos^2\alpha \cos^2\theta$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Intensity of light emerging from $P_2$ is $I_B = I_1 \cos^2\alpha \cos^2\theta$.</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-banner">Section C – Detailed Solutions (25 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. (a) Obtain the conditions for constructive and destructive interference in terms of path difference ($\Delta x$) in Young's double-slit experiment. (b) In a YDSE setup, the slits are separated by $0.28\text{ mm}$ and the screen is placed $1.4\text{ m}$ away. The distance between the central bright fringe and the fourth bright fringe is measured to be $1.2\text{ cm}$. Determine the wavelength of light used in the experiment.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a)</strong> Let two coherent waves of equal frequency have a path difference $\Delta x$. The corresponding phase difference is $\Delta \phi = \frac{2\pi}{\lambda}\,\Delta x$.</p>
+            <p>For <strong>constructive interference</strong> (maximum resultant intensity), $\Delta \phi = 2n\pi$ where $n = 0, 1, 2, \dots$:</p>
+            <div class="eq-chunk">
+                $$\frac{2\pi}{\lambda}\,\Delta x = 2n\pi \implies \Delta x = n\lambda \quad (n = 0, 1, 2, \dots)$$
+            </div>
+            <p>For <strong>destructive interference</strong> (minimum resultant intensity), $\Delta \phi = (2n - 1)\pi$ where $n = 1, 2, 3, \dots$:</p>
+            <div class="eq-chunk">
+                $$\frac{2\pi}{\lambda}\,\Delta x = (2n - 1)\pi \implies \Delta x = (2n - 1)\frac{\lambda}{2} \quad (n = 1, 2, 3, \dots)$$
+            </div>
+            <p><strong>(b)</strong> Given: $d = 0.28\text{ mm} = 2.8 \times 10^{-4}\text{ m}$, $D = 1.4\text{ m}$, and distance of $4^{\text{th}}$ bright fringe $y_4 = 1.2\text{ cm} = 1.2 \times 10^{-2}\text{ m}$.</p>
+            <p>Using $y_4 = \frac{4\lambda D}{d}$:</p>
+            <div class="eq-chunk">
+                $$\lambda = \frac{y_4\,d}{4D} = \frac{1.2 \times 10^{-2} \times 2.8 \times 10^{-4}}{4 \times 1.4}$$
+            </div>
+            <div class="eq-chunk">
+                $$\lambda = \frac{3.36 \times 10^{-6}}{5.6} = 6.0 \times 10^{-7}\text{ m} = 600\text{ nm}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Constructive: $\Delta x = n\lambda$; Destructive: $\Delta x = (2n - 1)\frac{\lambda}{2}$. (b) Wavelength $\lambda = 600\text{ nm}$ ($6 \times 10^{-7}\text{ m}$).</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. (a) Draw a neat labelled diagram showing the intensity distribution curve versus angular position ($\theta$) for single-slit diffraction. (b) Using phasor or wave-division reasoning, obtain the condition for minima (dark fringes) in a single-slit diffraction pattern and show that the angular half-width of the central maximum is $\frac{\lambda}{a}$.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Intensity Distribution Curve vs. Angular Position ($\theta$):</strong></p>
+            <div class="diagram-box">
+                <svg viewBox="0 0 540 205" width="540" height="205" role="img" aria-label="Single-slit diffraction intensity distribution curve">
+                    <!-- Axes -->
+                    <line x1="35" y1="165" x2="505" y2="165" stroke="#000000" stroke-width="1.5"/>
+                    <line x1="270" y1="185" x2="270" y2="20" stroke="#000000" stroke-width="1.5"/>
+                    <!-- Axis Arrows -->
+                    <polygon points="505,165 497,161 497,169" fill="#000000"/>
+                    <polygon points="270,20 266,28 274,28" fill="#000000"/>
+                    <!-- Axis Labels -->
+                    <text x="510" y="169" font-size="12" font-family="Times New Roman" font-weight="bold">θ</text>
+                    <text x="278" y="28" font-size="12" font-family="Times New Roman" font-weight="bold">Intensity (I)</text>
+                    <!-- Diffraction Intensity Curve -->
+                    <path d="M 55 165 Q 85 153 115 165 Q 145 138 175 165 C 215 165 245 36 270 36 C 295 36 325 165 365 165 Q 395 138 425 165 Q 455 153 485 165" fill="none" stroke="#1565c0" stroke-width="2.4"/>
+                    <!-- Peak & Minima Annotations -->
+                    <text x="277" y="45" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">Central Maximum (I₀)</text>
+                    <text x="158" y="180" font-size="11" font-family="Times New Roman">-λ/a</text>
+                    <text x="355" y="180" font-size="11" font-family="Times New Roman">+λ/a</text>
+                    <text x="100" y="180" font-size="11" font-family="Times New Roman">-2λ/a</text>
+                    <text x="415" y="180" font-size="11" font-family="Times New Roman">+2λ/a</text>
+                    <text x="45" y="180" font-size="11" font-family="Times New Roman">-3λ/a</text>
+                    <text x="475" y="180" font-size="11" font-family="Times New Roman">+3λ/a</text>
+                </svg>
+            </div>
+            <p><strong>(b) Condition for Minima &amp; Angular Half-Width:</strong> Consider a slit of width $a$ divided into $2n$ equal zones, each of width $\frac{a}{2n}$. The path difference between rays from the two extreme edges of the slit is $\Delta x = a\sin\theta$.</p>
+            <p>For destructive interference (minima), the path difference between corresponding points in adjacent zones must be $\frac{\lambda}{2}$, so total path difference across $2n$ zones is:</p>
+            <div class="eq-chunk">
+                $$a\sin\theta_n = 2n \left(\frac{\lambda}{2}\right) = n\lambda \quad (n = 1, 2, 3, \dots)$$
+            </div>
+            <p>For the first-order minimum ($n = 1$) and small angles ($\sin\theta_1 \approx \theta_1$):</p>
+            <div class="eq-chunk">
+                $$a\theta_1 = \lambda \implies \theta_1 = \frac{\lambda}{a}$$
+            </div>
+            <p>Since the central maximum extends from $\theta = 0$ to the first minimum $\theta_1$, its angular half-width is $\frac{\lambda}{a}$.</p>
+        </div>
+        <div class="final-box">Answer: Minima occur at $a\sin\theta_n = n\lambda$ ($n = 1, 2, 3, \dots$), and the angular half-width of the central bright maximum is $\frac{\lambda}{a}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) State and prove Brewster's law ($\mu = \tan i_p$) using Snell's law. (b) A beam of unpolarised light falls on the boundary between air and a transparent medium. When the angle of incidence is $53^\circ$, the reflected light is found to be completely plane-polarised. Find the refractive index of the medium and the speed of light in it. (Given $\tan 53^\circ \approx \frac{4}{3}$, $c = 3 \times 10^8\text{ m s}^{-1}$).</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Statement &amp; Proof of Brewster's Law:</strong> Brewster's law states that the refractive index ($\mu$) of a transparent medium is numerically equal to the tangent of the polarising angle ($i_p$) at which reflected light is completely plane-polarised: $\mu = \tan i_p$.</p>
+            <p>At incidence angle $i_p$, the reflected ray and refracted ray are perpendicular to each other ($i_p + r = 90^\circ \implies r = 90^\circ - i_p$). By Snell's law:</p>
+            <div class="eq-chunk">
+                $$\mu = \frac{\sin i_p}{\sin r} = \frac{\sin i_p}{\sin(90^\circ - i_p)} = \frac{\sin i_p}{\cos i_p} = \tan i_p$$
+            </div>
+            <p><strong>(b)</strong> Given $i_p = 53^\circ$ and $\tan 53^\circ \approx \frac{4}{3}$:</p>
+            <div class="eq-chunk">
+                $$\mu = \tan 53^\circ = \frac{4}{3} \approx 1.33$$
+            </div>
+            <p>Speed of light in the medium ($v = \frac{c}{\mu}$):</p>
+            <div class="eq-chunk">
+                $$v = \frac{3 \times 10^8}{4/3} = \frac{9}{4} \times 10^8 = 2.25 \times 10^8\text{ m s}^{-1}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Proved $\mu = \tan i_p$. (b) Refractive index $\mu = \frac{4}{3}$ ($\approx 1.33$) and speed of light $v = 2.25 \times 10^8\text{ m s}^{-1}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q14. Three ideal polaroids $A$, $B$, and $C$ are arranged coaxially. Polaroid $B$ is placed between $A$ and $C$. The pass-axes of $A$ and $C$ are perpendicular to each other, while the pass-axis of $B$ makes an angle of $30^\circ$ with that of $A$. Unpolarised light of intensity $I_0$ is incident on $A$. (a) Find the intensity of light emerging from polaroid $B$. (b) Find the intensity of light emerging from polaroid $C$. (c) What would happen to the final emergent intensity if polaroid $B$ is removed?</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Intensity of plane-polarised light emerging from the first polaroid $A$:</p>
+            <div class="eq-chunk">$$I_A = \frac{I_0}{2}$$</div>
+            <p><strong>(a)</strong> Angle between pass-axes of $A$ and $B$ is $\theta_1 = 30^\circ$. By Malus's law:</p>
+            <div class="eq-chunk">
+                $$I_B = I_A \cos^2 30^\circ = \frac{I_0}{2} \times \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{I_0}{2} \times \frac{3}{4} = \frac{3I_0}{8}$$
+            </div>
+            <p><strong>(b)</strong> Since $A \perp C$ ($90^\circ$) and $B$ is at $30^\circ$ to $A$, the angle between pass-axes of $B$ and $C$ is $\theta_2 = 90^\circ - 30^\circ = 60^\circ$. By Malus's law:</p>
+            <div class="eq-chunk">
+                $$I_C = I_B \cos^2 60^\circ = \frac{3I_0}{8} \times \left(\frac{1}{2}\right)^2 = \frac{3I_0}{8} \times \frac{1}{4} = \frac{3I_0}{32}$$
+            </div>
+            <p><strong>(c)</strong> If polaroid $B$ is removed, polaroids $A$ and $C$ remain crossed ($\theta = 90^\circ$), so $I'_C = I_A \cos^2 90^\circ = 0$ (complete darkness / zero intensity).</p>
+        </div>
+        <div class="final-box">Answer: (a) $I_B = \frac{3I_0}{8}$. (b) $I_C = \frac{3I_0}{32}$. (c) Final emergent intensity becomes zero.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q15. In a Young's double-slit experiment using monochromatic light of wavelength $\lambda = 500\text{ nm}$, the slit separation is $d = 1.0\text{ mm}$ and the screen is at a distance $D = 2.0\text{ m}$. (a) Calculate the fringe width $\beta$. (b) Find the distance of the $3\text{rd}$ dark fringe from the central bright fringe. (c) If a thin transparent mica sheet of thickness $t = 2.0\,\mu\text{m}$ and refractive index $\mu = 1.5$ is introduced in front of one of the slits, calculate the lateral shift of the central bright fringe.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: $\lambda = 500\text{ nm} = 5 \times 10^{-7}\text{ m}$, $d = 1.0\text{ mm} = 10^{-3}\text{ m}$, $D = 2.0\text{ m}$.</p>
+            <p><strong>(a) Fringe width ($\beta$):</strong></p>
+            <div class="eq-chunk">
+                $$\beta = \frac{\lambda D}{d} = \frac{5 \times 10^{-7} \times 2.0}{10^{-3}} = 1.0 \times 10^{-3}\text{ m} = 1.0\text{ mm}$$
+            </div>
+            <p><strong>(b) Distance of the $3\text{rd}$ dark fringe ($n = 3$):</strong></p>
+            <div class="eq-chunk">
+                $$y_{3,\text{dark}} = (2n - 1)\frac{\beta}{2} = (2 \times 3 - 1) \times \frac{1.0\text{ mm}}{2}$$
+            </div>
+            <div class="eq-chunk">
+                $$y_{3,\text{dark}} = 5 \times 0.5\text{ mm} = 2.5\text{ mm}$$
+            </div>
+            <p><strong>(c) Lateral shift ($\Delta y_0$) due to mica sheet:</strong> Given $t = 2.0\,\mu\text{m} = 2.0 \times 10^{-6}\text{ m}$ and $\mu = 1.5$:</p>
+            <div class="eq-chunk">
+                $$\Delta y_0 = \frac{(\mu - 1)\,t\,D}{d} = \frac{(1.5 - 1) \times 2.0 \times 10^{-6} \times 2.0}{10^{-3}}$$
+            </div>
+            <div class="eq-chunk">
+                $$\Delta y_0 = \frac{0.5 \times 4.0 \times 10^{-6}}{10^{-3}} = 2.0 \times 10^{-3}\text{ m} = 2.0\text{ mm}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $\beta = 1.0\text{ mm}$. (b) $3\text{rd}$ dark fringe is at $2.5\text{ mm}$. (c) Lateral shift $\Delta y_0 = 2.0\text{ mm}$ toward the slit covered by the mica sheet.</div>
+    </div>
+
+    <footer class="footer">Created by Team Vardaan</footer>
+</body>
+</html>

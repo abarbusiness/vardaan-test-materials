@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Detailed Solutions</title>
+    
+    <!-- MathJax for rendering Mathematical Equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 210mm; 
+            min-height: 297mm; 
+            margin: 0 auto; 
+            padding: 20mm; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding-bottom: 15px; 
+            padding-top: 15px;
+        }
+        .institute-name { 
+            font-size: 22pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        .test-title {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .section-header { 
+            background-color: #f5f5f5;
+            padding: 8px 15px;
+            font-weight: bold; 
+            margin-top: 30px; 
+            margin-bottom: 20px; 
+            font-size: 13pt; 
+            border-left: 5px solid var(--primary-yellow);
+        }
+        
+        .solution-block { 
+            border-bottom: 1.5px dashed var(--primary-yellow); 
+            padding-bottom: 20px; 
+            margin-bottom: 25px; 
+        }
+        
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+            background-color: #fafafa;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        
+        .q-text {
+            flex-grow: 1;
+            padding-right: 15px;
+            overflow-x: auto; /* Handle long math formulas */
+        }
+        
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        
+        .correct-answer { 
+            color: #2e7d32; 
+            background-color: #e8f5e9; 
+            padding: 8px 12px; 
+            margin: 5px 0 12px 15px; 
+            border-radius: 4px; 
+            font-weight: bold; 
+            display: inline-block; 
+            border: 1px solid #c8e6c9;
+        }
+        
+        .explanation {
+            margin-left: 15px;
+            overflow-x: auto;
+        }
+        
+        .math-steps {
+            background: #fffdf7;
+            padding: 15px;
+            border-left: 3px solid var(--primary-yellow);
+            margin-top: 10px;
+            overflow-x: auto; /* allow chunking/scroll for small screens */
+        }
+
+        .footer { 
+            margin-top: 40px; 
+            text-align: center; 
+            font-size: 10pt; 
+            font-weight: bold; 
+            border-top: 1px solid #ccc; 
+            padding-top: 10px; 
+            color: #555; 
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+            body { 
+                width: 100%; 
+                padding: 12px; 
+                margin: 0; 
+            }
+            .question-header {
+                flex-direction: column;
+            }
+            .marks-badge {
+                margin-top: 10px;
+                align-self: flex-end;
+            }
+            .explanation, .correct-answer {
+                margin-left: 5px;
+            }
+            .math-steps {
+                padding: 10px;
+            }
+        }
+        @media print { 
+            body { width: 100%; margin: 0; padding: 0; -webkit-print-color-adjust: exact; } 
+            .solution-block { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-title">DETAILED SOLUTIONS: MINOR TEST 23</div>
+        <div style="font-size:11pt; margin-top:5px;">Class: 8 ICSE | Subjects: Biology & Mathematics</div>
+    </div>
+
+    <!-- SECTION A: BIOLOGY -->
+    <div class="section-header">SECTION A: BIOLOGY (20 Marks)</div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">1. Define 'blood pressure'. Name the instrument used to measure blood pressure in humans.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <strong>Definition (1 Mark):</strong> Blood pressure is the force or pressure exerted by the circulating blood on the walls of the blood vessels (arteries).<br>
+            <strong>Instrument (1 Mark):</strong> It is measured using an instrument called a <strong>Sphygmomanometer</strong>.
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">2. State any two structural differences between arteries and veins.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="explanation">
+            <strong>Differences (1 Mark each):</strong>
+            <ul>
+                <li><strong>Wall Thickness:</strong> Arteries have thick, muscular, and elastic walls, whereas veins have thin, less muscular walls.</li>
+                <li><strong>Valves:</strong> Arteries do not possess valves (except at the base of the aorta and pulmonary artery), whereas veins have internal valves to prevent the backflow of blood.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">3. Trace the path of deoxygenated blood through the human heart, starting from the vena cava to the lungs.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <strong>Path of deoxygenated blood (1 mark for correct sequence, 2 marks for anatomical accuracy):</strong><br>
+            1. Deoxygenated blood from various body parts is collected by the Superior and Inferior <strong>Vena Cava</strong>.<br>
+            2. It is poured into the <strong>Right Auricle (Right Atrium)</strong>.<br>
+            3. When the Right Auricle contracts, the blood passes through the tricuspid valve into the <strong>Right Ventricle</strong>.<br>
+            4. When the Right Ventricle contracts, the blood is pumped into the <strong>Pulmonary Artery</strong> (passing through the pulmonary semilunar valves).<br>
+            5. The Pulmonary Artery carries this deoxygenated blood to the <strong>Lungs</strong> for oxygenation.
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">4. Give scientific reasons: a) Ventricles have thicker walls than auricles. b) Veins have valves.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="explanation">
+            <strong>a) (1.5 Marks):</strong> Ventricles have thicker muscular walls because they have to pump blood to organs across the entire body (left ventricle) or to the lungs (right ventricle) under high pressure. Auricles, on the other hand, only need to push blood into the adjacent ventricles. <br><br>
+            <strong>b) (1.5 Marks):</strong> Blood flows in veins under very low pressure, often against gravity (e.g., from legs to the heart). The pocket-shaped valves in veins prevent the backflow of blood, ensuring it moves in only one direction—towards the heart.
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">5. Answer the following questions in detail: a) Draw a heart diagram (5M) b) Explain Double Circulation (3M) c) Primary function of RBCs and WBCs (2M)</div>
+            <div class="marks-badge">[10 Marks]</div>
+        </div>
+        <div class="explanation">
+            <strong>a) Diagram of Human Heart (5 Marks):</strong><br>
+            <em>(Teachers Note: Allot 2 marks for neat and proportionate drawing, and 3 marks for correct labeling of parts such as Right Auricle, Left Auricle, Right Ventricle, Left Ventricle, Aorta, Vena Cava, Pulmonary Artery/Vein, or Septum.)</em><br><br>
+            
+            <strong>b) Double Circulation (3 Marks):</strong><br>
+            In humans, the blood passes through the heart <strong>twice</strong> to complete one full cycle of the body. This is called Double Circulation. It consists of two parts:<br>
+            1. <strong>Pulmonary Circulation:</strong> The movement of blood from the right ventricle to the lungs (for oxygenation) and back to the left auricle.<br>
+            2. <strong>Systemic Circulation:</strong> The movement of oxygenated blood from the left ventricle to all body parts and the return of deoxygenated blood to the right auricle.<br><br>
+
+            <strong>c) Functions of RBCs and WBCs (2 Marks):</strong><br>
+            <ul>
+                <li><strong>Function of RBCs (1 Mark):</strong> They transport oxygen from the lungs to all parts of the body using the pigment hemoglobin.</li>
+                <li><strong>Function of WBCs (1 Mark):</strong> They act as the defense mechanism of the body. They fight against invading pathogens and protect the body from diseases.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION B: MATHEMATICS -->
+    <div class="section-header">SECTION B: MATHEMATICS (20 Marks)</div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">6. Solve the following linear equation for \( x \): \( 3x - 5 = 10 \)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="correct-answer">Answer: x = 5</div>
+        <div class="explanation math-steps">
+            <strong>Step-by-step Solution:</strong><br>
+            Given equation: \( 3x - 5 = 10 \)<br>
+            Transpose \(-5\) to the Right Hand Side (RHS):<br>
+            \( 3x = 10 + 5 \)<br>
+            \( 3x = 15 \)<br>
+            Divide both sides by 3:<br>
+            \( x = \frac{15}{3} \)<br>
+            \( x = 5 \)
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">7. If \( 7y + 4 = 25 \), find the value of \( y \).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="correct-answer">Answer: y = 3</div>
+        <div class="explanation math-steps">
+            <strong>Step-by-step Solution:</strong><br>
+            Given equation: \( 7y + 4 = 25 \)<br>
+            Transpose \(+4\) to RHS:<br>
+            \( 7y = 25 - 4 \)<br>
+            \( 7y = 21 \)<br>
+            Divide both sides by 7:<br>
+            \( y = \frac{21}{7} \)<br>
+            \( y = 3 \)
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">8. The sum of three consecutive integers is 36. Formulate a linear equation and find the three integers.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="correct-answer">Answer: The integers are 11, 12, and 13.</div>
+        <div class="explanation math-steps">
+            <strong>Step-by-step Solution:</strong><br>
+            Let the three consecutive integers be \( x \), \( x + 1 \), and \( x + 2 \).<br>
+            According to the condition given in the question, Sum = 36<br>
+            \( x + (x + 1) + (x + 2) = 36 \) (1 Mark for formulation)<br><br>
+            Solving the equation:<br>
+            \( 3x + 3 = 36 \)<br>
+            \( 3x = 33 \)<br>
+            \( x = 11 \) (1 Mark for solving x)<br><br>
+            Therefore, the integers are:<br>
+            1st integer = \( x = 11 \)<br>
+            2nd integer = \( x + 1 = 12 \)<br>
+            3rd integer = \( x + 2 = 13 \)<br>
+            (1 Mark for final integers)
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">9. Solve the following equation: \( \frac{2x + 1}{3} = \frac{x - 2}{2} \)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="correct-answer">Answer: x = -8</div>
+        <div class="explanation math-steps">
+            <strong>Step-by-step Solution:</strong><br>
+            Given: \( \frac{2x + 1}{3} = \frac{x - 2}{2} \)<br>
+            To eliminate the denominators, cross-multiply: (1 Mark)<br>
+            \( 2(2x + 1) = 3(x - 2) \)<br>
+            Expand both sides: (1 Mark)<br>
+            \( 4x + 2 = 3x - 6 \)<br>
+            Transpose the \( x \) terms to the LHS and constants to the RHS:<br>
+            \( 4x - 3x = -6 - 2 \)<br>
+            \( x = -8 \) (1 Mark)
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">10. Solve the following word problems: a) Ages (5M) b) Rectangular Garden (5M)</div>
+            <div class="marks-badge">[10 Marks]</div>
+        </div>
+        <div class="explanation math-steps">
+            <strong>a) Age Problem (5 Marks):</strong><br>
+            Let the present age of the son be \( x \) years.<br>
+            Present age of father = \( 3x \) years. (1 Mark)<br>
+            After 12 years: Son = \( (x + 12) \) | Father = \( (3x + 12) \)<br>
+            According to condition: \( 3x + 12 = 2(x + 12) \) (2 Marks for setup)<br>
+            \( 3x + 12 = 2x + 24 \)<br>
+            \( 3x - 2x = 24 - 12 \)<br>
+            \( x = 12 \) (Son's Age)<br>
+            Father's Age = \( 3(12) = 36 \) years. (2 Marks for final answers)<br><br>
+
+            <strong>b) Rectangular Garden (5 Marks):</strong><br>
+            Let the breadth of the garden be \( x \text{ meters} \).<br>
+            Length = \( (x + 10) \text{ meters} \). (1 Mark)<br>
+            Perimeter = \( 2 \times (\text{Length} + \text{Breadth}) \)<br>
+            \( 100 = 2 \times ((x + 10) + x) \)<br>
+            \( 100 = 2(2x + 10) \) (1 Mark)<br>
+            \( 50 = 2x + 10 \)<br>
+            \( 40 = 2x \Rightarrow x = 20 \text{ m} \) (Breadth) (1 Mark)<br>
+            Length = \( 20 + 10 = 30 \text{ m} \). (1 Mark)<br>
+            Area = Length \(\times\) Breadth = \( 30 \times 20 = 600 \text{ m}^2 \) (1 Mark)
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

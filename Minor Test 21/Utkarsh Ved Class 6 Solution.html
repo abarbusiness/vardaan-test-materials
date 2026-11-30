@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Detailed Solutions</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+            --bg-light: #fefefe;
+        }
+        
+        body { 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: var(--bg-light); 
+            margin: 0 auto; 
+            padding: 20px;
+            max-width: 900px;
+            box-sizing: border-box;
+        }
+
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-top: 3px solid var(--primary-yellow); 
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding: 15px 0; 
+            background-color: #fffde7;
+        }
+        
+        .institute-name { 
+            font-size: clamp(20pt, 5vw, 26pt); 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        
+        .doc-title { 
+            font-size: 14pt; 
+            font-weight: bold; 
+            margin-top: 10px; 
+        }
+
+        .section-title {
+            background: #eee;
+            padding: 10px;
+            margin: 30px 0 20px 0;
+            font-weight: bold;
+            font-size: 14pt;
+            border-left: 5px solid var(--primary-yellow);
+        }
+
+        .solution-block { 
+            border-bottom: 1.5px dashed var(--primary-yellow); 
+            padding-bottom: 20px; 
+            margin-bottom: 25px; 
+            page-break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            gap: 15px;
+        }
+
+        .q-text {
+            font-weight: bold;
+            flex-grow: 1;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            font-weight: bold;
+            white-space: nowrap;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .solution-content {
+            margin-left: 20px;
+            padding: 15px;
+            background-color: #fafafa;
+            border-left: 3px solid #4CAF50;
+            border-radius: 0 4px 4px 0;
+            overflow-x: auto; /* Handles chunking for small screens */
+        }
+
+        /* Responsive Math Display */
+        .math-display {
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding: 5px 0;
+        }
+
+        /* Chunking rules for smaller screens */
+        @media screen and (max-width: 600px) {
+            .q-header {
+                flex-direction: column;
+            }
+            .marks-badge {
+                align-self: flex-start;
+                margin-top: 5px;
+            }
+            .solution-content {
+                margin-left: 5px;
+                padding: 10px;
+            }
+            body { padding: 15px; }
+        }
+        
+        .step { margin-bottom: 8px; }
+        .final-ans { font-weight: bold; color: #2e7d32; margin-top: 10px;}
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" class="watermark" alt="Watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: Minor Test - Integers (Class 6)</div>
+    </div>
+
+    <div class="section-title">SECTION A</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">1. Write the opposite of each of the following: (a) A loss of ₹ 850 (b) 35 km North</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a)</strong> The opposite of "loss" is "profit" or "gain". Therefore, the opposite is: <strong>A profit (or gain) of ₹ 850</strong>. <em>[1 Mark]</em></div>
+            <div class="step"><strong>(b)</strong> The opposite of "North" direction is "South". Therefore, the opposite is: <strong>35 km South</strong>. <em>[1 Mark]</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">2. Represent the following integers on a number line: (a) +4 (b) -3</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Draw a straight horizontal line, mark 0 in the middle. Positive integers are to the right of 0, negative integers are to the left.</div>
+            <pre style="font-family: monospace; overflow-x: auto; background: #fff; padding: 10px; border: 1px solid #ddd;">
+... -4   -3   -2   -1    0    1    2    3    4    5 ...
+     |----|----|----|----|----|----|----|----|----|
+          ^                             ^
+        (-3)                          (+4)
+            </pre>
+            <div class="step"><em>[1 Mark for accurately marking +4, 1 Mark for accurately marking -3]</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">3. Find the sum: \((-15) + (+8) + (-2)\)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="math-display">
+                \[ (-15) + (+8) + (-2) \]
+            </div>
+            <div class="step">Step 1: Group the negative integers together.</div>
+            <div class="math-display">
+                \[ = (-15 - 2) + 8 \]
+            </div>
+            <div class="step">Step 2: Add the negative integers.</div>
+            <div class="math-display">
+                \[ = (-17) + 8 \]
+            </div>
+            <div class="step">Step 3: Add the positive and negative integers (subtract and keep the sign of the larger absolute value).</div>
+            <div class="math-display">
+                \[ = -9 \]
+            </div>
+            <div class="final-ans">Answer: -9</div>
+            <div class="step"><em>[1 Mark for intermediate step, 1 Mark for correct final answer]</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">4. Simplify the following expression: \((-25) - (-10)\)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="math-display">
+                \[ (-25) - (-10) \]
+            </div>
+            <div class="step">Step 1: Subtracting a negative integer is the same as adding its positive opposite.</div>
+            <div class="math-display">
+                \[ = -25 + 10 \]
+            </div>
+            <div class="step">Step 2: Simplify.</div>
+            <div class="math-display">
+                \[ = -15 \]
+            </div>
+            <div class="final-ans">Answer: -15</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">5. Arrange the following integers in ascending order: \( -5,\ 0,\ -8,\ 3,\ -2 \)</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Ascending order means arranging from smallest to largest.</div>
+            <div class="step">The negative integers are always smaller than 0 and positive integers. Among negative integers, the one with the larger numeral value is smaller.</div>
+            <div class="step">Smallest integer = -8</div>
+            <div class="step">Next is -5, then -2, then 0, and the largest is 3.</div>
+            <div class="final-ans">Ascending Order: -8, -5, -2, 0, 3</div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION B</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">6. Subtract the sum of \(-1044\) and \(350\) from \(120\).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Step 1: First, find the sum of \(-1044\) and \(350\).</div>
+            <div class="math-display">
+                \[ \text{Sum} = -1044 + 350 \]
+                \[ \text{Sum} = -694 \]
+            </div>
+            <div class="step"><em>[1.5 Marks for finding the correct sum]</em></div>
+            <div class="step">Step 2: Now, subtract this sum (\(-694\)) from \(120\). Note: "From 120" means 120 is written first.</div>
+            <div class="math-display">
+                \[ = 120 - (-694) \]
+                \[ = 120 + 694 \]
+                \[ = 814 \]
+            </div>
+            <div class="final-ans">Answer: 814</div>
+            <div class="step"><em>[1.5 Marks for correct subtraction and final answer]</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">7. A submarine is situated at 800 m below sea level. If it ascends 250 m, what is its new position? Express your answer as an integer.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step">Sea level is considered as \(0\).</div>
+            <div class="step">Initial position below sea level = \(-800\text{ m}\). <em>[1 Mark]</em></div>
+            <div class="step">It ascends (moves up), which is represented by a positive integer = \(+250\text{ m}\).</div>
+            <div class="step">New position = Initial position + Ascent</div>
+            <div class="math-display">
+                \[ = -800 + 250 \]
+                \[ = -550\text{ m} \]
+            </div>
+            <div class="final-ans">Answer: The new position is -550 m (or 550 m below sea level).</div>
+            <div class="step"><em>[2 Marks for calculation and correct final integer]</em></div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">8. Fill in the blanks with \(>\), \(<\), or \(=\) sign. (a) \((-3) + (-6)\) ____ \((-3) - (-6)\) (b) \(45 - (-11)\) ____ \(57 + (-4)\)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a)</strong> Solve Left Hand Side (LHS) and Right Hand Side (RHS) first.</div>
+            <div class="math-display">
+                LHS = \(-3 - 6 = -9\)<br>
+                RHS = \(-3 + 6 = 3\)
+            </div>
+            <div class="step">Since \(-9 < 3\), the sign is \(<\).</div>
+            <div class="final-ans">(-3) + (-6) &lt; (-3) - (-6)</div>
+            <div class="step" style="margin-top: 15px;"><strong>(b)</strong> Solve LHS and RHS.</div>
+            <div class="math-display">
+                LHS = \(45 + 11 = 56\)<br>
+                RHS = \(57 - 4 = 53\)
+            </div>
+            <div class="step">Since \(56 > 53\), the sign is \(>\).</div>
+            <div class="final-ans">45 - (-11) &gt; 57 + (-4)</div>
+            <div class="step"><em>[1.5 Marks for each correct part with working]</em></div>
+        </div>
+    </div>
+
+    <div class="section-title">SECTION C</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">11. In a class quiz, positive marks are given for correct answers and negative marks for incorrect answers. Scores in five rounds: 25, -5, -10, 15, and 10.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) What was his total score at the end? (3 Marks)</strong></div>
+            <div class="step">To find the total score, add all the marks from the five rounds.</div>
+            <div class="math-display">
+                \[ \text{Total Score} = 25 + (-5) + (-10) + 15 + 10 \]
+            </div>
+            <div class="step">Group positive and negative integers:</div>
+            <div class="math-display">
+                \[ = (25 + 15 + 10) + (-5 - 10) \]
+                \[ = (50) + (-15) \]
+                \[ = 35 \]
+            </div>
+            <div class="final-ans">Jack's total score at the end is 35.</div>
+            
+            <hr style="border-top: 1px dashed #ccc; margin: 15px 0;">
+            
+            <div class="step"><strong>(b) How many more marks does he need to reach a target score of 50? (2 Marks)</strong></div>
+            <div class="step">Target Score = \(50\)</div>
+            <div class="step">Current Score = \(35\)</div>
+            <div class="math-display">
+                \[ \text{Marks Needed} = \text{Target Score} - \text{Current Score} \]
+                \[ \text{Marks Needed} = 50 - 35 = 15 \]
+            </div>
+            <div class="final-ans">Jack needs 15 more marks.</div>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">13. Solve the following: (a) Simplify: \([(-13) - (-27)] + [-25 - (-40)]\) (b) What must be added to \(-35\) to get \(15\)?</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-content">
+            <div class="step"><strong>(a) Simplify (3 Marks)</strong></div>
+            <div class="math-display">
+                \[ [(-13) - (-27)] + [-25 - (-40)] \]
+            </div>
+            <div class="step">Step 1: Simplify the innermost brackets (subtracting a negative is adding a positive).</div>
+            <div class="math-display">
+                \[ = [-13 + 27] + [-25 + 40] \]
+            </div>
+            <div class="step">Step 2: Solve inside the square brackets.</div>
+            <div class="math-display">
+                \[ = [14] + [15] \]
+            </div>
+            <div class="step">Step 3: Add the results.</div>
+            <div class="math-display">
+                \[ = 29 \]
+            </div>
+            <div class="final-ans">Answer (a): 29</div>
+
+            <hr style="border-top: 1px dashed #ccc; margin: 15px 0;">
+
+            <div class="step"><strong>(b) What must be added to -35 to get 15? (2 Marks)</strong></div>
+            <div class="step">Let the number to be added be \(x\).</div>
+            <div class="math-display">
+                \[ -35 + x = 15 \]
+                \[ x = 15 - (-35) \]
+                \[ x = 15 + 35 \]
+                \[ x = 50 \]
+            </div>
+            <div class="final-ans">Answer (b): 50 must be added.</div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 7 ICSE Mathematics: Probability)</title>
+    
+    <!-- MathJax for Mathematical Equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 22px;
+            margin-bottom: 14px;
+            font-size: 12pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 5px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 18px;
+            padding: 13px 15px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        .step {
+            margin: 5px 0;
+        }
+
+        .final-ans {
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 3px;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25 (SOLUTIONS &amp; MARKING SCHEME)</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (ICSE)</span>
+            <span>Subject: Mathematics (Probability)</span>
+            <span>Duration: 1 Hour | Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: 10 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION A — SOLUTIONS (10 Marks)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Fill in the blanks on basic properties of probability.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) The probability of a sure (certain) event is <strong>$1$</strong>.</div>
+            <div class="step">(b) The probability of an impossible event is <strong>$0$</strong>.</div>
+            <div class="step">(c) The probability of any event always lies between <strong>$0$</strong> and <strong>$1$</strong> ($0 \le P(E) \le 1$).</div>
+            <div class="step">(d) $P(\text{not } E) = 1 - P(E) = 1 - 0.35 =$ <strong>$0.65$</strong>.</div>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Classify events as Sure Event, Impossible Event, or Possible Event.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) Getting the number $8$ on a standard six-faced die (faces $1$ to $6$) $\rightarrow$ <strong>Impossible Event</strong>.</div>
+            <div class="step">(b) Tuesday coming immediately after Monday $\rightarrow$ <strong>Sure Event</strong>.</div>
+            <div class="step">(c) Getting a Head when tossing a fair coin $\rightarrow$ <strong>Possible (Chance) Event</strong>.</div>
+            <div class="step">(d) Drawing a blue ball from a bag containing only red balls $\rightarrow$ <strong>Impossible Event</strong>.</div>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Tossing a fair coin once: sample space and probabilities of Head and Tail.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Sample Space $S = \{H, T\}$, so Total number of possible outcomes $= 2$.</div>
+            <div class="step">Formula: $P(E) = \dfrac{\text{Number of favourable outcomes}}{\text{Total number of possible outcomes}}$</div>
+            <div class="step">(a) $P(\text{Head}) = \dfrac{1}{2}$</div>
+            <div class="step">(b) $P(\text{Tail}) = \dfrac{1}{2}$</div>
+            <div class="final-ans">Answer: $S = \{H, T\}$; &nbsp; (a) $\frac{1}{2}$ &nbsp;&nbsp; (b) $\frac{1}{2}$</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. Bag containing $3$ red marbles and $5$ green marbles.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total number of marbles $= 3 + 5 = 8$.</div>
+            <div class="step">(a) Number of red marbles $= 3 \implies P(\text{red marble}) = \dfrac{3}{8}$</div>
+            <div class="step">(b) Number of green marbles $= 5 \implies P(\text{green marble}) = \dfrac{5}{8}$</div>
+            <div class="final-ans">Answer: (a) $\frac{3}{8}$ &nbsp;&nbsp; (b) $\frac{5}{8}$</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Choosing a letter from the word "MATHS".</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Letters in "MATHS": $\{M, A, T, H, S\} \implies \text{Total outcomes} = 5$.</div>
+            <div class="step">(a) Letter <strong>M</strong> occurs $1$ time $\implies P(\text{M}) = \dfrac{1}{5}$</div>
+            <div class="step">(b) Vowels in "MATHS" $= \{A\}$ ($1$ vowel) $\implies P(\text{vowel}) = \dfrac{1}{5}$</div>
+            <div class="final-ans">Answer: (a) $\frac{1}{5}$ &nbsp;&nbsp; (b) $\frac{1}{5}$</div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: 15 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION B — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. Rolling a fair six-faced die once.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">All possible outcomes $= \{1, 2, 3, 4, 5, 6\} \implies \text{Total outcomes} = 6$.</div>
+            <div class="step">(a) Favourable outcome for number $4$ is $\{4\}$ ($1$ outcome):
+                $$P(4) = \frac{1}{6}$$
+            </div>
+            <div class="step">(b) Even numbers $= \{2, 4, 6\}$ ($3$ outcomes):
+                $$P(\text{even number}) = \frac{3}{6} = \frac{1}{2}$$
+            </div>
+            <div class="step">(c) Numbers greater than $4 = \{5, 6\}$ ($2$ outcomes):
+                $$P(\text{number} > 4) = \frac{2}{6} = \frac{1}{3}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{1}{6}$ &nbsp;&nbsp; (b) $\frac{1}{2}$ &nbsp;&nbsp; (c) $\frac{1}{3}$</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. Tossing two fair coins together once.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">All possible outcomes $= \{HH, HT, TH, TT\} \implies \text{Total outcomes} = 4$.</div>
+            <div class="step">(a) Two Heads $= \{HH\}$ ($1$ outcome):
+                $$P(\text{two Heads}) = \frac{1}{4}$$
+            </div>
+            <div class="step">(b) No Head (both Tails) $= \{TT\}$ ($1$ outcome):
+                $$P(\text{no Head}) = \frac{1}{4}$$
+            </div>
+            <div class="step">(c) Exactly one Head $= \{HT, TH\}$ ($2$ outcomes):
+                $$P(\text{exactly one Head}) = \frac{2}{4} = \frac{1}{2}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{1}{4}$ &nbsp;&nbsp; (b) $\frac{1}{4}$ &nbsp;&nbsp; (c) $\frac{1}{2}$</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. Picking a slip numbered from $1$ to $10$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total possible outcomes $= 10$ (numbers $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$).</div>
+            <div class="step">(a) Number $7$ occurs once:
+                $$P(7) = \frac{1}{10}$$
+            </div>
+            <div class="step">(b) Multiples of $3$ from $1$ to $10 = \{3, 6, 9\}$ ($3$ outcomes):
+                $$P(\text{multiple of } 3) = \frac{3}{10}$$
+            </div>
+            <div class="step">(c) Numbers less than $5 = \{1, 2, 3, 4\}$ ($4$ outcomes):
+                $$P(\text{number} < 5) = \frac{4}{10} = \frac{2}{5}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{1}{10}$ &nbsp;&nbsp; (b) $\frac{3}{10}$ &nbsp;&nbsp; (c) $\frac{2}{5}$</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Selecting a class monitor from $18$ girls and $12$ boys.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total number of students $= 30$ (Girls $= 18$, Boys $= 12$).</div>
+            <div class="step">(a) Probability that the selected monitor is a girl:
+                $$P(\text{girl}) = \frac{18}{30} = \frac{3}{5}$$
+            </div>
+            <div class="step">(b) Probability that the selected monitor is a boy:
+                $$P(\text{boy}) = \frac{12}{30} = \frac{2}{5}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{3}{5}$ &nbsp;&nbsp; (b) $\frac{2}{5}$</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. Spinning wheel with $8$ equal sectors numbered $1$ to $8$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total number of sectors $= 8$ ($\{1, 2, 3, 4, 5, 6, 7, 8\}$).</div>
+            <div class="step">(a) Odd numbers $= \{1, 3, 5, 7\}$ ($4$ outcomes):
+                $$P(\text{odd number}) = \frac{4}{8} = \frac{1}{2}$$
+            </div>
+            <div class="step">(b) Prime numbers $= \{2, 3, 5, 7\}$ ($4$ outcomes; note: $1$ is not prime):
+                $$P(\text{prime number}) = \frac{4}{8} = \frac{1}{2}$$
+            </div>
+            <div class="step">(c) Number $9$ is not on the wheel ($0$ outcomes — impossible event):
+                $$P(9) = \frac{0}{8} = 0$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{1}{2}$ &nbsp;&nbsp; (b) $\frac{1}{2}$ &nbsp;&nbsp; (c) $0$</div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION C: 15 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION C — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. Jar containing $6$ red, $5$ yellow, $4$ green, and $5$ orange candies.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total number of candies $= 6 + 5 + 4 + 5 = 20$.</div>
+            <div class="step">(a) Red candies $= 6$:
+                $$P(\text{red}) = \frac{6}{20} = \frac{3}{10}$$
+            </div>
+            <div class="step">(b) Green candies $= 4$:
+                $$P(\text{green}) = \frac{4}{20} = \frac{1}{5}$$
+            </div>
+            <div class="step">(c) Yellow or orange candies $= 5 + 5 = 10$:
+                $$P(\text{yellow or orange}) = \frac{10}{20} = \frac{1}{2}$$
+            </div>
+            <div class="step">(d) Not a red candy $= 20 - 6 = 14$ (or $1 - \frac{3}{10} = \frac{7}{10}$):
+                $$P(\text{not red}) = \frac{14}{20} = \frac{7}{10}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{3}{10}$ &nbsp;&nbsp; (b) $\frac{1}{5}$ &nbsp;&nbsp; (c) $\frac{1}{2}$ &nbsp;&nbsp; (d) $\frac{7}{10}$</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Empirical probability from tossing a coin $100$ times.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Total number of trials $= 100$.</div>
+            <div class="step">Number of Heads $= 56$, Number of Tails $= 44$.</div>
+            <div class="step">(a) Empirical probability of getting a Head:
+                $$P(\text{Head}) = \frac{56}{100} = \frac{14}{25} \text{ (or } 0.56\text{)}$$
+            </div>
+            <div class="step">(b) Empirical probability of getting a Tail:
+                $$P(\text{Tail}) = \frac{44}{100} = \frac{11}{25} \text{ (or } 0.44\text{)}$$
+            </div>
+            <div class="step">(c) Verification:
+                $$P(\text{Head}) + P(\text{Tail}) = \frac{14}{25} + \frac{11}{25} = \frac{25}{25} = 1 \quad (\text{Hence verified})$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{14}{25}$ &nbsp;&nbsp; (b) $\frac{11}{25}$ &nbsp;&nbsp; (c) Sum $= 1$ (Verified)</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Drawing a card from the letters of the word "PROBABILITY".</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Letters in "PROBABILITY": $P, R, O, B, A, B, I, L, I, T, Y \implies \text{Total cards} = 11$.</div>
+            <div class="step">(a) Letter <strong>B</strong> appears $2$ times:
+                $$P(\text{B}) = \frac{2}{11}$$
+            </div>
+            <div class="step">(b) Letter <strong>I</strong> appears $2$ times:
+                $$P(\text{I}) = \frac{2}{11}$$
+            </div>
+            <div class="step">(c) Vowels in "PROBABILITY" $= \{O, A, I, I\}$ ($4$ cards):
+                $$P(\text{vowel}) = \frac{4}{11}$$
+            </div>
+            <div class="step">(d) Consonants in "PROBABILITY" $= \{P, R, B, B, L, T, Y\}$ ($7$ cards):
+                $$P(\text{consonant}) = \frac{7}{11}$$
+            </div>
+            <div class="final-ans">Answer: (a) $\frac{2}{11}$ &nbsp;&nbsp; (b) $\frac{2}{11}$ &nbsp;&nbsp; (c) $\frac{4}{11}$ &nbsp;&nbsp; (d) $\frac{7}{11}$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

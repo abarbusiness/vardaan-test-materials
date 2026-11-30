@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Solutions</title>
+    <!-- MathJax for rendering genetic ratios and formulas -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            min-height: 297mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: Arial, Helvetica, sans-serif; 
+            font-size: 11pt; 
+            line-height: 1.6; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.05; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding-bottom: 15px; 
+            padding-top: 15px;
+        }
+        .institute-name { 
+            font-size: 24pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        .test-name { 
+            font-size: 14pt; 
+            font-weight: bold; 
+            margin-top: 8px; 
+        }
+        
+        .solution-block { 
+            border-bottom: 1.5px dashed var(--primary-yellow); 
+            padding-bottom: 20px; 
+            margin-bottom: 25px; 
+        }
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            font-weight: bold;
+            margin-bottom: 12px;
+            font-size: 12pt;
+        }
+        .q-text {
+            flex-grow: 1;
+            padding-right: 15px;
+        }
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 10pt;
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .solution-detail {
+            margin-left: 20px;
+            color: #333;
+        }
+        .marking-scheme {
+            color: #d32f2f;
+            font-style: italic;
+            font-size: 10pt;
+        }
+        .punnett-table {
+            border-collapse: collapse;
+            margin: 15px 0;
+            text-align: center;
+        }
+        .punnett-table th, .punnett-table td {
+            border: 1px solid #000;
+            padding: 10px 20px;
+        }
+        .punnett-table th {
+            background-color: #f5f5f5;
+        }
+        .math-overflow {
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding-bottom: 5px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body { padding: 15px; font-size: 11pt; }
+            .institute-name { font-size: 18pt; }
+            .question-header { flex-direction: column; }
+            .marks-badge { margin-top: 8px; align-self: flex-start; }
+            .solution-detail { margin-left: 10px; }
+        }
+        @media (max-width: 480px) {
+            body { padding: 10px; font-size: 10.5pt; }
+            .institute-name { font-size: 16pt; }
+            .watermark { width: 90%; }
+        }
+        @media print { 
+            body { width: 100%; margin: 0; padding: 0; -webkit-print-color-adjust: exact; } 
+            .watermark { opacity: 0.05 !important; }
+            .solution-block { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTIONS: Minor Test 23</div>
+    </div>
+
+    <!-- SECTION A SOLUTIONS -->
+    <h2 style="text-align: center; text-decoration: underline;">SECTION A</h2>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q1. Define the terms 'Genetics' and 'Heredity'.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>Genetics:</strong> The branch of biology that deals with the study of heredity and variations is called genetics. <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>Heredity:</strong> The process of transmission of characters or traits from parents to their offspring is called heredity. <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q2. What are genes? Where are they located in a cell?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>Genes:</strong> A gene is a specific segment of DNA that provides the instructions for making a particular protein, thereby expressing a specific trait. It is the basic unit of heredity. <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>Location:</strong> Genes are located on the chromosomes present inside the nucleus of a cell. <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q3. Briefly explain the terms 'Homozygous' and 'Heterozygous' with an example of each.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>Homozygous:</strong> A condition where an organism has two identical alleles for a particular trait. Example: \( TT \) (Pure Tall) or \( tt \) (Pure Dwarf). <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>Heterozygous:</strong> A condition where an organism has two different alleles for a particular trait. Example: \( Tt \) (Hybrid Tall). <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q4. State the genotype of a pure tall pea plant and a pure dwarf pea plant using standard notation.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p>Genotype of a pure tall pea plant: <strong>\( TT \)</strong> <span class="marking-scheme">(1 Mark)</span></p>
+            <p>Genotype of a pure dwarf pea plant: <strong>\( tt \)</strong> <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q5. In a certain species of plant, red flower color (\( R \)) is dominant over white flower color (\( r \)). What is the phenotype of a plant with the genotype \( Rr \)?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p>The phenotype of a plant with the genotype \( Rr \) will be <strong>Red flowers</strong>. <span class="marking-scheme">(1 Mark)</span></p>
+            <p><em>Reasoning: Since \( R \) (red) is dominant, it masks the expression of the recessive \( r \) allele.</em> <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+    <!-- SECTION B SOLUTIONS -->
+    <h2 style="text-align: center; text-decoration: underline;">SECTION B</h2>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q6. Explain Mendel's Law of Dominance. Provide an example to support your answer.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>Law of Dominance:</strong> Out of a pair of contrasting alleles for a trait, only one expresses itself in the heterozygous (\( F_1 \)) individual. The allele that expresses itself is called dominant, and the one that remains hidden is called recessive. <span class="marking-scheme">(1.5 Marks)</span></p>
+            <p><strong>Example:</strong> When a pure tall plant (\( TT \)) is crossed with a pure dwarf plant (\( tt \)), all the offspring in the \( F_1 \) generation are tall (\( Tt \)). Since only the tallness trait is expressed, it shows that tallness is dominant over dwarfness. <span class="marking-scheme">(1.5 Marks)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q7. Give any three reasons why Gregor Mendel chose the garden pea plant (\( Pisum \ sativum \)) for his experiments.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p>Mendel selected the garden pea plant because: <em>(Any three points)</em></p>
+            <ul>
+                <li>Pea plants have a short life cycle, making it possible to study several generations in a short period.</li>
+                <li>They possess several easily detectable contrasting traits (e.g., tall/dwarf, round/wrinkled seeds).</li>
+                <li>They naturally undergo self-pollination but can easily be cross-pollinated artificially.</li>
+                <li>They produce a large number of seeds in one generation.</li>
+            </ul>
+            <p><span class="marking-scheme">(1 Mark for each correct reason = 3 Marks)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q8. A pure black-furred mouse (\( BB \)) is crossed with a pure white-furred mouse (\( bb \)). (a) What will be the fur color of their offspring in the \( F_1 \) generation? (b) State the reason for your answer.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p>(a) All offspring in the \( F_1 \) generation will have <strong>Black fur</strong> (Genotype: \( Bb \)). <span class="marking-scheme">(1.5 Marks)</span></p>
+            <p>(b) <strong>Reason:</strong> According to the Law of Dominance, the trait that appears in the \( F_1 \) generation is dominant. Since the offspring inherit one allele for black fur (\( B \)) and one for white fur (\( b \)), the dominant black allele (\( B \)) expresses itself, masking the recessive white allele. <span class="marking-scheme">(1.5 Marks)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q9. Define the terms 'Phenotype' and 'Genotype'. State the phenotypic and genotypic ratio of the \( F_2 \) generation in a standard monohybrid cross.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>Genotype:</strong> It refers to the genetic makeup or composition of an organism for a particular trait. (e.g., \( TT \) or \( Tt \)). <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>Phenotype:</strong> It refers to the observable physical characteristic or expression of a trait in an organism. (e.g., Tall or Dwarf). <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>\( F_2 \) Phenotypic Ratio:</strong> \( 3:1 \) (Dominant : Recessive) <span class="marking-scheme">(0.5 Mark)</span></p>
+            <p><strong>\( F_2 \) Genotypic Ratio:</strong> \( 1:2:1 \) (Homozygous Dominant : Heterozygous : Homozygous Recessive) <span class="marking-scheme">(0.5 Mark)</span></p>
+        </div>
+    </div>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q10. How do traits get expressed? Briefly explain the cellular mechanism starting from DNA.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p>Traits are expressed through the following cellular mechanism:</p>
+            <ol>
+                <li><strong>DNA contains information:</strong> Cellular DNA is the information source for making proteins in the cell. <span class="marking-scheme">(1 Mark)</span></li>
+                <li><strong>Genes code for proteins:</strong> A specific section of DNA that provides information for one protein is called a gene. <span class="marking-scheme">(1 Mark)</span></li>
+                <li><strong>Proteins control traits:</strong> The synthesized proteins (often acting as enzymes) control specific biochemical processes in the body. The efficiency of these processes determines the characteristic (trait) expressed by the organism. <span class="marking-scheme">(1 Mark)</span></li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- SECTION C SOLUTIONS -->
+    <h2 style="text-align: center; text-decoration: underline;">SECTION C</h2>
+
+    <div class="solution-block">
+        <div class="question-header">
+            <div class="q-text">Q11. A heterozygous tall plant (\( Tt \)) is crossed with a dwarf plant (\( tt \)). (a) Draw a Punnett square to show this cross. (b) Determine the phenotypic and genotypic ratios of the offspring produced. (c) Which Mendelian law is demonstrated when the alleles \( T \) and \( t \) separate during gamete formation?</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="solution-detail">
+            <p><strong>(a) Punnett Square for \( Tt \times tt \):</strong></p>
+            <p><strong>Parents:</strong> Heterozygous Tall (\( Tt \)) \( \times \) Dwarf (\( tt \))</p>
+            <p><strong>Gametes:</strong> \( T \) , \( t \) (from Tall parent) and \( t \) (from Dwarf parent)</p>
+            
+            <div class="math-overflow">
+                <table class="punnett-table">
+                    <tr>
+                        <th>Gametes \( \rightarrow \) <br> \( \downarrow \)</th>
+                        <th>\( T \)</th>
+                        <th>\( t \)</th>
+                    </tr>
+                    <tr>
+                        <th>\( t \)</th>
+                        <td><strong>\( Tt \)</strong><br>(Tall)</td>
+                        <td><strong>\( tt \)</strong><br>(Dwarf)</td>
+                    </tr>
+                    <tr>
+                        <th>\( t \)</th>
+                        <td><strong>\( Tt \)</strong><br>(Tall)</td>
+                        <td><strong>\( tt \)</strong><br>(Dwarf)</td>
+                    </tr>
+                </table>
+            </div>
+            <p><span class="marking-scheme">(2 Marks for correct Punnett Square)</span></p>
+            
+            <p><strong>(b) Ratios:</strong></p>
+            <p><strong>Genotypic Ratio:</strong> \( 2 Tt : 2 tt \) which simplifies to <strong>\( 1:1 \)</strong>. <span class="marking-scheme">(1 Mark)</span></p>
+            <p><strong>Phenotypic Ratio:</strong> 2 Tall : 2 Dwarf which simplifies to <strong>\( 1:1 \)</strong>. <span class="marking-scheme">(1 Mark)</span></p>
+            
+            <p><strong>(c) Mendelian Law:</strong></p>
+            <p>The separation of the alleles \( T \) and \( t \) during gamete formation demonstrates the <strong>Law of Segregation</strong>. <span class="marking-scheme">(1 Mark)</span></p>
+        </div>
+    </div>
+
+</body>
+</html>

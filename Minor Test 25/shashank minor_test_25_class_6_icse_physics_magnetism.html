@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 6 ICSE Physics: Magnetism)</title>
+    
+    <!-- MathJax for Scientific Notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 22px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12.5pt;
+            background-color: #f4f4f4;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        .diagram-box {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        .diagram-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 6 (ICSE)</span>
+            <span>Subject: Physics (Magnetism)</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory and strictly based on the Class 6 ICSE Physics syllabus.</li>
+                <li>The question paper consists of 13 questions divided into three sections: <strong>Section A</strong> (10 Marks), <strong>Section B</strong> (15 Marks), and <strong>Section C</strong> (15 Marks).</li>
+                <li>Write neat, point-wise answers and draw labelled diagrams wherever required.</li>
+                <li>Marks allotted to each question are indicated in brackets on the right-hand side.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: 10 MARKS (5 Questions x 2 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Short Answer Questions — 2 Marks Each)</span>
+    </div>
+
+    <!-- Q1 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Define a <strong>magnet</strong>. Name the naturally occurring magnetic ore and give two shapes of artificial magnets commonly used in laboratories.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Classify the following materials into <strong>Magnetic</strong> and <strong>Non-magnetic</strong> substances:
+                <div class="sub-question">Iron nail, Copper wire, Cobalt strip, Wooden ruler, Nickel coin, Glass rod, Steel spoon, Plastic comb.</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                What are the <strong>poles of a magnet</strong>? Where are they located in a bar magnet, and how can their positions be demonstrated using iron filings?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                State the <strong>Law of Magnetic Poles</strong>. What happens if a bar magnet is broken into two equal halves?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                What is a <strong>magnetic compass</strong>? State its construction briefly and mention its main practical use.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: 15 MARKS (5 Questions x 3 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Conceptual &amp; Reasoning Questions — 3 Marks Each)</span>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                "Repulsion is the sure test of magnetism." Explain this statement with an example. Suppose you are given two identical iron bars, one magnetized and the other unmagnetized; how will you identify the magnet without using any other magnet or thread?
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                State three points of difference between <strong>Natural Magnets</strong> and <strong>Artificial Magnets</strong>.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                State three ways by which a magnet can lose its magnetic properties (demagnetization).
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                Give a scientific reason for each of the following:
+                <div class="sub-question">(a) A freely suspended bar magnet always aligns itself in the geographic North–South direction.</div>
+                <div class="sub-question">(b) Magnetic keepers are made of soft iron rather than steel or wood.</div>
+                <div class="sub-question">(c) Watches, mobile phones, and ATM cards should be kept away from strong magnets.</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                Distinguish between a <strong>Permanent Magnet</strong> and a <strong>Temporary Magnet (Electromagnet)</strong> in any three points.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION C: 15 MARKS (3 Questions x 5 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Long Answer &amp; Diagram-Based Questions — 5 Marks Each)</span>
+    </div>
+
+    <!-- Q11 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                Describe the <strong>Single Touch Method</strong> of magnetizing an iron bar with the help of a neat, labelled diagram. Clearly mention the polarity developed at both ends of the iron bar.
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                <div class="sub-question">(a) What is an <strong>electromagnet</strong>? Describe how you can make a simple electromagnet in the laboratory using an iron nail, insulated copper wire, and a battery.</div>
+                <div class="sub-question">(b) State two ways to increase the magnetic strength of an electromagnet.</div>
+                <div class="sub-question">(c) Mention two important uses of electromagnets in daily life or industry.</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                <div class="sub-question">(a) Explain with a neat diagram how a pair of bar magnets should be safely stored using <strong>magnetic keepers</strong>.</div>
+                <div class="sub-question">(b) Look at the arrangement of three bar magnets placed in a line as shown below, where poles <strong>A</strong> and <strong>B</strong> attract each other, while poles <strong>C</strong> and <strong>D</strong> repel each other. If pole <strong>X</strong> is the <strong>North pole</strong>, identify the polarity of poles <strong>A, B, C, D,</strong> and <strong>Y</strong>.</div>
+                <div class="diagram-box">
+                    <svg width="460" height="75" viewBox="0 0 460 75" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Magnet 1 -->
+                        <rect x="15" y="20" width="110" height="32" fill="#f8f9fa" stroke="#000" stroke-width="1.5"/>
+                        <line x1="70" y1="20" x2="70" y2="52" stroke="#000" stroke-dasharray="3,3"/>
+                        <text x="28" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">X (N)</text>
+                        <text x="95" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">A</text>
+                        <!-- Gap 1 -->
+                        <text x="145" y="40" font-family="Times New Roman" font-size="11" font-style="italic">Attract</text>
+                        <!-- Magnet 2 -->
+                        <rect x="190" y="20" width="110" height="32" fill="#f8f9fa" stroke="#000" stroke-width="1.5"/>
+                        <line x1="245" y1="20" x2="245" y2="52" stroke="#000" stroke-dasharray="3,3"/>
+                        <text x="205" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">B</text>
+                        <text x="275" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">C</text>
+                        <!-- Gap 2 -->
+                        <text x="310" y="40" font-family="Times New Roman" font-size="11" font-style="italic">Repel</text>
+                        <!-- Magnet 3 -->
+                        <rect x="345" y="20" width="100" height="32" fill="#f8f9fa" stroke="#000" stroke-width="1.5"/>
+                        <line x1="395" y1="20" x2="395" y2="52" stroke="#000" stroke-dasharray="3,3"/>
+                        <text x="360" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">D</text>
+                        <text x="422" y="41" font-family="Times New Roman" font-size="14" font-weight="bold">Y</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

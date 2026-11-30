@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Wave Optics Question Paper</title>
+    <script>
+        /* Configure MathJax v3 for inline and display LaTeX equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --border-light: #d0d0d0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Fixed centered watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header block */
+        .header {
+            text-align: center;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .test-name {
+            font-size: 13.5pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px 16px;
+            margin-top: 14px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #000000;
+            padding: 7px 4px;
+        }
+
+        .instructions {
+            margin-top: 10px;
+            font-size: 10.5pt;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .instructions li {
+            margin-bottom: 3px;
+        }
+
+        /* Section headers */
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12.5pt;
+            background-color: #fffdf5;
+            border-left: 4px solid var(--primary-yellow);
+            padding: 6px 10px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Question layout */
+        .question-container {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .q-num {
+            font-weight: bold;
+            min-width: 34px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            margin-left: 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sub-question {
+            margin-left: 16px;
+            margin-top: 6px;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            padding: 2px 0;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid var(--border-light);
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 19pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 12px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15.5pt;
+                letter-spacing: 0.4px;
+            }
+            .test-name {
+                font-size: 11.5pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                font-size: 10pt;
+                gap: 4px;
+            }
+            .question-container {
+                flex-wrap: wrap;
+            }
+            .q-content {
+                flex-basis: calc(100% - 42px);
+            }
+            .q-marks {
+                margin-left: 42px;
+                margin-top: 4px;
+                font-size: 0.95em;
+                color: #333333;
+            }
+            .sub-question {
+                margin-left: 8px;
+            }
+        }
+
+        /* Clean A4 print formatting */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Question Paper Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST: WAVE OPTICS (CBSE BOARD PATTERN)</div>
+        <div class="exam-details">
+            <span>Class: XII (CBSE)</span>
+            <span>Subject: Physics (042)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 50</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory. There is no overall choice; internal choices are provided where indicated.</li>
+                <li>The question paper has three sections: Section A (5 &times; 2 = 10 Marks), Section B (5 &times; 3 = 15 Marks), and Section C (5 &times; 5 = 25 Marks).</li>
+                <li>Use clear ray/wavefront diagrams wherever required and express final numerical answers with proper SI units.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Short Answer Type – I: Attempt all questions – 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q1.</div>
+        <div class="q-content">
+            In Young's double-slit experiment (YDSE), what happens to the fringe width if:
+            <div class="sub-question">(a) the distance between the slits and the screen is doubled, and</div>
+            <div class="sub-question">(b) the entire apparatus is immersed in a liquid of refractive index $\mu = \frac{4}{3}$?</div>
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q2.</div>
+        <div class="q-content">
+            State Malus's law for plane-polarised light. If unpolarised light of intensity $I_0$ is incident on a polaroid and the emergent light passes through a second polaroid whose pass-axis makes an angle of $60^\circ$ with the first, find the intensity of light emerging from the second polaroid.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q3.</div>
+        <div class="q-content">
+            Define Brewster's angle. When light is incident at the polarising angle on a transparent medium, what is the angle between the reflected ray and the refracted ray? Give a brief reason.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q4.</div>
+        <div class="q-content">
+            Why is the central bright fringe in a single-slit diffraction pattern wider than any other secondary maximum on either side?
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q5.</div>
+        <div class="q-content">
+            Two coherent sources produce interference fringes on a screen. If the ratio of intensities of the two sources is $9 : 1$, find the ratio of maximum to minimum intensity in the resulting interference pattern.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type – II: Attempt all questions – 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q6.</div>
+        <div class="q-content">
+            Derive the expression for fringe width ($\beta$) in Young's double-slit experiment for bright fringes, clearly stating the assumptions used.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q7.</div>
+        <div class="q-content">
+            In a single-slit diffraction experiment, monochromatic light of wavelength $600\text{ nm}$ is incident normally on a slit of width $0.4\text{ mm}$. Calculate:
+            <div class="sub-question">(a) the angular position of the first dark fringe, and</div>
+            <div class="sub-question">(b) the linear width of the central bright maximum on a screen placed $1.5\text{ m}$ away from the slit.</div>
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q8.</div>
+        <div class="q-content">
+            Unpolarised light is incident on a glass slab of refractive index $1.5$. Find:
+            <div class="sub-question">(a) the polarising (Brewster) angle of incidence, and</div>
+            <div class="sub-question">(b) the angle of refraction corresponding to this incidence.</div>
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q9.</div>
+        <div class="q-content">
+            Write three distinct points of difference between interference (YDSE) and single-slit diffraction.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q10.</div>
+        <div class="q-content">
+            Two ideal polaroids $P_1$ and $P_2$ are kept with their pass-axes inclined at an angle $\theta$ to each other. A beam of plane-polarised light of intensity $I_1$ is incident on $P_1$ such that its plane of vibration makes an angle $\alpha$ with the pass-axis of $P_1$. Obtain the expression for the intensity of light emerging from $P_2$.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section-header">
+        SECTION C (25 Marks)
+        <span class="marks-info">(Long Answer &amp; Case/Application Type: Attempt all questions – 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q11.</div>
+        <div class="q-content">
+            (a) Obtain the conditions for constructive and destructive interference in terms of path difference ($\Delta x$) in Young's double-slit experiment.<br>
+            (b) In a YDSE setup, the slits are separated by $0.28\text{ mm}$ and the screen is placed $1.4\text{ m}$ away. The distance between the central bright fringe and the fourth bright fringe is measured to be $1.2\text{ cm}$. Determine the wavelength of light used in the experiment.
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q12.</div>
+        <div class="q-content">
+            (a) Draw a neat labelled diagram showing the intensity distribution curve versus angular position ($\theta$) for single-slit diffraction.<br>
+            (b) Using phasor or wave-division reasoning, obtain the condition for minima (dark fringes) in a single-slit diffraction pattern and show that the angular half-width of the central maximum is $\frac{\lambda}{a}$.
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q13.</div>
+        <div class="q-content">
+            (a) State and prove Brewster's law ($\mu = \tan i_p$) using Snell's law.<br>
+            (b) A beam of unpolarised light falls on the boundary between air and a transparent medium. When the angle of incidence is $53^\circ$, the reflected light is found to be completely plane-polarised. Find the refractive index of the medium and the speed of light in it. (Given $\tan 53^\circ \approx \frac{4}{3}$, $c = 3 \times 10^8\text{ m s}^{-1}$).
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q14.</div>
+        <div class="q-content">
+            Three ideal polaroids $A$, $B$, and $C$ are arranged coaxially. Polaroid $B$ is placed between $A$ and $C$. The pass-axes of $A$ and $C$ are perpendicular to each other, while the pass-axis of $B$ makes an angle of $30^\circ$ with that of $A$. Unpolarised light of intensity $I_0$ is incident on $A$.
+            <div class="sub-question">(a) Find the intensity of light emerging from polaroid $B$.</div>
+            <div class="sub-question">(b) Find the intensity of light emerging from polaroid $C$.</div>
+            <div class="sub-question">(c) What would happen to the final emergent intensity if polaroid $B$ is removed?</div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q15.</div>
+        <div class="q-content">
+            In a Young's double-slit experiment using monochromatic light of wavelength $\lambda = 500\text{ nm}$, the slit separation is $d = 1.0\text{ mm}$ and the screen is at a distance $D = 2.0\text{ m}$.
+            <div class="sub-question">(a) Calculate the fringe width $\beta$.</div>
+            <div class="sub-question">(b) Find the distance of the $3\text{rd}$ dark fringe from the central bright fringe.</div>
+            <div class="sub-question">(c) If a thin transparent mica sheet of thickness $t = 2.0\,\mu\text{m}$ and refractive index $\mu = 1.5$ is introduced in front of one of the slits, calculate the lateral shift of the central bright fringe.</div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

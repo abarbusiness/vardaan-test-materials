@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25: Mean &amp; Median (Class VI ICSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) LaTeX equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --border-light: #d0d0d0;
+            --table-border: #333333;
+            --table-header-bg: #fffdf5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Fixed centered watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header block */
+        .header {
+            text-align: center;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .test-name {
+            font-size: 13pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px 16px;
+            margin-top: 14px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #000000;
+            padding: 7px 4px;
+        }
+
+        .instructions {
+            margin-top: 10px;
+            font-size: 10.5pt;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .instructions li {
+            margin-bottom: 3px;
+        }
+
+        /* Section headers */
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12.5pt;
+            background-color: #fffdf5;
+            border-left: 4px solid var(--primary-yellow);
+            padding: 6px 10px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Question layout */
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            break-inside: avoid;
+        }
+
+        .q-num {
+            font-weight: bold;
+            min-width: 34px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex: 1;
+            min-width: 0;
+            width: 100%;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            margin-left: 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sub-question {
+            margin-left: 16px;
+            margin-top: 5px;
+        }
+
+        /* Full-width responsive frequency table with zero horizontal scroll */
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            margin: 10px 0 8px 0;
+        }
+
+        table.freq-table {
+            width: 100%;
+            max-width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 10pt;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+
+        table.freq-table th,
+        table.freq-table td {
+            border: 1px solid var(--table-border);
+            padding: 5px 3px;
+        }
+
+        table.freq-table th {
+            width: 30%;
+            background-color: var(--table-header-bg);
+            font-weight: bold;
+            text-align: left;
+            padding: 5px 8px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            white-space: normal;
+            line-height: 1.25;
+        }
+
+        table.freq-table td {
+            width: auto;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: clip;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            padding: 2px 0;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid var(--border-light);
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 19pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 12px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15.5pt;
+                letter-spacing: 0.4px;
+            }
+            .test-name {
+                font-size: 11pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                font-size: 10pt;
+                gap: 4px;
+            }
+            .question-container {
+                flex-wrap: wrap;
+            }
+            .q-content {
+                flex-basis: calc(100% - 42px);
+            }
+            .q-marks {
+                margin-left: 42px;
+                margin-top: 4px;
+                font-size: 0.95em;
+                color: #333333;
+            }
+            .sub-question {
+                margin-left: 8px;
+            }
+            table.freq-table {
+                font-size: 8.5pt;
+            }
+            table.freq-table th {
+                width: 32%;
+                padding: 4px 5px;
+            }
+            table.freq-table td {
+                padding: 4px 2px;
+            }
+        }
+
+        /* Clean A4 print formatting */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Fixed Center Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Question Paper Header -->
+    <header class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST 25: DATA HANDLING – MEAN &amp; MEDIAN (ICSE PATTERN)</div>
+        <div class="exam-details">
+            <span>Class: VI (ICSE)</span>
+            <span>Subject: Mathematics</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The question paper is divided into three sections: Section A (5 &times; 2 = 10 Marks), Section B (5 &times; 3 = 15 Marks), and Section C (3 &times; 5 = 15 Marks).</li>
+                <li>Show all necessary steps clearly, especially arranging observations in ascending or descending order while finding the median.</li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- SECTION A -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Short Answer Type – I: Attempt all questions – 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q1.</div>
+        <div class="q-content">
+            Define Arithmetic Mean and Median of a set of observations.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q2.</div>
+        <div class="q-content">
+            Find the mean of the first five prime numbers.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q3.</div>
+        <div class="q-content">
+            Find the median of the following observations: $18, 25, 12, 30, 15, 22, 19$.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q4.</div>
+        <div class="q-content">
+            Find the median of the following data: $42, 35, 50, 28, 46, 38$.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q5.</div>
+        <div class="q-content">
+            The mean of $5$ numbers is $18$. If one number is excluded, the mean of the remaining $4$ numbers becomes $16$. Find the excluded number.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type – II: Attempt all questions – 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q6.</div>
+        <div class="q-content">
+            Find the mean and median of all factors of $24$.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q7.</div>
+        <div class="q-content">
+            The heights (in cm) of $8$ students in a class are: $142, 138, 145, 140, 136, 144, 141, 139$. Find:
+            <div class="sub-question">(a) the mean height, and</div>
+            <div class="sub-question">(b) the median height.</div>
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q8.</div>
+        <div class="q-content">
+            If the mean of the observations $x, x + 3, x + 6, x + 9,$ and $x + 12$ is $20$, find the value of $x$ and hence write the median of these observations.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q9.</div>
+        <div class="q-content">
+            The following observations are arranged in ascending order: $14, 17, 21, x + 2, x + 4, 32, 37, 41$. If the median of the data is $26$, find the value of $x$.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q10.</div>
+        <div class="q-content">
+            A cricketer scored the following runs in $6$ innings: $48, 0, 65, 32, 75, 50$. Find his mean score and median score.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Long Answer Type: Attempt all questions – 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q11.</div>
+        <div class="q-content">
+            The following table shows the marks (out of $10$) obtained by $20$ students of Class VI in a Mathematics quiz:
+            <div class="table-wrapper">
+                <table class="freq-table">
+                    <tr>
+                        <th>Marks</th>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td>9</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <th>Number of Students</th>
+                        <td>2</td>
+                        <td>4</td>
+                        <td>6</td>
+                        <td>4</td>
+                        <td>3</td>
+                        <td>1</td>
+                    </tr>
+                </table>
+            </div>
+            Calculate:
+            <div class="sub-question">(a) the total marks scored by all $20$ students,</div>
+            <div class="sub-question">(b) the mean marks, and</div>
+            <div class="sub-question">(c) the median marks.</div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q12.</div>
+        <div class="q-content">
+            The mean weight of $10$ students in a group is $36.5\text{ kg}$. Later, it was discovered that the weight of one student was misread as $32\text{ kg}$ instead of $42\text{ kg}$. Find:
+            <div class="sub-question">(a) the incorrect total weight,</div>
+            <div class="sub-question">(b) the correct total weight, and</div>
+            <div class="sub-question">(c) the correct mean weight of the group.</div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q13.</div>
+        <div class="q-content">
+            The daily pocket money (in &#8377;) of $9$ students is recorded as: $25, 30, 20, 35, 40, 25, 30, 45, 20$.
+            <div class="sub-question">(a) Arrange the data in ascending order and find the median pocket money.</div>
+            <div class="sub-question">(b) Find the mean pocket money.</div>
+            <div class="sub-question">(c) If each student's pocket money is increased by &#8377;$5$, find the new mean and new median.</div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <footer class="footer">Created by Team Vardaan</footer>
+</body>
+</html>

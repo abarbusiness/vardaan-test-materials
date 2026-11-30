@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Question Paper</title>
+    <!-- MathJax for rendering genetic ratios and formulas -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #000000;
+        }
+        @page { size: A4; margin: 20mm; }
+        body { 
+            width: 100%; 
+            max-width: 210mm; 
+            min-height: 297mm; 
+            margin: 0 auto; 
+            padding: 20px; 
+            box-sizing: border-box; 
+            font-family: "Times New Roman", Times, serif; 
+            font-size: 12pt; 
+            line-height: 1.5; 
+            color: var(--text-main); 
+            background-color: white; 
+            position: relative; 
+        }
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 70%; 
+            opacity: 0.12; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 20px; 
+            border-top: 3px solid var(--primary-yellow);
+            border-bottom: 3px solid var(--primary-yellow); 
+            padding-bottom: 15px; 
+            padding-top: 15px;
+        }
+        .institute-name { 
+            font-size: 24pt; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 0; 
+            letter-spacing: 1px; 
+        }
+        .test-name { 
+            font-size: 14pt; 
+            font-weight: bold; 
+            margin-top: 8px; 
+            text-decoration: underline; 
+        }
+        .exam-details { 
+            display: flex; 
+            flex-wrap: wrap;
+            justify-content: space-between; 
+            margin-top: 15px; 
+            font-weight: bold; 
+            font-size: 11pt; 
+            border-top: 1px solid var(--text-main); 
+            border-bottom: 1px solid var(--text-main); 
+            padding: 8px 0; 
+        }
+        .exam-details span { margin: 5px 10px; }
+        .instructions { 
+            margin-top: 15px; 
+            font-size: 10.5pt; 
+            font-style: italic; 
+            text-align: left;
+        }
+        .instructions ul { 
+            margin: 5px 0; 
+            padding-left: 20px; 
+        }
+        .section-header { 
+            text-align: center; 
+            font-weight: bold; 
+            margin-top: 30px; 
+            margin-bottom: 20px; 
+            text-decoration: underline; 
+            font-size: 13pt; 
+        }
+        .marks-info { 
+            font-size: 10pt; 
+            font-weight: normal; 
+            font-style: italic; 
+            display: block; 
+            margin-top: 4px; 
+            text-decoration: none;
+        }
+        .question-container { 
+            margin-bottom: 18px; 
+            display: flex; 
+            align-items: flex-start;
+        }
+        .q-num { 
+            font-weight: bold; 
+            width: 35px; 
+            flex-shrink: 0; 
+        }
+        .q-content { 
+            flex-grow: 1; 
+        }
+        .sub-question { 
+            margin-left: 15px; 
+            margin-top: 5px; 
+        }
+        .footer { 
+            margin-top: 40px; 
+            text-align: center; 
+            font-size: 10pt; 
+            font-weight: bold; 
+            border-top: 1px solid #ccc; 
+            padding-top: 10px; 
+            color: #555; 
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body { padding: 15px; font-size: 11pt; }
+            .institute-name { font-size: 18pt; }
+            .exam-details { flex-direction: column; align-items: center; }
+            .exam-details span { margin: 3px 0; }
+        }
+        @media (max-width: 480px) {
+            body { padding: 10px; font-size: 10.5pt; }
+            .institute-name { font-size: 16pt; }
+            .q-num { width: 25px; }
+            .watermark { width: 90%; }
+        }
+        @media print { 
+            body { width: 100%; margin: 0; padding: 0; -webkit-print-color-adjust: exact; } 
+            .watermark { opacity: 0.12 !important; }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">Minor Test 23</div>
+        <div class="exam-details">
+            <span>Class: 10 CBSE</span>
+            <span>Subject: Biology</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 30</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The paper is divided into three sections: A, B, and C.</li>
+                <li>Write your answers neatly and legibly.</li>
+                <li>Use proper Mendelian notations (e.g., \( T \), \( t \)) where required.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A -->
+    <div class="section-header">SECTION A (10 Marks)<span class="marks-info">(Attempt all questions - 2 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">1.</div>
+        <div class="q-content">Define the terms 'Genetics' and 'Heredity'.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">2.</div>
+        <div class="q-content">What are genes? Where are they located in a cell?</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">3.</div>
+        <div class="q-content">Briefly explain the terms 'Homozygous' and 'Heterozygous' with an example of each.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">4.</div>
+        <div class="q-content">State the genotype of a pure tall pea plant and a pure dwarf pea plant using standard notation.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">5.</div>
+        <div class="q-content">In a certain species of plant, red flower color (\( R \)) is dominant over white flower color (\( r \)). What is the phenotype of a plant with the genotype \( Rr \)?</div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section-header">SECTION B (15 Marks)<span class="marks-info">(Short Answer Type - 3 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">6.</div>
+        <div class="q-content">Explain Mendel's Law of Dominance. Provide an example to support your answer.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">7.</div>
+        <div class="q-content">Give any three reasons why Gregor Mendel chose the garden pea plant (\( Pisum \ sativum \)) for his experiments.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">8.</div>
+        <div class="q-content">A pure black-furred mouse (\( BB \)) is crossed with a pure white-furred mouse (\( bb \)). 
+            <div class="sub-question">(a) What will be the fur color of their offspring in the \( F_1 \) generation?</div>
+            <div class="sub-question">(b) State the reason for your answer.</div>
+        </div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">9.</div>
+        <div class="q-content">Define the terms 'Phenotype' and 'Genotype'. State the phenotypic and genotypic ratio of the \( F_2 \) generation in a standard monohybrid cross.</div>
+    </div>
+    <div class="question-container">
+        <div class="q-num">10.</div>
+        <div class="q-content">How do traits get expressed? Briefly explain the cellular mechanism starting from DNA.</div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section-header">SECTION C (5 Marks)<span class="marks-info">(Long Answer Type - 5 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">11.</div>
+        <div class="q-content">A heterozygous tall plant (\( Tt \)) is crossed with a dwarf plant (\( tt \)). 
+            <div class="sub-question">(a) Draw a Punnett square to show this cross.</div>
+            <div class="sub-question">(b) Determine the phenotypic and genotypic ratios of the offspring produced.</div>
+            <div class="sub-question">(c) Which Mendelian law is demonstrated when the alleles \( T \) and \( t \) separate during gamete formation?</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

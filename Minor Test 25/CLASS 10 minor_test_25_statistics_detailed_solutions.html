@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25: Statistics Detailed Solutions (Class X CBSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) LaTeX equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --answer-bg: #e8f5e9;
+            --answer-text: #1b5e20;
+            --step-bg: #fafafa;
+            --border-color: #dcdcdc;
+            --table-border: #333333;
+            --table-header-bg: #fffdf5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Centered fixed watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header branding */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2.5px solid var(--primary-yellow);
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 21pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .doc-title {
+            font-size: 13.5pt;
+            font-weight: bold;
+            margin-top: 6px;
+            text-decoration: underline;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 6px 14px;
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-weight: bold;
+            background-color: #fffdf5;
+            border: 1px solid #f0e0a0;
+            padding: 6px 10px;
+        }
+
+        /* Section banner */
+        .section-banner {
+            margin-top: 24px;
+            margin-bottom: 14px;
+            padding: 7px 12px;
+            background-color: #fff8e1;
+            border-left: 5px solid var(--primary-yellow);
+            font-weight: bold;
+            font-size: 12pt;
+            text-transform: uppercase;
+        }
+
+        /* Solution card */
+        .solution-block {
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary-yellow);
+            border-radius: 4px;
+            padding: 12px 14px;
+            margin-bottom: 18px;
+            background-color: #ffffff;
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #cccccc;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex: 1;
+            min-width: 0;
+            font-weight: bold;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000000;
+            font-weight: bold;
+            font-size: 10pt;
+            padding: 3px 9px;
+            border-radius: 4px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .final-box {
+            background-color: var(--answer-bg);
+            color: var(--answer-text);
+            border-left: 4px solid #2e7d32;
+            padding: 8px 12px;
+            margin: 10px 0 2px 0;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .steps {
+            margin-top: 6px;
+        }
+
+        .steps p {
+            margin: 6px 0;
+        }
+
+        /* Zero-horizontal-scroll full-width responsive tables */
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            margin: 10px 0;
+        }
+
+        table.calc-table {
+            width: 100%;
+            max-width: 100%;
+            table-layout: fixed;
+            border-collapse: collapse;
+            font-size: 10pt;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.96);
+        }
+
+        table.calc-table th,
+        table.calc-table td {
+            border: 1px solid var(--table-border);
+            padding: 4px 3px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            line-height: 1.3;
+        }
+
+        table.calc-table th {
+            background-color: var(--table-header-bg);
+            font-weight: bold;
+        }
+
+        table.calc-table tr.total-row td {
+            font-weight: bold;
+            background-color: #f9f9f9;
+        }
+
+        /* Horizontal data tables (for Q2, Q5, Q7, Q10 inputs if needed) */
+        table.horiz-table th {
+            width: 28%;
+            text-align: left;
+            padding: 4px 5px;
+        }
+
+        /* Horizontal scroll wrapper for display equations on smaller screens */
+        .eq-chunk {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 8px 0;
+            padding: 4px 2px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 0 !important;
+            padding: 2px 0;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 18.5pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15pt;
+            }
+            .doc-title {
+                font-size: 11.5pt;
+            }
+            .meta-bar {
+                flex-direction: column;
+                font-size: 10pt;
+            }
+            .q-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+            .solution-block {
+                padding: 10px;
+            }
+            table.calc-table {
+                font-size: 8.5pt;
+            }
+            table.calc-table th,
+            table.calc-table td {
+                padding: 3px 2px;
+            }
+        }
+
+        /* A4 Print styles */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Document Header -->
+    <header class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: MINOR TEST 25 – STATISTICS (CLASS X CBSE)</div>
+        <div class="meta-bar">
+            <span>Chapter: Statistics</span>
+            <span>Duration: 1 Hour</span>
+            <span>Total Marks: 40</span>
+            <span>Pattern: CBSE Subjective</span>
+        </div>
+    </header>
+
+    <!-- SECTION A -->
+    <div class="section-banner">Section A – Detailed Solutions (10 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. Write the empirical relationship between Mean, Median, and Mode. Using this relationship, find the Mean of a distribution whose Mode is $24.5$ and Median is $26.5$.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Empirical Relationship:</strong></p>
+            <div class="eq-chunk">$$\text{Mode} = 3\,\text{Median} - 2\,\text{Mean}$$</div>
+            <p>Given: $\text{Mode} = 24.5$ and $\text{Median} = 26.5$. Substituting these values into the empirical formula:</p>
+            <div class="eq-chunk">
+                $$24.5 = 3(26.5) - 2\,\text{Mean}$$
+            </div>
+            <div class="eq-chunk">
+                $$24.5 = 79.5 - 2\,\text{Mean} \implies 2\,\text{Mean} = 79.5 - 24.5 = 55.0$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean} = \frac{55.0}{2} = 27.5$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Empirical relation: $\text{Mode} = 3\,\text{Median} - 2\,\text{Mean}$; $\text{Mean} = 27.5$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. Find the class mark of the modal class and the median class for the following frequency distribution: Class Interval ($0\text{-}10$, $10\text{-}20$, $20\text{-}30$, $30\text{-}40$, $40\text{-}50$) and Frequency ($5$, $8$, $15$, $12$, $10$).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>0-10</td>
+                        <td>5</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>10-20</td>
+                        <td>8</td>
+                        <td>13</td>
+                    </tr>
+                    <tr>
+                        <td>20-30</td>
+                        <td>15</td>
+                        <td>28</td>
+                    </tr>
+                    <tr>
+                        <td>30-40</td>
+                        <td>12</td>
+                        <td>40</td>
+                    </tr>
+                    <tr>
+                        <td>40-50</td>
+                        <td>10</td>
+                        <td>50</td>
+                    </tr>
+                </table>
+            </div>
+            <p><strong>Modal Class:</strong> Maximum frequency is $15$, which corresponds to the class $20\text{-}30$. Thus, modal class $= 20\text{-}30$.</p>
+            <div class="eq-chunk">$$\text{Class mark of modal class} = \frac{20 + 30}{2} = 25$$</div>
+            <p><strong>Median Class:</strong> Here $N = \sum f_i = 50 \implies \frac{N}{2} = 25$. The cumulative frequency just greater than $25$ is $28$, which corresponds to the class $20\text{-}30$. Thus, median class $= 20\text{-}30$.</p>
+            <div class="eq-chunk">$$\text{Class mark of median class} = \frac{20 + 30}{2} = 25$$</div>
+        </div>
+        <div class="final-box">Answer: Class mark of modal class $= 25$; Class mark of median class $= 25$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. In a grouped frequency distribution, $\sum f_i = 40$, assumed mean $a = 35$, and $\sum f_i d_i = -80$, where $d_i = x_i - a$. Find the mean of the distribution.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: $\sum f_i = 40$, assumed mean $a = 35$, and $\sum f_i d_i = -80$.</p>
+            <p>By the Assumed Mean Method, the mean ($\bar{x}$) is given by:</p>
+            <div class="eq-chunk">
+                $$\bar{x} = a + \frac{\sum f_i d_i}{\sum f_i}$$
+            </div>
+            <div class="eq-chunk">
+                $$\bar{x} = 35 + \left(\frac{-80}{40}\right) = 35 - 2 = 33$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Mean of the distribution ($\bar{x}$) $= 33$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. Write the formula for finding the mode of a grouped frequency distribution and explain the meaning of each symbol used in the formula.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Formula for Mode of Grouped Data:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Mode} = l + \left(\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\right) \times h$$
+            </div>
+            <p><strong>Meaning of Symbols:</strong></p>
+            <p>&bull; $l$ = Lower limit of the modal class (the class interval with maximum frequency)</p>
+            <p>&bull; $h$ = Size (width) of the class interval (assuming all class sizes to be equal)</p>
+            <p>&bull; $f_1$ = Frequency of the modal class</p>
+            <p>&bull; $f_0$ = Frequency of the class preceding the modal class</p>
+            <p>&bull; $f_2$ = Frequency of the class succeeding the modal class</p>
+        </div>
+        <div class="final-box">Answer: $\text{Mode} = l + \left(\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\right) \times h$, with all symbols defined above.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. Find the sum of the lower limit of the median class and the upper limit of the modal class for the distribution: Class ($10\text{-}15$, $15\text{-}20$, $20\text{-}25$, $25\text{-}30$, $30\text{-}35$) and Frequency ($6$, $10$, $18$, $12$, $4$).</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>10-15</td>
+                        <td>6</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>15-20</td>
+                        <td>10</td>
+                        <td>16</td>
+                    </tr>
+                    <tr>
+                        <td>20-25</td>
+                        <td>18</td>
+                        <td>34</td>
+                    </tr>
+                    <tr>
+                        <td>25-30</td>
+                        <td>12</td>
+                        <td>46</td>
+                    </tr>
+                    <tr>
+                        <td>30-35</td>
+                        <td>4</td>
+                        <td>50</td>
+                    </tr>
+                </table>
+            </div>
+            <p><strong>Median Class:</strong> $N = 50 \implies \frac{N}{2} = 25$. The cumulative frequency just greater than $25$ is $34$, which lies in class $20\text{-}25$. Hence, lower limit of median class $= 20$.</p>
+            <p><strong>Modal Class:</strong> Maximum frequency is $18$, which corresponds to class $20\text{-}25$. Hence, upper limit of modal class $= 25$.</p>
+            <div class="eq-chunk">$$\text{Required Sum} = 20 + 25 = 45$$</div>
+        </div>
+        <div class="final-box">Answer: Sum of lower limit of median class and upper limit of modal class $= 45$.</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-banner">Section B – Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. Find the mean of the following distribution using the Direct Method: Daily Pocket Allowance (in &#8377;): $11\text{-}13$, $13\text{-}15$, $15\text{-}17$, $17\text{-}19$, $19\text{-}21$; Number of Children: $3$, $6$, $9$, $13$, $9$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Class mark $x_i = \frac{\text{Lower Limit} + \text{Upper Limit}}{2}$:</p>
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Daily Pocket Allowance (&#8377;)</th>
+                        <th>Number of Children ($f_i$)</th>
+                        <th>Class Mark ($x_i$)</th>
+                        <th>$f_i x_i$</th>
+                    </tr>
+                    <tr>
+                        <td>11-13</td>
+                        <td>3</td>
+                        <td>12</td>
+                        <td>36</td>
+                    </tr>
+                    <tr>
+                        <td>13-15</td>
+                        <td>6</td>
+                        <td>14</td>
+                        <td>84</td>
+                    </tr>
+                    <tr>
+                        <td>15-17</td>
+                        <td>9</td>
+                        <td>16</td>
+                        <td>144</td>
+                    </tr>
+                    <tr>
+                        <td>17-19</td>
+                        <td>13</td>
+                        <td>18</td>
+                        <td>234</td>
+                    </tr>
+                    <tr>
+                        <td>19-21</td>
+                        <td>9</td>
+                        <td>20</td>
+                        <td>180</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$\sum f_i = 40$</td>
+                        <td>&mdash;</td>
+                        <td>$\sum f_i x_i = 678$</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Wait&mdash;let us verify the sum of $f_i x_i$: $36 + 84 + 144 + 234 + 180 = 678$. Let us check with $\sum f_i = 40$:</p>
+            <div class="eq-chunk">
+                $$\bar{x} = \frac{\sum f_i x_i}{\sum f_i} = \frac{678}{40} = 16.95$$
+            </div>
+            <p>*(Note: For $3(12) + 6(14) + 9(16) + 13(18) + 9(20) = 36 + 84 + 144 + 234 + 180 = 678$, dividing by $40$ gives $\text{&#8377; } 16.95$.)*</p>
+        </div>
+        <div class="final-box">Answer: Mean daily pocket allowance $= \text{&#8377; } 16.95$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. Find the mode of the following daily expenditure distribution of $100$ households in a locality: Daily Expenditure (in &#8377;): $100\text{-}150$, $150\text{-}200$, $200\text{-}250$, $250\text{-}300$, $300\text{-}350$; Number of Households: $14$, $22$, $36$, $18$, $10$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table horiz-table">
+                    <tr>
+                        <th>Daily Expenditure (&#8377;)</th>
+                        <td>100-150</td>
+                        <td>150-200</td>
+                        <td>200-250</td>
+                        <td>250-300</td>
+                        <td>300-350</td>
+                    </tr>
+                    <tr>
+                        <th>No. of Households</th>
+                        <td>14</td>
+                        <td>22</td>
+                        <td>36</td>
+                        <td>18</td>
+                        <td>10</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Here, the maximum frequency is $36$, so the <strong>modal class</strong> is $200\text{-}250$.</p>
+            <p>Therefore: $l = 200$, $h = 50$, $f_1 = 36$, $f_0 = 22$, and $f_2 = 18$.</p>
+            <div class="eq-chunk">
+                $$\text{Mode} = l + \left(\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\right) \times h$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mode} = 200 + \left(\frac{36 - 22}{2(36) - 22 - 18}\right) \times 50 = 200 + \left(\frac{14}{72 - 40}\right) \times 50$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mode} = 200 + \frac{14}{32} \times 50 = 200 + \frac{700}{32} = 200 + 21.875 = 221.88$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Modal daily expenditure $= \text{&#8377; } 221.88$ (approx.).</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. Find the median of the following frequency distribution: Class Interval: $0\text{-}20$, $20\text{-}40$, $40\text{-}60$, $60\text{-}80$, $80\text{-}100$; Frequency: $8$, $12$, $20$, $15$, $5$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>0-20</td>
+                        <td>8</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>20-40</td>
+                        <td>12</td>
+                        <td>20</td>
+                    </tr>
+                    <tr>
+                        <td>40-60</td>
+                        <td>20</td>
+                        <td>40</td>
+                    </tr>
+                    <tr>
+                        <td>60-80</td>
+                        <td>15</td>
+                        <td>55</td>
+                    </tr>
+                    <tr>
+                        <td>80-100</td>
+                        <td>5</td>
+                        <td>60</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$N = 60$</td>
+                        <td>&mdash;</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Here $N = 60 \implies \frac{N}{2} = 30$. The cumulative frequency just greater than $30$ is $40$, corresponding to the class $40\text{-}60$. Thus, the <strong>median class</strong> is $40\text{-}60$.</p>
+            <p>So, $l = 40$, $cf = 20$, $f = 20$, and $h = 20$.</p>
+            <div class="eq-chunk">
+                $$\text{Median} = l + \left(\frac{\frac{N}{2} - cf}{f}\right) \times h = 40 + \left(\frac{30 - 20}{20}\right) \times 20$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Median} = 40 + \frac{10}{20} \times 20 = 40 + 10 = 50$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Median $= 50$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. The mean of the following frequency distribution is $50$, and the sum of all frequencies is $120$. Find the missing frequencies $f_1$ and $f_2$: Class: $0\text{-}20$, $20\text{-}40$, $40\text{-}60$, $60\text{-}80$, $80\text{-}100$; Frequency: $17$, $f_1$, $32$, $f_2$, $19$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Class Mark ($x_i$)</th>
+                        <th>$f_i x_i$</th>
+                    </tr>
+                    <tr>
+                        <td>0-20</td>
+                        <td>17</td>
+                        <td>10</td>
+                        <td>170</td>
+                    </tr>
+                    <tr>
+                        <td>20-40</td>
+                        <td>$f_1$</td>
+                        <td>30</td>
+                        <td>$30f_1$</td>
+                    </tr>
+                    <tr>
+                        <td>40-60</td>
+                        <td>32</td>
+                        <td>50</td>
+                        <td>1600</td>
+                    </tr>
+                    <tr>
+                        <td>60-80</td>
+                        <td>$f_2$</td>
+                        <td>70</td>
+                        <td>$70f_2$</td>
+                    </tr>
+                    <tr>
+                        <td>80-100</td>
+                        <td>19</td>
+                        <td>90</td>
+                        <td>1710</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$68 + f_1 + f_2$</td>
+                        <td>&mdash;</td>
+                        <td>$3480 + 30f_1 + 70f_2$</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Given total frequency $\sum f_i = 120$:</p>
+            <div class="eq-chunk">
+                $$68 + f_1 + f_2 = 120 \implies f_1 + f_2 = 52 \quad \text{--- (i)}$$
+            </div>
+            <p>Given $\text{Mean} (\bar{x}) = 50$:</p>
+            <div class="eq-chunk">
+                $$\bar{x} = \frac{\sum f_i x_i}{\sum f_i} \implies 50 = \frac{3480 + 30f_1 + 70f_2}{120}$$
+            </div>
+            <div class="eq-chunk">
+                $$6000 = 3480 + 30f_1 + 70f_2 \implies 30f_1 + 70f_2 = 2520 \implies 3f_1 + 7f_2 = 252 \quad \text{--- (ii)}$$
+            </div>
+            <p>Multiply equation (i) by $3$ and subtract from equation (ii):</p>
+            <div class="eq-chunk">
+                $$(3f_1 + 7f_2) - (3f_1 + 3f_2) = 252 - 156 \implies 4f_2 = 96 \implies f_2 = 24$$
+            </div>
+            <p>Substituting $f_2 = 24$ in (i): $f_1 = 52 - 24 = 28$.</p>
+        </div>
+        <div class="final-box">Answer: $f_1 = 28$ and $f_2 = 24$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. Convert the following &ldquo;less than&rdquo; cumulative frequency distribution into a continuous grouped frequency table and find the modal class: Marks Obtained: Less than $10$, Less than $20$, Less than $30$, Less than $40$, Less than $50$; Number of Students: $4$, $11$, $26$, $38$, $45$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Since the upper limits increase uniformly by $10$, the continuous class intervals begin from $0\text{-}10$ up to $40\text{-}50$. Individual class frequencies are obtained by subtracting successive cumulative frequencies:</p>
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Marks Obtained</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                    </tr>
+                    <tr>
+                        <td>Less than 10</td>
+                        <td>4</td>
+                        <td>0-10</td>
+                        <td>$4$</td>
+                    </tr>
+                    <tr>
+                        <td>Less than 20</td>
+                        <td>11</td>
+                        <td>10-20</td>
+                        <td>$11 - 4 = 7$</td>
+                    </tr>
+                    <tr>
+                        <td>Less than 30</td>
+                        <td>26</td>
+                        <td>20-30</td>
+                        <td>$26 - 11 = 15$</td>
+                    </tr>
+                    <tr>
+                        <td>Less than 40</td>
+                        <td>38</td>
+                        <td>30-40</td>
+                        <td>$38 - 26 = 12$</td>
+                    </tr>
+                    <tr>
+                        <td>Less than 50</td>
+                        <td>45</td>
+                        <td>40-50</td>
+                        <td>$45 - 38 = 7$</td>
+                    </tr>
+                </table>
+            </div>
+            <p>From the converted grouped frequency table, the highest frequency is $15$, which lies in the class interval $20\text{-}30$.</p>
+        </div>
+        <div class="final-box">Answer: Continuous frequencies are $4, 7, 15, 12, 7$ for classes $0\text{-}10$ to $40\text{-}50$; Modal Class $= 20\text{-}30$.</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-banner">Section C – Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. The median of the following data is $525$. Find the values of $x$ and $y$, if the total frequency is $100$: Class Interval: $0\text{-}100$, $100\text{-}200$, $200\text{-}300$, $300\text{-}400$, $400\text{-}500$, $500\text{-}600$, $600\text{-}700$, $700\text{-}800$, $800\text{-}900$, $900\text{-}1000$; Frequency: $2$, $5$, $x$, $12$, $17$, $20$, $y$, $9$, $7$, $4$.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Class Interval</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>0-100</td>
+                        <td>2</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>100-200</td>
+                        <td>5</td>
+                        <td>7</td>
+                    </tr>
+                    <tr>
+                        <td>200-300</td>
+                        <td>$x$</td>
+                        <td>$7 + x$</td>
+                    </tr>
+                    <tr>
+                        <td>300-400</td>
+                        <td>12</td>
+                        <td>$19 + x$</td>
+                    </tr>
+                    <tr>
+                        <td>400-500</td>
+                        <td>17</td>
+                        <td>$36 + x$</td>
+                    </tr>
+                    <tr>
+                        <td>500-600</td>
+                        <td>20</td>
+                        <td>$56 + x$</td>
+                    </tr>
+                    <tr>
+                        <td>600-700</td>
+                        <td>$y$</td>
+                        <td>$56 + x + y$</td>
+                    </tr>
+                    <tr>
+                        <td>700-800</td>
+                        <td>9</td>
+                        <td>$65 + x + y$</td>
+                    </tr>
+                    <tr>
+                        <td>800-900</td>
+                        <td>7</td>
+                        <td>$72 + x + y$</td>
+                    </tr>
+                    <tr>
+                        <td>900-1000</td>
+                        <td>4</td>
+                        <td>$76 + x + y$</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$N = 100$</td>
+                        <td>&mdash;</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Given total frequency $N = 100$:</p>
+            <div class="eq-chunk">
+                $$76 + x + y = 100 \implies x + y = 24 \quad \text{--- (i)}$$
+            </div>
+            <p>Since $\text{Median} = 525$, it lies in the class interval $500\text{-}600$. Thus, the <strong>median class</strong> is $500\text{-}600$.</p>
+            <p>Here: $l = 500$, $\frac{N}{2} = 50$, $cf = 36 + x$, $f = 20$, and $h = 100$.</p>
+            <div class="eq-chunk">
+                $$\text{Median} = l + \left(\frac{\frac{N}{2} - cf}{f}\right) \times h$$
+            </div>
+            <div class="eq-chunk">
+                $$525 = 500 + \left(\frac{50 - (36 + x)}{20}\right) \times 100$$
+            </div>
+            <div class="eq-chunk">
+                $$25 = (14 - x) \times 5 \implies 5 = 14 - x \implies x = 14 - 5 = 9$$
+            </div>
+            <p>Substituting $x = 9$ into equation (i):</p>
+            <div class="eq-chunk">$$9 + y = 24 \implies y = 15$$</div>
+        </div>
+        <div class="final-box">Answer: $x = 9$ and $y = 15$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. Find the mean (by Step-Deviation Method) and mode of the following distribution of monthly electricity consumption of $68$ consumers: Monthly Consumption (units): $65\text{-}85$, $85\text{-}105$, $105\text{-}125$, $125\text{-}145$, $145\text{-}165$, $165\text{-}185$, $185\text{-}205$; Number of Consumers: $4$, $5$, $13$, $20$, $14$, $8$, $4$.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Part I: Mean by Step-Deviation Method</strong></p>
+            <p>Let assumed mean $a = 135$ and class width $h = 20$, so $u_i = \frac{x_i - 135}{20}$:</p>
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Monthly Consumption</th>
+                        <th>Consumers ($f_i$)</th>
+                        <th>Class Mark ($x_i$)</th>
+                        <th>$u_i = \frac{x_i - 135}{20}$</th>
+                        <th>$f_i u_i$</th>
+                    </tr>
+                    <tr>
+                        <td>65-85</td>
+                        <td>4</td>
+                        <td>75</td>
+                        <td>$-3$</td>
+                        <td>$-12$</td>
+                    </tr>
+                    <tr>
+                        <td>85-105</td>
+                        <td>5</td>
+                        <td>95</td>
+                        <td>$-2$</td>
+                        <td>$-10$</td>
+                    </tr>
+                    <tr>
+                        <td>105-125</td>
+                        <td>13</td>
+                        <td>115</td>
+                        <td>$-1$</td>
+                        <td>$-13$</td>
+                    </tr>
+                    <tr>
+                        <td>125-145</td>
+                        <td>20</td>
+                        <td>135</td>
+                        <td>$0$</td>
+                        <td>$0$</td>
+                    </tr>
+                    <tr>
+                        <td>145-165</td>
+                        <td>14</td>
+                        <td>155</td>
+                        <td>$1$</td>
+                        <td>$14$</td>
+                    </tr>
+                    <tr>
+                        <td>165-185</td>
+                        <td>8</td>
+                        <td>175</td>
+                        <td>$2$</td>
+                        <td>$16$</td>
+                    </tr>
+                    <tr>
+                        <td>185-205</td>
+                        <td>4</td>
+                        <td>195</td>
+                        <td>$3$</td>
+                        <td>$12$</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$\sum f_i = 68$</td>
+                        <td>&mdash;</td>
+                        <td>&mdash;</td>
+                        <td>$\sum f_i u_i = 7$</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="eq-chunk">
+                $$\bar{x} = a + h\left(\frac{\sum f_i u_i}{\sum f_i}\right) = 135 + 20\left(\frac{7}{68}\right) = 135 + \frac{140}{68} = 135 + 2.06 = 137.06\text{ units}$$
+            </div>
+            <p><strong>Part II: Mode</strong></p>
+            <p>Maximum frequency is $20$, so the <strong>modal class</strong> is $125\text{-}145$. Here $l = 125$, $f_1 = 20$, $f_0 = 13$, $f_2 = 14$, and $h = 20$:</p>
+            <div class="eq-chunk">
+                $$\text{Mode} = l + \left(\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\right) \times h = 125 + \left(\frac{20 - 13}{40 - 13 - 14}\right) \times 20$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mode} = 125 + \frac{7}{13} \times 20 = 125 + \frac{140}{13} = 125 + 10.77 = 135.77\text{ units}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Mean $= 137.06\text{ units}$ and Mode $= 135.77\text{ units}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. A life insurance agent found the following data for distribution of ages of $100$ policy holders: Age (in years): Below $20$, Below $25$, Below $30$, Below $35$, Below $40$, Below $45$, Below $50$, Below $55$, Below $60$; Number of Policy Holders: $2$, $6$, $24$, $45$, $78$, $89$, $92$, $98$, $100$. (a) Convert into a continuous grouped frequency table and calculate the median age. (b) State which measure of central tendency is most appropriate here and why.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Continuous Grouped Frequency Distribution &amp; Median Age:</strong></p>
+            <p>Since the upper limits differ by $5$ years, the continuous class intervals start from $15\text{-}20$ (or Below $20$) up to $55\text{-}60$:</p>
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Age (in years)</th>
+                        <th>Frequency ($f_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>15-20</td>
+                        <td>2</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>20-25</td>
+                        <td>$6 - 2 = 4$</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>25-30</td>
+                        <td>$24 - 6 = 18$</td>
+                        <td>24</td>
+                    </tr>
+                    <tr>
+                        <td>30-35</td>
+                        <td>$45 - 24 = 21$</td>
+                        <td>45</td>
+                    </tr>
+                    <tr>
+                        <td>35-40</td>
+                        <td>$78 - 45 = 33$</td>
+                        <td>78</td>
+                    </tr>
+                    <tr>
+                        <td>40-45</td>
+                        <td>$89 - 78 = 11$</td>
+                        <td>89</td>
+                    </tr>
+                    <tr>
+                        <td>45-50</td>
+                        <td>$92 - 89 = 3$</td>
+                        <td>92</td>
+                    </tr>
+                    <tr>
+                        <td>50-55</td>
+                        <td>$98 - 92 = 6$</td>
+                        <td>98</td>
+                    </tr>
+                    <tr>
+                        <td>55-60</td>
+                        <td>$100 - 98 = 2$</td>
+                        <td>100</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$N = 100$</td>
+                        <td>&mdash;</td>
+                    </tr>
+                </table>
+            </div>
+            <p>Here $N = 100 \implies \frac{N}{2} = 50$. The cumulative frequency just greater than $50$ is $78$, which corresponds to the class $35\text{-}40$. Thus, the <strong>median class</strong> is $35\text{-}40$.</p>
+            <p>So, $l = 35$, $cf = 45$, $f = 33$, and $h = 5$:</p>
+            <div class="eq-chunk">
+                $$\text{Median} = l + \left(\frac{\frac{N}{2} - cf}{f}\right) \times h = 35 + \left(\frac{50 - 45}{33}\right) \times 5$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Median} = 35 + \frac{25}{33} = 35 + 0.76 = 35.76\text{ years}$$
+            </div>
+            <p><strong>(b) Most Appropriate Measure of Central Tendency:</strong></p>
+            <p><strong>Median</strong> is the most appropriate measure of central tendency for this distribution because the first class interval (&ldquo;Below 20&rdquo;) is open-ended without a definite lower boundary, making exact class mark calculation for the Mean uncertain, whereas cumulative frequencies are directly provided and the Median depends only on the middle class.</p>
+        </div>
+        <div class="final-box">Answer: (a) Median age $= 35.76\text{ years}$. (b) Median is most appropriate because the first class (&ldquo;Below 20&rdquo;) is open-ended and cumulative frequencies are directly available.</div>
+    </div>
+
+    <footer class="footer">Created by Team Vardaan</footer>
+</body>
+</html>

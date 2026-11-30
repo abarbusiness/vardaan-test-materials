@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Question Paper</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 20mm; }
+        body { 
+            font-family: "Times New Roman", Times, serif; 
+            font-size: 12pt; 
+            line-height: 1.5; 
+            color: #000; 
+            background-color: white; 
+            position: relative; 
+            margin: 0 auto; 
+            box-sizing: border-box;
+        }
+        
+        /* Responsive adjustments for screen viewing */
+        @media screen {
+            body {
+                width: 100%;
+                max-width: 210mm;
+                min-height: 100vh;
+                padding: 5% 5%;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+        }
+        
+        .watermark { 
+            position: fixed; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            width: 80%; 
+            max-width: 600px;
+            opacity: 0.12; 
+            z-index: -1; 
+            pointer-events: none; 
+        }
+        .header { text-align: center; margin-bottom: 20px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        .institute-name { font-size: clamp(18pt, 4vw, 24pt); font-weight: bold; text-transform: uppercase; margin: 0; letter-spacing: 1px; color: #000; }
+        .test-name { font-size: clamp(12pt, 3vw, 14pt); font-weight: bold; margin-top: 5px; text-decoration: underline; }
+        
+        .exam-details { 
+            display: flex; 
+            flex-wrap: wrap;
+            justify-content: space-between; 
+            margin-top: 15px; 
+            font-weight: bold; 
+            font-size: clamp(10pt, 2vw, 11pt); 
+            border-top: 1px solid #000; 
+            border-bottom: 1px solid #000; 
+            padding: 8px 0; 
+            gap: 10px;
+        }
+        
+        /* Mobile specific adjustments for exam details */
+        @media screen and (max-width: 600px) {
+            .exam-details { flex-direction: column; align-items: center; text-align: center; }
+        }
+
+        .instructions { margin-top: 15px; font-size: 11pt; font-style: italic; background-color: #f9f9f9; padding: 10px; border-radius: 5px; border: 1px solid #eee; }
+        .instructions ul { margin: 5px 0; padding-left: 20px; }
+        
+        .section-header { 
+            text-align: center; 
+            font-weight: bold; 
+            margin-top: 30px; 
+            margin-bottom: 20px; 
+            text-decoration: underline; 
+            font-size: 13pt; 
+            background-color: #f0f0f0;
+            padding: 5px;
+            border-radius: 4px;
+        }
+        .marks-info { font-size: 10pt; font-weight: normal; font-style: italic; display: block; margin-top: 2px; text-decoration: none;}
+        
+        .question-container { margin-bottom: 20px; display: flex; align-items: flex-start; }
+        .q-num { font-weight: bold; width: 30px; flex-shrink: 0; }
+        .q-content { flex-grow: 1; overflow-x: auto; }
+        .sub-question { margin-left: 15px; margin-top: 8px; }
+        
+        .footer { margin-top: 50px; text-align: center; font-size: 10pt; font-weight: bold; border-top: 1px solid #ccc; padding-top: 10px; color: #555; }
+        
+        @media print { 
+            body { width: 210mm; padding: 20mm; box-shadow: none; }
+            .instructions { background-color: transparent; border: none; padding: 0; }
+            .section-header { background-color: transparent; }
+            -webkit-print-color-adjust: exact; 
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">Minor Test: Integers</div>
+        <div class="exam-details">
+            <span>Class: 6 CBSE</span>
+            <span>Subject: Mathematics</span>
+            <span>Time: 1 Hr 40 Mins</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The paper is divided into three sections: A, B, and C.</li>
+                <li>Write your answers neatly and legibly. Show step-by-step calculations where necessary.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A -->
+    <div class="section-header">SECTION A (10 Marks)<span class="marks-info">(Attempt all questions - 2 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">1.</div>
+        <div class="q-content">
+            Write the opposite of each of the following:
+            <div class="sub-question">(a) A loss of ₹ 850</div>
+            <div class="sub-question">(b) 35 km North</div>
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">2.</div>
+        <div class="q-content">
+            Represent the following integers on a number line:
+            <div class="sub-question">(a) +4</div>
+            <div class="sub-question">(b) -3</div>
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">3.</div>
+        <div class="q-content">
+            Find the sum: \((-15) + (+8) + (-2)\).
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">4.</div>
+        <div class="q-content">
+            Simplify the following expression: \((-25) - (-10)\).
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">5.</div>
+        <div class="q-content">
+            Arrange the following integers in ascending order: \( -5,\ 0,\ -8,\ 3,\ -2 \).
+        </div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section-header">SECTION B (15 Marks)<span class="marks-info">(Short Answer Type - 3 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">6.</div>
+        <div class="q-content">
+            Subtract the sum of \(-1044\) and \(350\) from \(120\).
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">7.</div>
+        <div class="q-content">
+            A submarine is situated at \(800\text{ m}\) below sea level. If it ascends \(250\text{ m}\), what is its new position? Express your answer as an integer.
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">8.</div>
+        <div class="q-content">
+            Fill in the blanks with \(>\), \(<\), or \(=\) sign. (Show the working).
+            <div class="sub-question">(a) \((-3) + (-6)\) ____ \((-3) - (-6)\)</div>
+            <div class="sub-question">(b) \(45 - (-11)\) ____ \(57 + (-4)\)</div>
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">9.</div>
+        <div class="q-content">
+            Write three consecutive integers succeeding \(-5\) and three consecutive integers preceding \(-8\).
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">10.</div>
+        <div class="q-content">
+            Evaluate using a number line: \(5 + (-8)\).
+        </div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section-header">SECTION C (15 Marks)<span class="marks-info">(Long Answer Type - 5 Marks Each)</span></div>
+    
+    <div class="question-container">
+        <div class="q-num">11.</div>
+        <div class="q-content">
+            In a class quiz, positive marks are given for correct answers and negative marks are given for incorrect answers. If Jack's scores in five successive rounds were \(25\), \(-5\), \(-10\), \(15\), and \(10\):
+            <div class="sub-question">(a) What was his total score at the end? (3 Marks)</div>
+            <div class="sub-question">(b) How many more marks does he need to reach a target score of \(50\)? (2 Marks)</div>
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">12.</div>
+        <div class="q-content">
+            The temperature at a hill station was \(-5^\circ\text{C}\) on Monday. It dropped by \(2^\circ\text{C}\) on Tuesday. 
+            <div class="sub-question">(a) What was the temperature on Tuesday? (2 Marks)</div>
+            <div class="sub-question">(b) On Wednesday, it rose by \(4^\circ\text{C}\). What was the temperature on Wednesday? (2 Marks)</div>
+            <div class="sub-question">(c) Draw a neat vertical or horizontal number line to accurately represent these temperature changes. (1 Mark)</div>
+        </div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">13.</div>
+        <div class="q-content">
+            Solve the following:
+            <div class="sub-question">(a) Simplify: \([(-13) - (-27)] + [-25 - (-40)]\) (3 Marks)</div>
+            <div class="sub-question">(b) What must be added to \(-35\) to get \(15\)? (2 Marks)</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25: Mean &amp; Median Detailed Solutions (Class VI ICSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) LaTeX equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --answer-bg: #e8f5e9;
+            --answer-text: #1b5e20;
+            --step-bg: #fafafa;
+            --border-color: #dcdcdc;
+            --table-border: #333333;
+            --table-header-bg: #fffdf5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Centered fixed watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header branding */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2.5px solid var(--primary-yellow);
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 21pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .doc-title {
+            font-size: 13.5pt;
+            font-weight: bold;
+            margin-top: 6px;
+            text-decoration: underline;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 6px 14px;
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-weight: bold;
+            background-color: #fffdf5;
+            border: 1px solid #f0e0a0;
+            padding: 6px 10px;
+        }
+
+        /* Section banner */
+        .section-banner {
+            margin-top: 24px;
+            margin-bottom: 14px;
+            padding: 7px 12px;
+            background-color: #fff8e1;
+            border-left: 5px solid var(--primary-yellow);
+            font-weight: bold;
+            font-size: 12pt;
+            text-transform: uppercase;
+        }
+
+        /* Solution card */
+        .solution-block {
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary-yellow);
+            border-radius: 4px;
+            padding: 12px 14px;
+            margin-bottom: 18px;
+            background-color: #ffffff;
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #cccccc;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex: 1;
+            min-width: 0;
+            font-weight: bold;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000000;
+            font-weight: bold;
+            font-size: 10pt;
+            padding: 3px 9px;
+            border-radius: 4px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .final-box {
+            background-color: var(--answer-bg);
+            color: var(--answer-text);
+            border-left: 4px solid #2e7d32;
+            padding: 8px 12px;
+            margin: 10px 0 2px 0;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .steps {
+            margin-top: 6px;
+        }
+
+        .steps p {
+            margin: 6px 0;
+        }
+
+        /* Zero-horizontal-scroll full-width responsive tables */
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            margin: 10px 0;
+        }
+
+        table.calc-table {
+            width: 100%;
+            max-width: 100%;
+            table-layout: fixed;
+            border-collapse: collapse;
+            font-size: 10pt;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.96);
+        }
+
+        table.calc-table th,
+        table.calc-table td {
+            border: 1px solid var(--table-border);
+            padding: 5px 4px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            line-height: 1.3;
+        }
+
+        table.calc-table th {
+            background-color: var(--table-header-bg);
+            font-weight: bold;
+        }
+
+        table.calc-table tr.total-row td {
+            font-weight: bold;
+            background-color: #f9f9f9;
+        }
+
+        /* Horizontal scroll wrapper for display equations on smaller screens */
+        .eq-chunk {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 8px 0;
+            padding: 4px 2px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 0 !important;
+            padding: 2px 0;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 18.5pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15pt;
+            }
+            .doc-title {
+                font-size: 11.5pt;
+            }
+            .meta-bar {
+                flex-direction: column;
+                font-size: 10pt;
+            }
+            .q-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+            .solution-block {
+                padding: 10px;
+            }
+            table.calc-table {
+                font-size: 8.5pt;
+            }
+            table.calc-table th,
+            table.calc-table td {
+                padding: 3px 2px;
+            }
+        }
+
+        /* A4 Print styles */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Document Header -->
+    <header class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: MINOR TEST 25 &mdash; MEAN &amp; MEDIAN (CLASS VI ICSE)</div>
+        <div class="meta-bar">
+            <span>Class: VI (ICSE)</span>
+            <span>Subject: Mathematics</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </header>
+
+    <!-- SECTION A -->
+    <div class="section-banner">Section A &ndash; Detailed Solutions (10 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. Define Arithmetic Mean and Median of a set of observations.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>1. Arithmetic Mean:</strong> The arithmetic mean (or simply mean) of a set of numerical observations is defined as the sum of all the observations divided by the total number of observations:</p>
+            <div class="eq-chunk">$$\text{Arithmetic Mean} = \frac{\text{Sum of all observations}}{\text{Total number of observations}}$$</div>
+            <p><strong>2. Median:</strong> When a given set of observations is arranged in ascending (increasing) or descending (decreasing) order of magnitude, the value of the middle-most observation is called the <strong>Median</strong> of the data.</p>
+        </div>
+        <div class="final-box">Answer: Mean $= \frac{\text{Sum of all observations}}{\text{Total number of observations}}$; Median is the middle-most value when observations are arranged in ascending or descending order.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. Find the mean of the first five prime numbers.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>The first five prime numbers are: $2, 3, 5, 7,$ and $11$.</p>
+            <p>Number of observations ($n$) $= 5$.</p>
+            <div class="eq-chunk">
+                $$\text{Sum of observations} = 2 + 3 + 5 + 7 + 11 = 28$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean} = \frac{\text{Sum of observations}}{\text{Number of observations}} = \frac{28}{5} = 5.6$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Mean of the first five prime numbers $= 5.6$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. Find the median of the following observations: $18, 25, 12, 30, 15, 22, 19$.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Step 1:</strong> Arrange the given observations in ascending order:</p>
+            <div class="eq-chunk">$$12, \; 15, \; 18, \; 19, \; 22, \; 25, \; 30$$</div>
+            <p><strong>Step 2:</strong> Count the total number of observations: $n = 7$ (which is odd).</p>
+            <p><strong>Step 3:</strong> For an odd number of observations, the median is the $\left(\frac{n + 1}{2}\right)^{\text{th}}$ term:</p>
+            <div class="eq-chunk">
+                $$\text{Median} = \left(\frac{7 + 1}{2}\right)^{\text{th}} \text{term} = 4^{\text{th}} \text{ term} = 19$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Median $= 19$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. Find the median of the following data: $42, 35, 50, 28, 46, 38$.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Step 1:</strong> Arrange the observations in ascending order:</p>
+            <div class="eq-chunk">$$28, \; 35, \; 38, \; 42, \; 46, \; 50$$</div>
+            <p><strong>Step 2:</strong> Total number of observations $n = 6$ (which is even).</p>
+            <p><strong>Step 3:</strong> For an even number of observations, the median is the average of the $\left(\frac{n}{2}\right)^{\text{th}}$ and $\left(\frac{n}{2} + 1\right)^{\text{th}}$ terms:</p>
+            <div class="eq-chunk">
+                $$\text{Median} = \frac{1}{2}\left[\left(\frac{6}{2}\right)^{\text{th}}\text{term} + \left(\frac{6}{2} + 1\right)^{\text{th}}\text{term}\right] = \frac{1}{2}\big[3^{\text{rd}}\text{ term} + 4^{\text{th}}\text{ term}\big]$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Median} = \frac{38 + 42}{2} = \frac{80}{2} = 40$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Median $= 40$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. The mean of $5$ numbers is $18$. If one number is excluded, the mean of the remaining $4$ numbers becomes $16$. Find the excluded number.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: Mean of $5$ numbers $= 18$.</p>
+            <div class="eq-chunk">
+                $$\text{Sum of } 5 \text{ numbers} = \text{Mean} \times \text{Count} = 18 \times 5 = 90$$
+            </div>
+            <p>After excluding one number, mean of the remaining $4$ numbers $= 16$.</p>
+            <div class="eq-chunk">
+                $$\text{Sum of remaining } 4 \text{ numbers} = 16 \times 4 = 64$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Excluded number} = \text{Sum of } 5 \text{ numbers} - \text{Sum of } 4 \text{ numbers} = 90 - 64 = 26$$
+            </div>
+        </div>
+        <div class="final-box">Answer: The excluded number is $26$.</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-banner">Section B &ndash; Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. Find the mean and median of all factors of $24$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>All factors of $24$ arranged in ascending order are:</p>
+            <div class="eq-chunk">$$1, \; 2, \; 3, \; 4, \; 6, \; 8, \; 12, \; 24$$</div>
+            <p>Total number of factors ($n$) $= 8$ (even).</p>
+            <p><strong>(i) Mean of factors:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Sum of factors} = 1 + 2 + 3 + 4 + 6 + 8 + 12 + 24 = 60$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean} = \frac{60}{8} = 7.5$$
+            </div>
+            <p><strong>(ii) Median of factors:</strong> Since $n = 8$ (even), median is the mean of the $4^{\text{th}}$ and $5^{\text{th}}$ terms:</p>
+            <div class="eq-chunk">
+                $$\text{Median} = \frac{4^{\text{th}}\text{ term} + 5^{\text{th}}\text{ term}}{2} = \frac{4 + 6}{2} = \frac{10}{2} = 5$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Mean $= 7.5$ and Median $= 5$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. The heights (in cm) of $8$ students in a class are: $142, 138, 145, 140, 136, 144, 141, 139$. Find: (a) the mean height, and (b) the median height.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Mean Height:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Sum of heights} = 142 + 138 + 145 + 140 + 136 + 144 + 141 + 139 = 1125\text{ cm}$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean height} = \frac{1125}{8} = 140.625\text{ cm}$$
+            </div>
+            <p><strong>(b) Median Height:</strong> Arrange the $8$ heights in ascending order:</p>
+            <div class="eq-chunk">$$136, \; 138, \; 139, \; 140, \; 141, \; 142, \; 144, \; 145$$</div>
+            <p>Since $n = 8$ (even), the median is the average of the $4^{\text{th}}$ and $5^{\text{th}}$ terms:</p>
+            <div class="eq-chunk">
+                $$\text{Median height} = \frac{140 + 141}{2} = \frac{281}{2} = 140.5\text{ cm}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Mean height $= 140.625\text{ cm}$. (b) Median height $= 140.5\text{ cm}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. If the mean of the observations $x, x + 3, x + 6, x + 9,$ and $x + 12$ is $20$, find the value of $x$ and hence write the median of these observations.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given $5$ observations: $x, \; x + 3, \; x + 6, \; x + 9, \; x + 12$ (already in ascending order) and $\text{Mean} = 20$.</p>
+            <div class="eq-chunk">
+                $$\text{Mean} = \frac{x + (x + 3) + (x + 6) + (x + 9) + (x + 12)}{5} = 20$$
+            </div>
+            <div class="eq-chunk">
+                $$\frac{5x + 30}{5} = 20 \implies x + 6 = 20 \implies x = 20 - 6 = 14$$
+            </div>
+            <p>Substituting $x = 14$, the five observations in ascending order are:</p>
+            <div class="eq-chunk">$$14, \; 17, \; 20, \; 23, \; 26$$</div>
+            <p>Since $n = 5$ (odd), the median is the $3^{\text{rd}}$ term ($x + 6$):</p>
+            <div class="eq-chunk">$$\text{Median} = 14 + 6 = 20$$</div>
+        </div>
+        <div class="final-box">Answer: $x = 14$ and Median $= 20$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. The following observations are arranged in ascending order: $14, 17, 21, x + 2, x + 4, 32, 37, 41$. If the median of the data is $26$, find the value of $x$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Number of observations $n = 8$ (even), already arranged in ascending order:</p>
+            <div class="eq-chunk">$$14, \; 17, \; 21, \; \underbrace{x + 2}_{4^{\text{th}}\text{ term}}, \; \underbrace{x + 4}_{5^{\text{th}}\text{ term}}, \; 32, \; 37, \; 41$$</div>
+            <p>For $n = 8$ (even), $\text{Median} = \frac{4^{\text{th}}\text{ term} + 5^{\text{th}}\text{ term}}{2}$. Given $\text{Median} = 26$:</p>
+            <div class="eq-chunk">
+                $$\frac{(x + 2) + (x + 4)}{2} = 26$$
+            </div>
+            <div class="eq-chunk">
+                $$\frac{2x + 6}{2} = 26 \implies x + 3 = 26 \implies x = 26 - 3 = 23$$
+            </div>
+        </div>
+        <div class="final-box">Answer: $x = 23$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. A cricketer scored the following runs in $6$ innings: $48, 0, 65, 32, 75, 50$. Find his mean score and median score.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Number of innings ($n$) $= 6$ (even).</p>
+            <p><strong>(i) Mean Score:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Total runs} = 48 + 0 + 65 + 32 + 75 + 50 = 270$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean score} = \frac{270}{6} = 45\text{ runs}$$
+            </div>
+            <p><strong>(ii) Median Score:</strong> Arrange the $6$ scores in ascending order (including $0$):</p>
+            <div class="eq-chunk">$$0, \; 32, \; 48, \; 50, \; 65, \; 75$$</div>
+            <p>Since $n = 6$ (even), median is the mean of the $3^{\text{rd}}$ and $4^{\text{th}}$ terms:</p>
+            <div class="eq-chunk">
+                $$\text{Median score} = \frac{48 + 50}{2} = \frac{98}{2} = 49\text{ runs}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: Mean score $= 45\text{ runs}$ and Median score $= 49\text{ runs}$.</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-banner">Section C &ndash; Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. The following table shows the marks (out of $10$) obtained by $20$ students of Class VI in a Mathematics quiz: Marks ($5, 6, 7, 8, 9, 10$) and Number of Students ($2, 4, 6, 4, 3, 1$). Calculate: (a) the total marks scored by all $20$ students, (b) the mean marks, and (c) the median marks.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Constructing the frequency and cumulative frequency table (where marks $x_i$ are already arranged in ascending order):</p>
+            <div class="table-wrapper">
+                <table class="calc-table">
+                    <tr>
+                        <th>Marks ($x_i$)</th>
+                        <th>No. of Students ($f_i$)</th>
+                        <th>Total Marks ($f_i \times x_i$)</th>
+                        <th>Cumulative Frequency ($cf$)</th>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>$5 \times 2 = 10$</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>4</td>
+                        <td>$6 \times 4 = 24$</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>6</td>
+                        <td>$7 \times 6 = 42$</td>
+                        <td>12</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>4</td>
+                        <td>$8 \times 4 = 32$</td>
+                        <td>16</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>3</td>
+                        <td>$9 \times 3 = 27$</td>
+                        <td>19</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>1</td>
+                        <td>$10 \times 1 = 10$</td>
+                        <td>20</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td>$\sum f_i = 20$</td>
+                        <td>$\sum f_i x_i = 145$</td>
+                        <td>&mdash;</td>
+                    </tr>
+                </table>
+            </div>
+            <p><strong>(a) Total marks scored by all $20$ students:</strong></p>
+            <div class="eq-chunk">$$\sum f_i x_i = 10 + 24 + 42 + 32 + 27 + 10 = 145$$</div>
+            <p><strong>(b) Mean marks:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Mean} = \frac{\sum f_i x_i}{\sum f_i} = \frac{145}{20} = 7.25$$
+            </div>
+            <p><strong>(c) Median marks:</strong> Total students $N = 20$ (even). Median is the average of the $\left(\frac{20}{2}\right)^{\text{th}} = 10^{\text{th}}$ and $11^{\text{th}}$ observations in ascending order. From the cumulative frequency column, observations from $7^{\text{th}}$ to $12^{\text{th}}$ all have marks equal to $7$:</p>
+            <div class="eq-chunk">
+                $$\text{Median} = \frac{10^{\text{th}}\text{ observation} + 11^{\text{th}}\text{ observation}}{2} = \frac{7 + 7}{2} = 7$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Total marks $= 145$. (b) Mean marks $= 7.25$. (c) Median marks $= 7$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. The mean weight of $10$ students in a group is $36.5\text{ kg}$. Later, it was discovered that the weight of one student was misread as $32\text{ kg}$ instead of $42\text{ kg}$. Find: (a) the incorrect total weight, (b) the correct total weight, and (c) the correct mean weight of the group.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: Number of students ($n$) $= 10$ and incorrect mean weight $= 36.5\text{ kg}$.</p>
+            <p><strong>(a) Incorrect total weight:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Incorrect total weight} = \text{Incorrect mean} \times n = 36.5 \times 10 = 365\text{ kg}$$
+            </div>
+            <p><strong>(b) Correct total weight:</strong> Subtract the misread value ($32\text{ kg}$) and add the true value ($42\text{ kg}$):</p>
+            <div class="eq-chunk">
+                $$\text{Correct total weight} = 365 - 32 + 42 = 365 + 10 = 375\text{ kg}$$
+            </div>
+            <p><strong>(c) Correct mean weight of the group:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Correct mean weight} = \frac{\text{Correct total weight}}{n} = \frac{375}{10} = 37.5\text{ kg}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Incorrect total weight $= 365\text{ kg}$. (b) Correct total weight $= 375\text{ kg}$. (c) Correct mean weight $= 37.5\text{ kg}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. The daily pocket money (in &#8377;) of $9$ students is recorded as: $25, 30, 20, 35, 40, 25, 30, 45, 20$. (a) Arrange the data in ascending order and find the median pocket money. (b) Find the mean pocket money. (c) If each student's pocket money is increased by &#8377;$5$, find the new mean and new median.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Ascending Order &amp; Median Pocket Money:</strong></p>
+            <p>Arranging the $9$ observations in ascending order:</p>
+            <div class="eq-chunk">$$\text{&#8377; } 20, \; 20, \; 25, \; 25, \; 30, \; 30, \; 35, \; 40, \; 45$$</div>
+            <p>Since $n = 9$ (odd), the median is the $\left(\frac{9 + 1}{2}\right)^{\text{th}} = 5^{\text{th}}$ observation:</p>
+            <div class="eq-chunk">$$\text{Median pocket money} = \text{&#8377; } 30$$</div>
+            <p><strong>(b) Mean Pocket Money:</strong></p>
+            <div class="eq-chunk">
+                $$\text{Sum of observations} = 20 + 20 + 25 + 25 + 30 + 30 + 35 + 40 + 45 = \text{&#8377; } 270$$
+            </div>
+            <div class="eq-chunk">
+                $$\text{Mean pocket money} = \frac{270}{9} = \text{&#8377; } 30$$
+            </div>
+            <p><strong>(c) New Mean and New Median after increasing each observation by &#8377;$5$:</strong></p>
+            <p>When every observation in a dataset is increased by a constant value $k = \text{&#8377; } 5$, both the Mean and the Median also increase by &#8377;$5$ (new data in ascending order: $25, 25, 30, 30, 35, 35, 40, 45, 50$):</p>
+            <div class="eq-chunk">
+                $$\text{New Mean} = 30 + 5 = \text{&#8377; } 35 \quad \text{and} \quad \text{New Median} = 30 + 5 = \text{&#8377; } 35$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) Ascending: $20, 20, 25, 25, 30, 30, 35, 40, 45$; Median $= \text{&#8377; } 30$. (b) Mean $= \text{&#8377; } 30$. (c) New Mean $= \text{&#8377; } 35$ and New Median $= \text{&#8377; } 35$.</div>
+    </div>
+
+    <footer class="footer">Created by Team Vardaan</footer>
+</body>
+</html>
+```
+
+I have generated the standalone, print-ready A4 HTML document **Minor Test 25: Mean & Median Detailed Solutions (Class VI ICSE)** (`minor_test_25_class6_icse_mean_median_solutions.html`) in a separate Canvas file. It includes step-by-step ICSE solutions for all 13 questions, zero-horizontal-scroll tables, MathJax equations, and green final answer boxes.

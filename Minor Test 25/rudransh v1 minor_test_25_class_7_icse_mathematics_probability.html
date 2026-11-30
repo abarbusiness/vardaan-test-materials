@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 7 ICSE Mathematics: Probability)</title>
+    
+    <!-- MathJax for Mathematical Equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 22px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12.5pt;
+            background-color: #f4f4f4;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        .diagram-box {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        .diagram-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (ICSE)</span>
+            <span>Subject: Mathematics (Probability)</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory and strictly aligned with the Class 7 ICSE Mathematics syllabus.</li>
+                <li>The question paper consists of 13 questions divided into three sections: <strong>Section A</strong> (10 Marks), <strong>Section B</strong> (15 Marks), and <strong>Section C</strong> (15 Marks).</li>
+                <li>Write the formula for probability clearly and express all fractional answers in their simplest (lowest) form.</li>
+                <li>Marks allotted to each question are indicated in brackets on the right-hand side.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: 10 MARKS (5 Questions x 2 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Very Short Answer Questions — 2 Marks Each)</span>
+    </div>
+
+    <!-- Q1 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Fill in the blanks with suitable words or numbers:
+                <div class="sub-question">(a) The probability of a sure (certain) event is ________.</div>
+                <div class="sub-question">(b) The probability of an impossible event is ________.</div>
+                <div class="sub-question">(c) The probability of any event always lies between ________ and ________.</div>
+                <div class="sub-question">(d) If $P(E) = 0.35$, then $P(\text{not } E) =$ ________.</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Classify each of the following events as <strong>Sure Event</strong>, <strong>Impossible Event</strong>, or <strong>Possible (Chance) Event</strong>:
+                <div class="sub-question">(a) Getting the number $8$ when rolling a standard six-faced die.</div>
+                <div class="sub-question">(b) Tuesday coming immediately after Monday.</div>
+                <div class="sub-question">(c) Getting a Head when tossing a fair coin.</div>
+                <div class="sub-question">(d) Drawing a blue ball from a bag containing only red balls.</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                A fair coin is tossed once. Write the sample space ($S$) and find the probability of getting:
+                <div class="sub-question">(a) a Head ($H$)</div>
+                <div class="sub-question">(b) a Tail ($T$)</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                A bag contains $3$ red marbles and $5$ green marbles. One marble is drawn at random from the bag. Find the probability of getting:
+                <div class="sub-question">(a) a red marble</div>
+                <div class="sub-question">(b) a green marble</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                One letter is chosen at random from the word <strong>"MATHS"</strong>. Find the probability that the chosen letter is:
+                <div class="sub-question">(a) the letter <strong>M</strong></div>
+                <div class="sub-question">(b) a vowel</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: 15 MARKS (5 Questions x 3 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Questions — 3 Marks Each)</span>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                A fair six-faced die is rolled once. Write all possible outcomes and find the probability of getting:
+                <div class="sub-question">(a) the number $4$</div>
+                <div class="sub-question">(b) an even number</div>
+                <div class="sub-question">(c) a number greater than $4$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                Two fair coins are tossed together once. List all the possible outcomes and find the probability of getting:
+                <div class="sub-question">(a) two Heads ($HH$)</div>
+                <div class="sub-question">(b) no Head (both Tails)</div>
+                <div class="sub-question">(c) exactly one Head</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                A box contains $10$ slips numbered from $1$ to $10$. One slip is picked out at random without looking. Find the probability of getting:
+                <div class="sub-question">(a) the number $7$</div>
+                <div class="sub-question">(b) a multiple of $3$</div>
+                <div class="sub-question">(c) a number less than $5$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                In a class of $30$ students, $18$ are girls and $12$ are boys. A class monitor is selected at random by drawing a name slip. Find the probability that the selected monitor is:
+                <div class="sub-question">(a) a girl</div>
+                <div class="sub-question">(b) a boy</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                A spinning wheel has $8$ equal sectors numbered $1$ to $8$ as shown in the figure below. When the arrow is spun, find the probability that it stops at:
+                <div class="sub-question">(a) an odd number</div>
+                <div class="sub-question">(b) a prime number</div>
+                <div class="sub-question">(c) the number $9$</div>
+                <div class="diagram-box">
+                    <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="80" cy="80" r="68" fill="#f8f9fa" stroke="#000" stroke-width="2"/>
+                        <!-- Divider lines -->
+                        <line x1="80" y1="12" x2="80" y2="148" stroke="#000" stroke-width="1.2"/>
+                        <line x1="12" y1="80" x2="148" y2="80" stroke="#000" stroke-width="1.2"/>
+                        <line x1="32" y1="32" x2="128" y2="128" stroke="#000" stroke-width="1.2"/>
+                        <line x1="128" y1="32" x2="32" y2="128" stroke="#000" stroke-width="1.2"/>
+                        <!-- Sector Numbers -->
+                        <text x="95" y="42" font-family="Times New Roman" font-size="14" font-weight="bold">1</text>
+                        <text x="122" y="68" font-family="Times New Roman" font-size="14" font-weight="bold">2</text>
+                        <text x="122" y="102" font-family="Times New Roman" font-size="14" font-weight="bold">3</text>
+                        <text x="95" y="130" font-family="Times New Roman" font-size="14" font-weight="bold">4</text>
+                        <text x="58" y="130" font-family="Times New Roman" font-size="14" font-weight="bold">5</text>
+                        <text x="30" y="102" font-family="Times New Roman" font-size="14" font-weight="bold">6</text>
+                        <text x="30" y="68" font-family="Times New Roman" font-size="14" font-weight="bold">7</text>
+                        <text x="58" y="42" font-family="Times New Roman" font-size="14" font-weight="bold">8</text>
+                        <!-- Center pin and pointer -->
+                        <circle cx="80" cy="80" r="5" fill="#000"/>
+                        <line x1="80" y1="80" x2="108" y2="52" stroke="#1b4f72" stroke-width="2.5"/>
+                        <polygon points="104,50 113,47 110,56" fill="#1b4f72"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION C: 15 MARKS (3 Questions x 5 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Application-Based Questions — 5 Marks Each)</span>
+    </div>
+
+    <!-- Q11 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                A jar contains $6$ red candies, $5$ yellow candies, $4$ green candies, and $5$ orange candies. If one candy is picked out at random, find the probability of getting:
+                <div class="sub-question">(a) a red candy</div>
+                <div class="sub-question">(b) a green candy</div>
+                <div class="sub-question">(c) a yellow or an orange candy</div>
+                <div class="sub-question">(d) not a red candy</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                A coin was tossed $100$ times in an experiment and the following outcomes were recorded:
+                <div class="sub-question"><strong>Head:</strong> $56$ times &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <strong>Tail:</strong> $44$ times</div>
+                Based on this experiment, find the empirical probability of getting:
+                <div class="sub-question">(a) a Head</div>
+                <div class="sub-question">(b) a Tail</div>
+                <div class="sub-question">(c) Also verify that $P(\text{Head}) + P(\text{Tail}) = 1$.</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                Each letter of the word <strong>"PROBABILITY"</strong> is written on a separate card and placed in a box. One card is drawn at random from the box. Find the probability of getting:
+                <div class="sub-question">(a) the letter <strong>B</strong></div>
+                <div class="sub-question">(b) the letter <strong>I</strong></div>
+                <div class="sub-question">(c) a vowel ($A, E, I, O, U$)</div>
+                <div class="sub-question">(d) a consonant</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

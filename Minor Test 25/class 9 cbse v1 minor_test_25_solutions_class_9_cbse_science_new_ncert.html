@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 9 CBSE Science - New NCERT)</title>
+    
+    <!-- MathJax for Mathematical and Chemical Notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 22px;
+            margin-bottom: 14px;
+            font-size: 12pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 5px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 16px;
+            padding: 12px 15px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 6px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 8px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 4px;
+            display: inline-block;
+        }
+
+        .step {
+            margin: 4px 0;
+        }
+
+        .final-ans {
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 3px;
+        }
+
+        table.comp-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+            font-size: 10.5pt;
+        }
+
+        table.comp-table th, table.comp-table td {
+            border: 1px solid #888;
+            padding: 6px 8px;
+            text-align: left;
+        }
+
+        table.comp-table th {
+            background-color: #f2f4f4;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25 (SOLUTIONS &amp; MARKING SCHEME)</div>
+        <div class="exam-details">
+            <span>Class: Class 9 (CBSE — New NCERT)</span>
+            <span>Subject: Science</span>
+            <span>Duration: 1 Hour | Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: 8 MARKS                                                  -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION A — OBJECTIVE SOLUTIONS (8 Marks)</div>
+
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1 to Q8 — Multiple Choice Answers</div>
+            <div class="marks-badge">8 &times; 1 = 8 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="step"><strong>Q1. (b) Joseph Proust</strong> — He stated that in a chemical compound, elements are always present in a definite proportion by mass.</div>
+            <div class="step"><strong>Q2. (c) sharing pairs of valence electrons</strong> — A covalent bond is formed by mutual sharing of electron pairs between atoms.</div>
+            <div class="step"><strong>Q3. (c) $\text{Na}^+$</strong> — A sodium atom loses one electron to form a positively charged sodium cation ($\text{Na}^+$).</div>
+            <div class="step"><strong>Q4. (d) Vacuum</strong> — Sound is a mechanical wave and needs a material medium (solid, liquid, or gas) to travel.</div>
+            <div class="step"><strong>Q5. (b) Frequency</strong> — Higher frequency produces a higher-pitched (shriller) sound; loudness depends on amplitude.</div>
+            <div class="step"><strong>Q6. (b) $20\text{ Hz}$ to $20,000\text{ Hz}$</strong> — Sounds below $20\text{ Hz}$ are infrasonic and above $20,000\text{ Hz}$ are ultrasonic.</div>
+            <div class="step"><strong>Q7. (c) Monera</strong> — Kingdom Monera includes unicellular prokaryotic organisms lacking a membrane-bound nucleus.</div>
+            <div class="step"><strong>Q8. (b) Bryophyta</strong> — Bryophytes (such as mosses and liverworts) grow on moist land but require water for fertilisation.</div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: 10 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION B — VERY SHORT ANSWER SOLUTIONS (10 Marks)</div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Law of Conservation of Mass and numerical on carbon dioxide formation.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Law of Conservation of Mass:</strong> Matter can neither be created nor destroyed in a chemical reaction; the total mass of reactants is equal to the total mass of products. <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Calculation:</strong>
+                $$\text{Mass of Carbon Dioxide} = \text{Mass of Carbon} + \text{Mass of Oxygen} = 12\text{ g} + 32\text{ g} = 44\text{ g}$$
+            </div>
+            <div class="final-ans">Answer: $44\text{ g}$ of carbon dioxide is produced. [1 Mark]</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. Wavelength ($\lambda$) and Frequency ($\nu$) of a sound wave with SI units.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Wavelength ($\lambda$):</strong> The distance between two consecutive compressions or two consecutive rarefactions in a sound wave is called its wavelength. Its SI unit is <strong>metre ($\text{m}$)</strong>. <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Frequency ($\nu$):</strong> The number of complete oscillations (waves) produced per unit time (one second) is called frequency. Its SI unit is <strong>hertz ($\text{Hz}$)</strong>. <strong>[1 Mark]</strong></div>
+        </div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. Difference between infrasound and ultrasound with examples.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Infrasound:</strong> Sound waves having frequencies <strong>below $20\text{ Hz}$</strong> are called infrasound. <em>Example:</em> Elephants or whales use infrasound to communicate over long distances. <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Ultrasound:</strong> Sound waves having frequencies <strong>above $20,000\text{ Hz}$ ($20\text{ kHz}$)</strong> are called ultrasound. <em>Example:</em> Bats or dolphins use ultrasound for navigation and locating prey (echolocation). <strong>[1 Mark]</strong></div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Binomial nomenclature and its two main writing rules.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Binomial Nomenclature:</strong> It is the scientific system of giving every organism a unique two-part name consisting of the <strong>Genus</strong> name followed by the <strong>species</strong> name (introduced by Carolus Linnaeus). <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Rules:</strong>
+                <br>1. The name of the <strong>Genus</strong> begins with a capital letter, while the <strong>species</strong> name begins with a small letter (e.g., <em>Mangifera indica</em>).
+                <br>2. When printed, the scientific name is written in <em>italics</em>; when handwritten, the Genus and species names are underlined separately. <strong>[1 Mark]</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Differences between Gymnosperms and Angiosperms with examples.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <table class="comp-table">
+                <tr>
+                    <th>Gymnosperms</th>
+                    <th>Angiosperms</th>
+                </tr>
+                <tr>
+                    <td>1. They bear <strong>naked seeds</strong> (not enclosed inside a fruit).</td>
+                    <td>1. They bear <strong>covered seeds</strong> enclosed inside a fruit.</td>
+                </tr>
+                <tr>
+                    <td>2. They do not produce true flowers (reproductive organs are cones).</td>
+                    <td>2. They are flowering plants that produce true flowers.</td>
+                </tr>
+                <tr>
+                    <td><em>Example:</em> Pine, Cycas, Deodar</td>
+                    <td><em>Example:</em> Mango, Pea, Wheat, Mustard</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION C: 12 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION C — SHORT ANSWER SOLUTIONS (12 Marks)</div>
+
+    <!-- Q14 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q14. Chemical formulae by the criss-cross method.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) <strong>Magnesium chloride:</strong> Symbols: $\text{Mg}$ (valency $2$) and $\text{Cl}$ (valency $1$). Criss-crossing valencies gives <strong>$\text{MgCl}_2$</strong>. <strong>[1 Mark]</strong></div>
+            <div class="step">(b) <strong>Aluminium oxide:</strong> Symbols: $\text{Al}$ (valency $3$) and $\text{O}$ (valency $2$). Criss-crossing valencies gives <strong>$\text{Al}_2\text{O}_3$</strong>. <strong>[1 Mark]</strong></div>
+            <div class="step">(c) <strong>Calcium carbonate:</strong> Ions: $\text{Ca}^{2+}$ (charge $+2$) and $\text{CO}_3^{2-}$ (charge $-2$). Simplifying the $2:2$ ratio to $1:1$ gives <strong>$\text{CaCO}_3$</strong>. <strong>[1 Mark]</strong></div>
+            <div class="final-ans">Answer: (a) $\text{MgCl}_2$ &nbsp;&nbsp; (b) $\text{Al}_2\text{O}_3$ &nbsp;&nbsp; (c) $\text{CaCO}_3$</div>
+        </div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q15. Time period and wavelength of a sound wave ($\nu = 500\text{ Hz}$, $v = 340\text{ m/s}$).</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Given: Frequency ($\nu$) $= 500\text{ Hz}$, Speed of sound ($v$) $= 340\text{ m/s}$.</div>
+            <div class="step">(a) <strong>Time Period ($T$):</strong>
+                $$T = \frac{1}{\nu} = \frac{1}{500} = 0.002\text{ s}$$
+            </div>
+            <div class="step">(b) <strong>Wavelength ($\lambda$):</strong> Using $v = \nu \times \lambda$,
+                $$\lambda = \frac{v}{\nu} = \frac{340}{500} = \frac{34}{50} = 0.68\text{ m}$$
+            </div>
+            <div class="final-ans">Answer: (a) Time period $T = 0.002\text{ s}$ &nbsp;&nbsp; (b) Wavelength $\lambda = 0.68\text{ m}$</div>
+        </div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q16. Levels of taxonomic hierarchy and the Five Kingdoms.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Taxonomic Hierarchy (Highest to Lowest):</strong><br>
+                $$\text{Kingdom} \rightarrow \text{Phylum (Animals) / Division (Plants)} \rightarrow \text{Class} \rightarrow \text{Order} \rightarrow \text{Family} \rightarrow \text{Genus} \rightarrow \text{Species}$$
+                <strong>[1.5 Marks]</strong>
+            </div>
+            <div class="step"><strong>Five Kingdoms (R.H. Whittaker):</strong><br>
+                1. Monera &nbsp;&nbsp; 2. Protista &nbsp;&nbsp; 3. Fungi &nbsp;&nbsp; 4. Plantae &nbsp;&nbsp; 5. Animalia <strong>[1.5 Marks]</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Q17 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q17. Vertebrate classes and key characteristic features.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) <strong>Rohu:</strong> Belongs to class <strong>Pisces</strong>. <em>Feature:</em> Streamlined body covered with scales, breathes through gills, and moves using fins. <strong>[1 Mark]</strong></div>
+            <div class="step">(b) <strong>Frog:</strong> Belongs to class <strong>Amphibia</strong>. <em>Feature:</em> Can live both in water and on land; has moist, smooth skin without scales and respires through gills, lungs, or skin. <strong>[1 Mark]</strong></div>
+            <div class="step">(c) <strong>Pigeon:</strong> Belongs to class <strong>Aves</strong>. <em>Feature:</em> Warm-blooded animal with body covered with feathers, forelimbs modified into wings, and a toothless beak. <strong>[1 Mark]</strong></div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION D: 10 MARKS                                                 -->
+    <!-- =================================================================== -->
+    <div class="section-header">SECTION D — LONG ANSWER SOLUTIONS (10 Marks)</div>
+
+    <!-- Q18 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q18. Formation of $\text{NaCl}$, ionic vs. covalent compounds, and molecular mass of $\text{H}_2\text{O}$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) <strong>Formation of Sodium Chloride ($\text{NaCl}$):</strong>
+                <br>&bull; Sodium ($\text{Na}$, atomic number $11$) has electronic configuration $2, 8, 1$. It loses $1$ valence electron to achieve a stable octet ($2, 8$), forming a positively charged sodium cation ($\text{Na}^+$).
+                <br>&bull; Chlorine ($\text{Cl}$, atomic number $17$) has electronic configuration $2, 8, 7$. It gains that $1$ electron to complete its octet ($2, 8, 8$), forming a negatively charged chloride anion ($\text{Cl}^-$).
+                <br>&bull; The oppositely charged $\text{Na}^+$ and $\text{Cl}^-$ ions attract each other strongly by electrostatic force to form an <strong>ionic bond</strong> ($\text{NaCl}$). <strong>[2 Marks]</strong>
+            </div>
+            <div class="step">(b) <strong>Differences between Ionic and Covalent Compounds:</strong>
+                <table class="comp-table">
+                    <tr>
+                        <th>Ionic Compounds</th>
+                        <th>Covalent Compounds</th>
+                    </tr>
+                    <tr>
+                        <td>1. Formed by complete transfer of electrons between atoms.</td>
+                        <td>1. Formed by mutual sharing of electron pairs between atoms.</td>
+                    </tr>
+                    <tr>
+                        <td>2. Conduct electricity in molten state or aqueous solution due to free ions.</td>
+                        <td>2. Generally do not conduct electricity as they do not form ions.</td>
+                    </tr>
+                </table>
+                <strong>[2 Marks]</strong>
+            </div>
+            <div class="step">(c) <strong>Molecular Mass of Water ($\text{H}_2\text{O}$):</strong>
+                $$\text{Molecular mass of } \text{H}_2\text{O} = (2 \times \text{Atomic mass of H}) + (1 \times \text{Atomic mass of O})$$
+                $$= (2 \times 1\text{ u}) + (1 \times 16\text{ u}) = 2 + 16 = 18\text{ u}$$
+            </div>
+            <div class="final-ans">Answer (c): Molecular mass of $\text{H}_2\text{O} = 18\text{ u}$ [1 Mark]</div>
+        </div>
+    </div>
+
+    <!-- Q19 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q19. Echo, minimum distance for echo, reverberation, and uses of ultrasound.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">(a) <strong>Echo:</strong> The repetition of sound caused by its reflection from a distant hard surface (such as a cliff or tall building) after the original sound has stopped is called an echo. <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Minimum Distance Calculation:</strong>
+                <br>Persistence of hearing in the human ear is $t = 0.1\text{ s}$.
+                <br>Speed of sound in air ($v$) $= 344\text{ m/s}$.
+                <br>Total distance travelled by sound to the obstacle and back $= 2d = v \times t$:
+                $$2d = 344 \times 0.1 = 34.4\text{ m} \implies d = \frac{34.4}{2} = 17.2\text{ m}$$
+                <strong>[2 Marks]</strong>
+            </div>
+            <div class="step">(b) <strong>Reverberation:</strong> The persistence of sound in a large hall due to repeated reflections from walls, ceiling, and floor until it becomes too weak to be heard is called reverberation. <strong>[1 Mark]</strong></div>
+            <div class="step"><strong>Applications of Ultrasound (any two):</strong>
+                <br>1. Used in medical imaging (ultrasonography) to examine internal organs and monitor fetal growth.
+                <br>2. Used to detect cracks and flaws inside metal blocks without damaging them (or in SONAR to measure ocean depth). <strong>[1 Mark]</strong>
+            </div>
+            <div class="final-ans">Answer (a): Minimum distance $= 17.2\text{ m}$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

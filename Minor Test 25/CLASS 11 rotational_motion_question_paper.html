@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Rotational Motion Question Paper (Class XI CBSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) LaTeX equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --border-light: #d0d0d0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Fixed centered watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header block */
+        .header {
+            text-align: center;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .test-name {
+            font-size: 13pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px 16px;
+            margin-top: 14px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000000;
+            border-bottom: 1px solid #000000;
+            padding: 7px 4px;
+        }
+
+        .instructions {
+            margin-top: 10px;
+            font-size: 10.5pt;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .instructions li {
+            margin-bottom: 3px;
+        }
+
+        /* Section headers */
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12.5pt;
+            background-color: #fffdf5;
+            border-left: 4px solid var(--primary-yellow);
+            padding: 6px 10px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Question layout */
+        .question-container {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .q-num {
+            font-weight: bold;
+            min-width: 34px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            margin-left: 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sub-question {
+            margin-left: 16px;
+            margin-top: 6px;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            padding: 2px 0;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid var(--border-light);
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 19pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 12px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15.5pt;
+                letter-spacing: 0.4px;
+            }
+            .test-name {
+                font-size: 11pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                font-size: 10pt;
+                gap: 4px;
+            }
+            .question-container {
+                flex-wrap: wrap;
+            }
+            .q-content {
+                flex-basis: calc(100% - 42px);
+            }
+            .q-marks {
+                margin-left: 42px;
+                margin-top: 4px;
+                font-size: 0.95em;
+                color: #333333;
+            }
+            .sub-question {
+                margin-left: 8px;
+            }
+        }
+
+        /* Clean A4 print formatting */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Fixed Center Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Question Paper Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST: SYSTEM OF PARTICLES AND ROTATIONAL MOTION (CBSE PATTERN)</div>
+        <div class="exam-details">
+            <span>Class: XI (CBSE)</span>
+            <span>Subject: Physics (042)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 50</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory. There is no overall choice; internal parts are clearly indicated.</li>
+                <li>The question paper consists of three sections: Section A (5 &times; 2 = 10 Marks), Section B (5 &times; 3 = 15 Marks), and Section C (5 &times; 5 = 25 Marks).</li>
+                <li>Draw neat, well-labelled diagrams for derivations and free-body diagrams, and state all final numerical answers with proper SI units.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Short Answer Type – I: Attempt all questions – 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q1.</div>
+        <div class="q-content">
+            Define torque (moment of force) and express it in vector and Cartesian determinant form. State its SI unit and dimensional formula.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q2.</div>
+        <div class="q-content">
+            Define moment of inertia and radius of gyration of a rigid body. Write the expression for the moment of inertia of a system of $n$ discrete point masses.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q3.</div>
+        <div class="q-content">
+            Four point masses of $2\text{ kg}$ each are placed at the corners of a square of side $0.5\text{ m}$. Calculate the moment of inertia of the system about an axis passing through the center of the square and perpendicular to its plane.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q4.</div>
+        <div class="q-content">
+            State the perpendicular axes theorem and parallel axes theorem for moment of inertia, specifying the conditions under which each is applicable.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q5.</div>
+        <div class="q-content">
+            A uniform circular ring and a uniform circular disc have the same mass $M$ and same radius $R$. Find the ratio of their moments of inertia about their respective diameters.
+        </div>
+        <div class="q-marks">[2 Marks]</div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type – II: Attempt all questions – 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q6.</div>
+        <div class="q-content">
+            Derive the expression for the moment of inertia of a thin uniform rod of mass $M$ and length $L$ about an axis passing through its center and perpendicular to its length. Hence deduce its moment of inertia about an axis passing through one end and perpendicular to its length.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q7.</div>
+        <div class="q-content">
+            Derive the expression for the moment of inertia of a thin circular ring of mass $M$ and radius $R$ about an axis passing through its center and perpendicular to its plane. Using the perpendicular axes theorem, find its moment of inertia about any diameter.
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q8.</div>
+        <div class="q-content">
+            A cord of negligible mass is wound around the rim of a uniform solid cylinder (flywheel) of mass $20\text{ kg}$ and radius $0.2\text{ m}$. A steady tangential pull of $25\text{ N}$ is applied on the cord. Assuming no friction at the axle, compute:
+            <div class="sub-question">(a) the torque acting on the cylinder,</div>
+            <div class="sub-question">(b) the angular acceleration of the cylinder, and</div>
+            <div class="sub-question">(c) the tension in the cord.</div>
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q9.</div>
+        <div class="q-content">
+            Three point masses $m_1 = 1\text{ kg}$, $m_2 = 2\text{ kg}$, and $m_3 = 3\text{ kg}$ are located at coordinates $(0, 0)$, $(2\text{ m}, 0)$, and $(1\text{ m}, 2\text{ m})$ respectively in the $xy$-plane. Find the moment of inertia of this discrete system about:
+            <div class="sub-question">(a) the $x$-axis,</div>
+            <div class="sub-question">(b) the $y$-axis, and</div>
+            <div class="sub-question">(c) the $z$-axis.</div>
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q10.</div>
+        <div class="q-content">
+            A uniform meter stick of mass $0.4\text{ kg}$ is suspended horizontally by two vertical strings attached at the $10\text{ cm}$ and $80\text{ cm}$ marks. Using the conditions of translational and rotational equilibrium, determine the tensions $T_1$ and $T_2$ in the two strings. (Take $g = 10\text{ m s}^{-2}$).
+        </div>
+        <div class="q-marks">[3 Marks]</div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section-header">
+        SECTION C (25 Marks)
+        <span class="marks-info">(Long Answer &amp; Derivation Type: Attempt all questions – 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q11.</div>
+        <div class="q-content">
+            <div class="sub-question">(a) Derive from first principles (integration) the expression for the moment of inertia of a uniform circular disc of mass $M$ and radius $R$ about an axis passing through its center and perpendicular to its plane. <strong>[3.5 Marks]</strong></div>
+            <div class="sub-question">(b) Using this result, deduce the moment of inertia of the disc about a tangent in its own plane. <strong>[1.5 Marks]</strong></div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q12.</div>
+        <div class="q-content">
+            Derive the expression for the moment of inertia of:
+            <div class="sub-question">(a) a thin hollow cylinder (cylindrical shell) of mass $M$, radius $R$, and length $L$ about its geometric longitudinal axis, and <strong>[2 Marks]</strong></div>
+            <div class="sub-question">(b) a uniform solid cylinder of mass $M$, radius $R$, and length $L$ about its geometric longitudinal axis using elementary coaxial cylindrical shells. <strong>[3 Marks]</strong></div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q13.</div>
+        <div class="q-content">
+            <div class="sub-question">(a) Derive the expression for the moment of inertia of a thin uniform rectangular lamina of mass $M$, length $l$, and breadth $b$ about an axis passing through its center and perpendicular to its plane. <strong>[3.5 Marks]</strong></div>
+            <div class="sub-question">(b) Calculate the moment of inertia of a uniform rectangular plate of mass $1.2\text{ kg}$, length $0.4\text{ m}$, and breadth $0.3\text{ m}$ about this central perpendicular axis. <strong>[1.5 Marks]</strong></div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q14.</div>
+        <div class="q-content">
+            <div class="sub-question">(a) Establish the relation between torque and angular acceleration ($\tau = I\alpha$) for a rigid body rotating about a fixed axis. <strong>[2.5 Marks]</strong></div>
+            <div class="sub-question">(b) A uniform solid cylinder of mass $M = 4\text{ kg}$ and radius $R = 0.25\text{ m}$ is mounted on a frictionless horizontal axle. A light inextensible string is wound around it and carries a block of mass $m = 2\text{ kg}$ hanging freely at its lower end. Calculate the linear acceleration of the block and the tension in the string when the block is released from rest. (Take $g = 10\text{ m s}^{-2}$). <strong>[2.5 Marks]</strong></div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q15.</div>
+        <div class="q-content">
+            <div class="sub-question">(a) Define moment of a force (torque) about a point and show that the torque of a couple is independent of the choice of origin. <strong>[2.5 Marks]</strong></div>
+            <div class="sub-question">(b) A force $\vec{F} = (2\hat{i} + 3\hat{j} - \hat{k})\text{ N}$ acts at a point whose position vector relative to the origin is $\vec{r} = (\hat{i} - 2\hat{j} + 3\hat{k})\text{ m}$. Find the torque acting about the origin and verify that $\vec{\tau}$ is perpendicular to both $\vec{r}$ and $\vec{F}$. <strong>[2.5 Marks]</strong></div>
+        </div>
+        <div class="q-marks">[5 Marks]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

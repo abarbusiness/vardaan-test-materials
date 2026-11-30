@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - System of Particles and Rotational Motion Detailed Solutions (Class XI CBSE)</title>
+    <script>
+        /* Configure MathJax v3 for inline ($...$) and display ($$...$$) equations */
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --primary-yellow: #fbc02d;
+            --text-main: #111111;
+            --answer-bg: #e8f5e9;
+            --answer-text: #1b5e20;
+            --step-bg: #fafafa;
+            --border-color: #dcdcdc;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        /* Centered fixed watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Header branding */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2.5px solid var(--primary-yellow);
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 21pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 0.8px;
+        }
+
+        .doc-title {
+            font-size: 13.5pt;
+            font-weight: bold;
+            margin-top: 6px;
+            text-decoration: underline;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 6px 14px;
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-weight: bold;
+            background-color: #fffdf5;
+            border: 1px solid #f0e0a0;
+            padding: 6px 10px;
+        }
+
+        /* Section banner */
+        .section-banner {
+            margin-top: 24px;
+            margin-bottom: 14px;
+            padding: 7px 12px;
+            background-color: #fff8e1;
+            border-left: 5px solid var(--primary-yellow);
+            font-weight: bold;
+            font-size: 12pt;
+            text-transform: uppercase;
+        }
+
+        /* Solution card */
+        .solution-block {
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary-yellow);
+            border-radius: 4px;
+            padding: 12px 14px;
+            margin-bottom: 18px;
+            background-color: #ffffff;
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #cccccc;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex: 1;
+            min-width: 0;
+            font-weight: bold;
+        }
+
+        .marks-badge {
+            background-color: var(--primary-yellow);
+            color: #000000;
+            font-weight: bold;
+            font-size: 10pt;
+            padding: 3px 9px;
+            border-radius: 4px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .final-box {
+            background-color: var(--answer-bg);
+            color: var(--answer-text);
+            border-left: 4px solid #2e7d32;
+            padding: 8px 12px;
+            margin: 10px 0 2px 0;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .steps {
+            margin-top: 6px;
+        }
+
+        .steps p {
+            margin: 6px 0;
+        }
+
+        /* Horizontal scroll wrapper for display equations on smaller screens */
+        .eq-chunk {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 8px 0;
+            padding: 4px 2px;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        mjx-container[jax="CHTML"][display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            margin: 0 !important;
+            padding: 2px 0;
+        }
+
+        /* SVG diagram container */
+        .diagram-box {
+            margin: 10px 0;
+            padding: 8px;
+            background-color: var(--step-bg);
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            text-align: center;
+            overflow-x: auto;
+        }
+
+        .diagram-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+            color: #444444;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 14mm;
+                font-size: 11.5pt;
+            }
+            .institute-name {
+                font-size: 18.5pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+            .institute-name {
+                font-size: 15pt;
+            }
+            .doc-title {
+                font-size: 11.5pt;
+            }
+            .meta-bar {
+                flex-direction: column;
+                font-size: 10pt;
+            }
+            .q-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+            .solution-block {
+                padding: 10px;
+            }
+        }
+
+        /* A4 Print styles */
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Vardaan Learning Institute Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Document Header -->
+    <header class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="doc-title">DETAILED SOLUTIONS: SYSTEM OF PARTICLES &amp; ROTATIONAL MOTION (CLASS XI CBSE)</div>
+        <div class="meta-bar">
+            <span>Chapter: System of Particles and Rotational Motion</span>
+            <span>Duration: 1 Hour</span>
+            <span>Total Marks: 50</span>
+            <span>Pattern: CBSE Subjective</span>
+        </div>
+    </header>
+
+    <!-- SECTION A -->
+    <div class="section-banner">Section A – Detailed Solutions (10 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q1. Define torque (moment of force) and write its SI unit and dimensional formula. Express torque in vector form and state the condition under which a non-zero force produces zero torque about a given point.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Torque (Moment of Force):</strong> Torque is the turning or rotational effect of a force acting on a particle or rigid body about a fixed point or axis of rotation. It is measured as the cross product of the position vector $\vec{r}$ of the point of application of force (relative to the reference point) and the force vector $\vec{F}$.</p>
+            <p><strong>Vector Form &amp; Magnitude:</strong></p>
+            <div class="eq-chunk">$$\vec{\tau} = \vec{r} \times \vec{F} \quad \text{and} \quad |\vec{\tau}| = rF\sin\theta$$</div>
+            <p>where $\theta$ is the angle between $\vec{r}$ and $\vec{F}$.</p>
+            <p><strong>SI Unit &amp; Dimensional Formula:</strong> SI unit is $\text{N}\cdot\text{m}$ (newton-metre) and dimensional formula is $[M^1 L^2 T^{-2}]$.</p>
+            <p><strong>Condition for Zero Torque ($\vec{F} \neq \vec{0}$):</strong> Torque becomes zero when $\sin\theta = 0$ (i.e., $\theta = 0^\circ$ or $180^\circ$, meaning the line of action of the force passes directly through the reference point/axis) or when $\vec{r} = \vec{0}$ (force acts directly at the pivot).</p>
+        </div>
+        <div class="final-box">Answer: $\vec{\tau} = \vec{r} \times \vec{F}$; SI unit: $\text{N}\cdot\text{m}$; Dimensions: $[ML^2T^{-2}]$; Zero torque occurs when $\theta = 0^\circ$ or $180^\circ$ (line of action passes through the pivot) or $\vec{r} = \vec{0}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q2. State the two essential conditions for the complete mechanical equilibrium of a rigid body. Give one practical example where a body is in translational equilibrium but not in rotational equilibrium.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>1. Condition for Translational Equilibrium:</strong> The vector sum of all external forces acting on the rigid body must be zero (linear acceleration of centre of mass $\vec{a}_{\text{cm}} = \vec{0}$):</p>
+            <div class="eq-chunk">$$\sum \vec{F}_{\text{ext}} = \vec{0}$$</div>
+            <p><strong>2. Condition for Rotational Equilibrium:</strong> The vector sum of all external torques acting on the rigid body about any reference point must be zero (angular acceleration $\vec{\alpha} = \vec{0}$):</p>
+            <div class="eq-chunk">$$\sum \vec{\tau}_{\text{ext}} = \vec{0}$$</div>
+            <p><strong>Practical Example:</strong> A uniform rod (or steering wheel) acted upon by a <em>couple</em>—two equal and opposite parallel forces applied at its two ends along different lines of action. Here $\vec{F}_{\text{net}} = \vec{F} + (-\vec{F}) = \vec{0}$ (translational equilibrium), while $\tau_{\text{net}} = F \cdot d \neq 0$ (not in rotational equilibrium).</p>
+        </div>
+        <div class="final-box">Answer: Complete equilibrium requires $\sum \vec{F}_{\text{ext}} = \vec{0}$ and $\sum \vec{\tau}_{\text{ext}} = \vec{0}$. Example: A uniform rod or steering wheel acted upon by a couple.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q3. Define Moment of Inertia of a system of discrete particles about a given axis of rotation. Write its mathematical expression and state two factors on which it depends.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Definition:</strong> The moment of inertia ($I$) of a system of discrete particles about a given axis of rotation is defined as the sum of the products of the mass of each particle and the square of its perpendicular distance from the axis of rotation.</p>
+            <p><strong>Mathematical Expression:</strong> For $n$ discrete particles of masses $m_1, m_2, \dots, m_n$ at perpendicular distances $r_1, r_2, \dots, r_n$ from the axis:</p>
+            <div class="eq-chunk">$$I = \sum_{i=1}^{n} m_i r_i^2 = m_1 r_1^2 + m_2 r_2^2 + \dots + m_n r_n^2$$</div>
+            <p><strong>Two Factors on which Moment of Inertia Depends:</strong></p>
+            <p>(i) Masses of the individual constituent particles ($m_i$), and (ii) Distribution of mass relative to the chosen axis of rotation (perpendicular distances $r_i$ from the axis).</p>
+        </div>
+        <div class="final-box">Answer: $I = \sum_{i=1}^{n} m_i r_i^2$; depends on particle masses and their spatial distribution relative to the axis of rotation.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q4. What is meant by Radius of Gyration ($K$)? Write its relation with moment of inertia and mass of the body, and find the radius of gyration of a uniform thin ring of radius $R$ about its natural axis.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Radius of Gyration ($K$):</strong> It is the perpendicular distance from the axis of rotation at which the entire mass $M$ of the rigid body can be assumed to be concentrated so as to yield the same moment of inertia as the actual mass distribution.</p>
+            <p><strong>Relation with Moment of Inertia ($I$) and Mass ($M$):</strong></p>
+            <div class="eq-chunk">$$I = M K^2 \implies K = \sqrt{\frac{I}{M}}$$</div>
+            <p><strong>For a Uniform Thin Ring about its Natural Axis:</strong> Moment of inertia is $I = MR^2$, so:</p>
+            <div class="eq-chunk">$$K = \sqrt{\frac{MR^2}{M}} = R$$</div>
+        </div>
+        <div class="final-box">Answer: $K = \sqrt{\frac{I}{M}}$; for a uniform thin ring about its natural axis, $K = R$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q5. Why are spokes fitted in a cycle wheel? Explain briefly on the basis of moment of inertia.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Moment of inertia of a rotating body is given by $I = \sum m_i r_i^2$, which increases with the square of the distance $r_i$ of mass elements from the axle.</p>
+            <p>By connecting the central hub to the outer rim using lightweight spokes, almost the entire mass of the wheel is concentrated at the outer rim (at maximum distance $R$ from the axle). This gives a large moment of inertia ($I \approx MR^2$) without increasing the total mass of the bicycle.</p>
+            <p>Since $\alpha = \frac{\tau}{I}$, a larger moment of inertia opposes sudden changes in angular velocity, resulting in smooth, steady rotation and better dynamic stability.</p>
+        </div>
+        <div class="final-box">Answer: Spokes concentrate mass at the outer rim to maximize moment of inertia ($I = \sum m_i r_i^2$) for a small mass, resisting jerky changes in angular speed and ensuring smooth, stable motion.</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-banner">Section B – Detailed Solutions (15 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q6. A force $\vec{F} = (2\hat{i} + 3\hat{j} - \hat{k})\text{ N}$ acts at a point whose position vector with respect to the origin is $\vec{r} = (\hat{i} - 2\hat{j} + 3\hat{k})\text{ m}$. Calculate the torque acting on the particle about the origin and find its magnitude.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given position vector $\vec{r} = (\hat{i} - 2\hat{j} + 3\hat{k})\text{ m}$ and force $\vec{F} = (2\hat{i} + 3\hat{j} - \hat{k})\text{ N}$.</p>
+            <p>Torque about the origin is $\vec{\tau} = \vec{r} \times \vec{F}$:</p>
+            <div class="eq-chunk">
+                $$\vec{\tau} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & -2 & 3 \\ 2 & 3 & -1 \end{vmatrix}$$
+            </div>
+            <div class="eq-chunk">
+                $$\vec{\tau} = \hat{i}\big[(-2)(-1) - (3)(3)\big] - \hat{j}\big[(1)(-1) - (3)(2)\big] + \hat{k}\big[(1)(3) - (-2)(2)\big]$$
+            </div>
+            <div class="eq-chunk">
+                $$\vec{\tau} = \hat{i}(2 - 9) - \hat{j}(-1 - 6) + \hat{k}(3 + 4) = (-7\hat{i} + 7\hat{j} + 7\hat{k})\text{ N}\cdot\text{m}$$
+            </div>
+            <p><strong>Magnitude of Torque:</strong></p>
+            <div class="eq-chunk">
+                $$|\vec{\tau}| = \sqrt{(-7)^2 + 7^2 + 7^2} = \sqrt{49 + 49 + 49} = \sqrt{147} = 7\sqrt{3}\text{ N}\cdot\text{m} \approx 12.12\text{ N}\cdot\text{m}$$
+            </div>
+        </div>
+        <div class="final-box">Answer: $\vec{\tau} = (-7\hat{i} + 7\hat{j} + 7\hat{k})\text{ N}\cdot\text{m}$ and $|\vec{\tau}| = 7\sqrt{3}\text{ N}\cdot\text{m} \approx 12.12\text{ N}\cdot\text{m}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q7. Four point masses $1\text{ kg}$, $2\text{ kg}$, $3\text{ kg}$, and $4\text{ kg}$ are placed at the corners $A, B, C,$ and $D$ respectively of a square $ABCD$ of side $2\text{ m}$. Find the moment of inertia of the discrete mass system about: (a) an axis passing through corner $A$ and perpendicular to the plane of the square, and (b) the side $AB$.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Given: $m_A = 1\text{ kg}$, $m_B = 2\text{ kg}$, $m_C = 3\text{ kg}$, $m_D = 4\text{ kg}$, and side length $a = 2\text{ m}$.</p>
+            <p><strong>(a) Axis through corner $A$ perpendicular to the plane of the square:</strong></p>
+            <p>Perpendicular distances of the four masses from corner $A$: $r_A = 0$, $r_B = 2\text{ m}$, $r_C = \sqrt{2^2 + 2^2} = 2\sqrt{2}\text{ m}$, and $r_D = 2\text{ m}$.</p>
+            <div class="eq-chunk">
+                $$I_A = m_A r_A^2 + m_B r_B^2 + m_C r_C^2 + m_D r_D^2$$
+            </div>
+            <div class="eq-chunk">
+                $$I_A = 1(0)^2 + 2(2)^2 + 3(2\sqrt{2})^2 + 4(2)^2 = 0 + 8 + 24 + 16 = 48\text{ kg}\cdot\text{m}^2$$
+            </div>
+            <p><strong>(b) About the side $AB$:</strong></p>
+            <p>Perpendicular distances of the four masses from line $AB$: $r'_A = 0$, $r'_B = 0$, $r'_C = 2\text{ m}$, and $r'_D = 2\text{ m}$.</p>
+            <div class="eq-chunk">
+                $$I_{AB} = 1(0)^2 + 2(0)^2 + 3(2)^2 + 4(2)^2 = 0 + 0 + 12 + 16 = 28\text{ kg}\cdot\text{m}^2$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $I_A = 48\text{ kg}\cdot\text{m}^2$. (b) $I_{AB} = 28\text{ kg}\cdot\text{m}^2$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q8. A uniform metre stick of mass $0.4\text{ kg}$ is suspended horizontally by two vertical strings attached at the $10\text{ cm}$ and $80\text{ cm}$ marks. A block of mass $0.6\text{ kg}$ is hung at the $30\text{ cm}$ mark. Calculate the tensions $T_1$ and $T_2$ in the two strings. (Take $g = 10\text{ m s}^{-2}$).</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p>Weight of uniform metre stick $W_1 = m_1 g = 0.4 \times 10 = 4\text{ N}$ acts vertically downward at its midpoint ($50\text{ cm}$ mark).</p>
+            <p>Weight of suspended block $W_2 = m_2 g = 0.6 \times 10 = 6\text{ N}$ acts vertically downward at the $30\text{ cm}$ mark.</p>
+            <p><strong>For translational equilibrium (vertical force balance):</strong></p>
+            <div class="eq-chunk">$$T_1 + T_2 = W_1 + W_2 = 4 + 6 = 10\text{ N} \quad \text{--- (i)}$$</div>
+            <p><strong>For rotational equilibrium (taking moments about the $10\text{ cm}$ mark):</strong></p>
+            <p>Anticlockwise moment due to $T_2$ equals sum of clockwise moments due to $W_2$ and $W_1$:</p>
+            <div class="eq-chunk">
+                $$T_2 \times (80 - 10) = W_2 \times (30 - 10) + W_1 \times (50 - 10)$$
+            </div>
+            <div class="eq-chunk">
+                $$70\,T_2 = (6 \times 20) + (4 \times 40) = 120 + 160 = 280 \implies T_2 = \frac{280}{70} = 4\text{ N}$$
+            </div>
+            <p>Substituting $T_2 = 4\text{ N}$ into equation (i):</p>
+            <div class="eq-chunk">$$T_1 = 10 - 4 = 6\text{ N}$$</div>
+        </div>
+        <div class="final-box">Answer: Tension at $10\text{ cm}$ mark $T_1 = 6\text{ N}$ and tension at $80\text{ cm}$ mark $T_2 = 4\text{ N}$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q9. State and prove the Theorem of Perpendicular Axes for a planar lamina, clearly defining all symbols used.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Statement:</strong> The moment of inertia ($I_z$) of a plane lamina about an axis ($z$-axis) perpendicular to its plane is equal to the sum of its moments of inertia ($I_x$ and $I_y$) about any two mutually perpendicular axes ($x$-axis and $y$-axis) lying in the plane of the lamina and intersecting at the point where the perpendicular axis passes through it:</p>
+            <div class="eq-chunk">$$I_z = I_x + I_y$$</div>
+            <p><strong>Proof:</strong> Consider a thin planar lamina lying in the $xy$-plane. Consider an infinitesimal mass element $dm$ at point $P(x, y)$ at perpendicular distances $y$ from the $x$-axis, $x$ from the $y$-axis, and $r = \sqrt{x^2 + y^2}$ from the $z$-axis.</p>
+            <p>The moment of inertia of the lamina about the $z$-axis is:</p>
+            <div class="eq-chunk">
+                $$I_z = \int r^2\,dm = \int (x^2 + y^2)\,dm = \int x^2\,dm + \int y^2\,dm$$
+            </div>
+            <p>Since $I_y = \int x^2\,dm$ (moment of inertia about $y$-axis) and $I_x = \int y^2\,dm$ (moment of inertia about $x$-axis):</p>
+            <div class="eq-chunk">$$I_z = I_y + I_x = I_x + I_y$$</div>
+        </div>
+        <div class="final-box">Answer: Proved $I_z = I_x + I_y$ for a planar lamina in the $xy$-plane.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q10. State the Theorem of Parallel Axes. Using this theorem, determine the moment of inertia of a uniform circular ring of mass $M$ and radius $R$ about a tangent: (a) in the plane of the ring, and (b) perpendicular to the plane of the ring.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>Statement:</strong> The moment of inertia ($I$) of a rigid body about any axis is equal to the sum of its moment of inertia ($I_{\text{cm}}$) about a parallel axis passing through its centre of mass and the product of the total mass ($M$) of the body and the square of the perpendicular distance ($d$) between the two parallel axes:</p>
+            <div class="eq-chunk">$$I = I_{\text{cm}} + M d^2$$</div>
+            <p><strong>(a) Tangent in the plane of the ring:</strong> The moment of inertia of a uniform circular ring about a diameter in its plane is $I_{\text{dia}} = \frac{1}{2}MR^2$. A tangent in the plane is parallel to a diameter at distance $d = R$:</p>
+            <div class="eq-chunk">
+                $$I_{t,\text{plane}} = I_{\text{dia}} + M R^2 = \frac{1}{2}MR^2 + MR^2 = \frac{3}{2}MR^2$$
+            </div>
+            <p><strong>(b) Tangent perpendicular to the plane of the ring:</strong> The moment of inertia about the central axis perpendicular to the plane is $I_z = MR^2$. A tangent perpendicular to the plane is parallel to this central axis at distance $d = R$:</p>
+            <div class="eq-chunk">
+                $$I_{t,\perp} = I_z + M R^2 = MR^2 + MR^2 = 2MR^2$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $I_{t,\text{plane}} = \frac{3}{2}MR^2$. (b) $I_{t,\perp} = 2MR^2$.</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-banner">Section C – Detailed Solutions (25 Marks)</div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q11. Derive from first principles (integration) the expression for the moment of inertia of a uniform thin rod of mass $M$ and length $L$ about an axis perpendicular to its length and passing through: (a) its centre of mass, and (b) one of its ends.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="diagram-box">
+                <svg viewBox="0 0 500 135" width="500" height="135" role="img" aria-label="Uniform thin rod with differential mass element dx">
+                    <!-- Axis through CM -->
+                    <line x1="250" y1="15" x2="250" y2="115" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,3"/>
+                    <text x="256" y="25" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">Axis (CM)</text>
+                    <!-- Uniform Rod -->
+                    <rect x="80" y="58" width="340" height="14" fill="#eeeeee" stroke="#111111" stroke-width="1.5"/>
+                    <!-- Differential Element dx -->
+                    <rect x="315" y="58" width="14" height="14" fill="#fbc02d" stroke="#111111" stroke-width="1.2"/>
+                    <text x="315" y="52" font-size="11" font-family="Times New Roman" font-weight="bold">dx (dm)</text>
+                    <!-- Distance x marker -->
+                    <line x1="250" y1="84" x2="322" y2="84" stroke="#111111" stroke-width="1.2"/>
+                    <text x="282" y="96" font-size="11" font-family="Times New Roman" font-style="italic">x</text>
+                    <!-- Length L dimension -->
+                    <line x1="80" y1="112" x2="420" y2="112" stroke="#444444" stroke-width="1.1"/>
+                    <line x1="80" y1="107" x2="80" y2="117" stroke="#444444" stroke-width="1.1"/>
+                    <line x1="420" y1="107" x2="420" y2="117" stroke="#444444" stroke-width="1.1"/>
+                    <text x="200" y="127" font-size="11" font-family="Times New Roman">Total Length = L (Mass = M)</text>
+                </svg>
+            </div>
+            <p>Let the uniform thin rod have linear mass density $\lambda = \frac{M}{L}$. Consider a small element of length $dx$ at a distance $x$ from the axis of rotation. Its mass is $dm = \lambda\,dx = \frac{M}{L}\,dx$.</p>
+            <p><strong>(a) Axis passing through the Centre of Mass (CM):</strong> Taking the origin at the midpoint ($O$), the rod extends from $x = -\frac{L}{2}$ to $x = +\frac{L}{2}$:</p>
+            <div class="eq-chunk">
+                $$I_{\text{cm}} = \int_{-L/2}^{L/2} x^2\,dm = \int_{-L/2}^{L/2} x^2 \left(\frac{M}{L}\,dx\right) = \frac{M}{L}\left[\frac{x^3}{3}\right]_{-L/2}^{L/2}$$
+            </div>
+            <div class="eq-chunk">
+                $$I_{\text{cm}} = \frac{M}{3L}\left[\left(\frac{L}{2}\right)^3 - \left(-\frac{L}{2}\right)^3\right] = \frac{M}{3L}\left(\frac{L^3}{8} + \frac{L^3}{8}\right) = \frac{M}{3L}\left(\frac{L^3}{4}\right) = \frac{1}{12}ML^2$$
+            </div>
+            <p><strong>(b) Axis passing through One End:</strong> Taking the origin at one end, the rod extends from $x = 0$ to $x = L$:</p>
+            <div class="eq-chunk">
+                $$I_{\text{end}} = \int_{0}^{L} x^2 \left(\frac{M}{L}\,dx\right) = \frac{M}{L}\left[\frac{x^3}{3}\right]_{0}^{L} = \frac{M}{3L}(L^3 - 0) = \frac{1}{3}ML^2$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $I_{\text{cm}} = \frac{1}{12}ML^2$. (b) $I_{\text{end}} = \frac{1}{3}ML^2$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q12. Derive the expression for the moment of inertia of a uniform rectangular lamina of mass $M$, length $l$, and breadth $b$ about an axis passing through its centre of mass and perpendicular to its plane.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="diagram-box">
+                <svg viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Uniform rectangular lamina with differential strip dx">
+                    <!-- Rectangular Lamina -->
+                    <rect x="110" y="35" width="240" height="120" fill="#f5f5f5" stroke="#111111" stroke-width="1.6"/>
+                    <!-- X and Y axes -->
+                    <line x1="85" y1="95" x2="375" y2="95" stroke="#1565c0" stroke-width="1.3" stroke-dasharray="4,3"/>
+                    <line x1="230" y1="15" x2="230" y2="175" stroke="#1565c0" stroke-width="1.3" stroke-dasharray="4,3"/>
+                    <text x="378" y="99" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">x</text>
+                    <text x="235" y="23" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">y</text>
+                    <!-- Differential Strip -->
+                    <rect x="285" y="35" width="14" height="120" fill="#fbc02d" fill-opacity="0.8" stroke="#111111" stroke-width="1.1"/>
+                    <text x="284" y="29" font-size="11" font-family="Times New Roman" font-weight="bold">dx</text>
+                    <text x="255" y="88" font-size="11" font-family="Times New Roman" font-style="italic">x</text>
+                    <!-- Dimensions -->
+                    <text x="220" y="170" font-size="11" font-family="Times New Roman" font-weight="bold">Length = l</text>
+                    <text x="356" y="135" font-size="11" font-family="Times New Roman" font-weight="bold">Breadth = b</text>
+                </svg>
+            </div>
+            <p>Consider a uniform rectangular lamina of area $A = l \cdot b$ lying in the $xy$-plane with origin $O$ at its geometric centre. Its surface mass density is $\sigma = \frac{M}{lb}$.</p>
+            <p>Divide the lamina into thin strips parallel to the breadth $b$, each of width $dx$ at distance $x$ from the $y$-axis ($-\frac{l}{2} \le x \le +\frac{l}{2}$). Area of the strip is $dA = b\,dx$ and its mass is:</p>
+            <div class="eq-chunk">$$dm = \sigma\,dA = \left(\frac{M}{lb}\right)(b\,dx) = \frac{M}{l}\,dx$$</div>
+            <p>Moment of inertia of the lamina about the $y$-axis (in the plane, parallel to breadth $b$):</p>
+            <div class="eq-chunk">
+                $$I_y = \int_{-l/2}^{l/2} x^2\,dm = \int_{-l/2}^{l/2} x^2 \left(\frac{M}{l}\,dx\right) = \frac{M}{l}\left[\frac{x^3}{3}\right]_{-l/2}^{l/2} = \frac{1}{12}Ml^2$$
+            </div>
+            <p>Similarly, dividing into strips parallel to length $l$, the moment of inertia about the $x$-axis (in the plane, parallel to length $l$) is:</p>
+            <div class="eq-chunk">$$I_x = \frac{1}{12}Mb^2$$</div>
+            <p>Applying the <strong>Theorem of Perpendicular Axes</strong> ($I_z = I_x + I_y$) for the central axis perpendicular to the plane:</p>
+            <div class="eq-chunk">
+                $$I_z = \frac{1}{12}Mb^2 + \frac{1}{12}Ml^2 = \frac{1}{12}M(l^2 + b^2)$$
+            </div>
+        </div>
+        <div class="final-box">Answer: $I_z = \frac{1}{12}M(l^2 + b^2)$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q13. Derive from first principles the moment of inertia of: (a) a uniform circular ring of mass $M$ and radius $R$ about its geometric axis perpendicular to its plane, and (b) a uniform circular disc of mass $M$ and radius $R$ about its geometric axis perpendicular to its plane.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="diagram-box">
+                <svg viewBox="0 0 460 165" width="460" height="165" role="img" aria-label="Uniform circular disc with concentric elementary ring of radius r and thickness dr">
+                    <!-- Outer Disc -->
+                    <circle cx="230" cy="82" r="65" fill="#f5f5f5" stroke="#111111" stroke-width="1.6"/>
+                    <!-- Elementary Ring -->
+                    <circle cx="230" cy="82" r="40" fill="none" stroke="#fbc02d" stroke-width="7"/>
+                    <circle cx="230" cy="82" r="36.5" fill="none" stroke="#444444" stroke-width="0.9"/>
+                    <circle cx="230" cy="82" r="43.5" fill="none" stroke="#444444" stroke-width="0.9"/>
+                    <!-- Center & Radii -->
+                    <circle cx="230" cy="82" r="2.5" fill="#000000"/>
+                    <line x1="230" y1="82" x2="268" y2="68" stroke="#1565c0" stroke-width="1.4"/>
+                    <text x="246" y="70" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">r</text>
+                    <line x1="230" y1="82" x2="276" y2="128" stroke="#111111" stroke-width="1.3"/>
+                    <text x="255" y="116" font-size="11" font-family="Times New Roman" font-weight="bold">R</text>
+                    <text x="285" y="55" font-size="11" font-family="Times New Roman" font-weight="bold">Elementary Ring (dr)</text>
+                </svg>
+            </div>
+            <p><strong>(a) Uniform Circular Ring:</strong> Consider a thin uniform ring of mass $M$ and radius $R$. Every infinitesimal mass element $dm$ on the circumference lies at the exact same perpendicular distance $R$ from the central axis perpendicular to its plane:</p>
+            <div class="eq-chunk">
+                $$I_{\text{ring}} = \int R^2\,dm = R^2 \int dm = MR^2$$
+            </div>
+            <p><strong>(b) Uniform Circular Disc:</strong> The surface area of the disc is $A = \pi R^2$, so its surface mass density is $\sigma = \frac{M}{\pi R^2}$.</p>
+            <p>Consider a concentric elementary ring of radius $r$ and infinitesimal radial thickness $dr$. Its area is $dA = (2\pi r)\,dr$, and its mass is:</p>
+            <div class="eq-chunk">
+                $$dm = \sigma\,dA = \left(\frac{M}{\pi R^2}\right)(2\pi r\,dr) = \frac{2M}{R^2}r\,dr$$
+            </div>
+            <p>The moment of inertia of this elementary ring about the central perpendicular axis is $dI = r^2\,dm = \frac{2M}{R^2}r^3\,dr$. Integrating from $r = 0$ to $r = R$:</p>
+            <div class="eq-chunk">
+                $$I_{\text{disc}} = \int_{0}^{R} \frac{2M}{R^2}r^3\,dr = \frac{2M}{R^2}\left[\frac{r^4}{4}\right]_{0}^{R} = \frac{2M}{R^2}\left(\frac{R^4}{4}\right) = \frac{1}{2}MR^2$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $I_{\text{ring}} = MR^2$. (b) $I_{\text{disc}} = \frac{1}{2}MR^2$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q14. Derive by integration the expression for the moment of inertia about the central geometric axis of: (a) a uniform thin hollow cylinder of mass $M$, radius $R$, and length $L$, and (b) a uniform solid cylinder of mass $M$, radius $R$, and length $L$.</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <div class="diagram-box">
+                <svg viewBox="0 0 460 155" width="460" height="155" role="img" aria-label="Solid cylinder divided into coaxial cylindrical shells of radius r and thickness dr">
+                    <!-- Central Axis -->
+                    <line x1="65" y1="78" x2="395" y2="78" stroke="#1565c0" stroke-width="1.4" stroke-dasharray="5,3"/>
+                    <text x="398" y="82" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">Axis</text>
+                    <!-- Outer Solid Cylinder -->
+                    <rect x="115" y="28" width="230" height="100" fill="#f5f5f5" stroke="#111111" stroke-width="1.5"/>
+                    <!-- Coaxial Cylindrical Shell -->
+                    <rect x="115" y="48" width="230" height="60" fill="#fbc02d" fill-opacity="0.35" stroke="#d97706" stroke-width="1.3"/>
+                    <!-- Labels -->
+                    <line x1="160" y1="78" x2="160" y2="48" stroke="#111111" stroke-width="1.3"/>
+                    <text x="165" y="66" font-size="11" font-family="Times New Roman" font-weight="bold">r</text>
+                    <line x1="305" y1="78" x2="305" y2="28" stroke="#111111" stroke-width="1.3"/>
+                    <text x="310" y="55" font-size="11" font-family="Times New Roman" font-weight="bold">R</text>
+                    <text x="195" y="143" font-size="11" font-family="Times New Roman" font-weight="bold">Length = L (Shell thickness dr)</text>
+                </svg>
+            </div>
+            <p><strong>(a) Uniform Thin Hollow Cylinder:</strong> Slice the hollow cylinder perpendicular to its axis into elementary rings of width $dx$ along $0 \le x \le L$. Mass per unit length is $\lambda = \frac{M}{L}$, so mass of each ring is $dm = \frac{M}{L}\,dx$.</p>
+            <p>Since every point on each ring is at radius $R$ from the central longitudinal axis, $dI = R^2\,dm = \frac{MR^2}{L}\,dx$. Integrating from $x = 0$ to $x = L$:</p>
+            <div class="eq-chunk">
+                $$I_{\text{hollow}} = \int_{0}^{L} \frac{MR^2}{L}\,dx = \frac{MR^2}{L}\big[x\big]_{0}^{L} = MR^2$$
+            </div>
+            <p><strong>(b) Uniform Solid Cylinder:</strong> Total volume is $V = \pi R^2 L$, so uniform volume density is $\rho = \frac{M}{\pi R^2 L}$.</p>
+            <p>Consider a coaxial cylindrical shell of radius $r$, radial thickness $dr$, and length $L$. Its volume is $dV = (2\pi r\,dr)L$ and its mass is:</p>
+            <div class="eq-chunk">
+                $$dm = \rho\,dV = \left(\frac{M}{\pi R^2 L}\right)(2\pi r L\,dr) = \frac{2M}{R^2}r\,dr$$
+            </div>
+            <p>Moment of inertia of this thin hollow shell is $dI = r^2\,dm = \frac{2M}{R^2}r^3\,dr$. Integrating from $r = 0$ to $r = R$:</p>
+            <div class="eq-chunk">
+                $$I_{\text{solid}} = \int_{0}^{R} \frac{2M}{R^2}r^3\,dr = \frac{2M}{R^2}\left[\frac{r^4}{4}\right]_{0}^{R} = \frac{1}{2}MR^2$$
+            </div>
+        </div>
+        <div class="final-box">Answer: (a) $I_{\text{hollow}} = MR^2$. (b) $I_{\text{solid}} = \frac{1}{2}MR^2$.</div>
+    </div>
+
+    <div class="solution-block">
+        <div class="q-header">
+            <div class="q-text">Q15. A uniform ladder of length $5\text{ m}$ and mass $20\text{ kg}$ rests against a smooth vertical wall with its lower end on a rough horizontal floor at a distance of $3\text{ m}$ from the wall. (a) Draw a free-body diagram showing all forces acting on the ladder. (b) Calculate the normal reaction exerted by the wall on the ladder. (c) Find the normal reaction and frictional force exerted by the floor on the ladder. (Take $g = 9.8\text{ m s}^{-2}$).</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="steps">
+            <p><strong>(a) Free-Body Diagram (FBD):</strong></p>
+            <div class="diagram-box">
+                <svg viewBox="0 0 460 225" width="460" height="225" role="img" aria-label="Free body diagram of uniform ladder resting against smooth wall and rough floor">
+                    <!-- Wall and Floor -->
+                    <line x1="120" y1="20" x2="120" y2="190" stroke="#111111" stroke-width="2.5"/>
+                    <line x1="120" y1="190" x2="360" y2="190" stroke="#111111" stroke-width="2.5"/>
+                    <text x="65" y="105" font-size="11" font-family="Times New Roman" font-weight="bold">Smooth Wall</text>
+                    <text x="210" y="212" font-size="11" font-family="Times New Roman" font-weight="bold">Rough Floor (3 m)</text>
+                    <!-- Ladder AB -->
+                    <line x1="120" y1="45" x2="270" y2="190" stroke="#8d6e63" stroke-width="5" stroke-linecap="round"/>
+                    <text x="104" y="42" font-size="11" font-family="Times New Roman" font-weight="bold">B</text>
+                    <text x="275" y="185" font-size="11" font-family="Times New Roman" font-weight="bold">A</text>
+                    <!-- Force N2 at Top B -->
+                    <line x1="120" y1="45" x2="185" y2="45" stroke="#1565c0" stroke-width="2"/>
+                    <polygon points="185,45 177,41 177,49" fill="#1565c0"/>
+                    <text x="190" y="49" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#1565c0">N₂ (Wall Reaction)</text>
+                    <!-- Weight W at Midpoint G -->
+                    <circle cx="195" cy="117.5" r="3" fill="#b71c1c"/>
+                    <line x1="195" y1="117.5" x2="195" y2="172" stroke="#b71c1c" stroke-width="2"/>
+                    <polygon points="195,172 191,164 199,164" fill="#b71c1c"/>
+                    <text x="202" y="152" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#b71c1c">W = mg</text>
+                    <!-- Normal Reaction N1 at Foot A -->
+                    <line x1="270" y1="190" x2="270" y2="128" stroke="#2e7d32" stroke-width="2"/>
+                    <polygon points="270,128 266,136 274,136" fill="#2e7d32"/>
+                    <text x="276" y="140" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#2e7d32">N₁ (Floor Normal)</text>
+                    <!-- Friction fs at Foot A -->
+                    <line x1="270" y1="190" x2="212" y2="190" stroke="#d97706" stroke-width="2"/>
+                    <polygon points="212,190 220,186 220,194" fill="#d97706"/>
+                    <text x="215" y="182" font-size="11" font-family="Times New Roman" font-weight="bold" fill="#d97706">fₛ</text>
+                </svg>
+            </div>
+            <p>Given: Ladder length $L = 5\text{ m}$, mass $m = 20\text{ kg}$, base distance from wall $x = 3\text{ m}$.</p>
+            <p>Height of top end $B$ on the vertical wall: $h = \sqrt{L^2 - x^2} = \sqrt{5^2 - 3^2} = \sqrt{16} = 4\text{ m}$.</p>
+            <p>Weight of the uniform ladder acts vertically downward at its midpoint $G$ ($1.5\text{ m}$ horizontally from base $A$):</p>
+            <div class="eq-chunk">$$W = mg = 20 \times 9.8 = 196\text{ N}$$</div>
+            <p><strong>(b) Normal Reaction from the Wall ($N_2$):</strong> Taking moments about foot $A$ (so torques of $N_1$ and $f_s$ vanish):</p>
+            <div class="eq-chunk">
+                $$N_2 \times h = W \times \left(\frac{x}{2}\right) \implies N_2 \times 4 = 196 \times 1.5 = 294$$
+            </div>
+            <div class="eq-chunk">
+                $$N_2 = \frac{294}{4} = 73.5\text{ N}$$
+            </div>
+            <p><strong>(c) Floor Normal Reaction ($N_1$) and Frictional Force ($f_s$):</strong></p>
+            <p>For vertical translational equilibrium ($\sum F_y = 0$):</p>
+            <div class="eq-chunk">$$N_1 = W = 196\text{ N}$$</div>
+            <p>For horizontal translational equilibrium ($\sum F_x = 0$):</p>
+            <div class="eq-chunk">$$f_s = N_2 = 73.5\text{ N}$$</div>
+        </div>
+        <div class="final-box">Answer: (a) FBD shown above. (b) Wall normal reaction $N_2 = 73.5\text{ N}$. (c) Floor normal reaction $N_1 = 196\text{ N}$ and static friction $f_s = 73.5\text{ N}$.</div>
+    </div>
+
+    <footer class="footer">Created by Team Vardaan</footer>
+</body>
+</html>

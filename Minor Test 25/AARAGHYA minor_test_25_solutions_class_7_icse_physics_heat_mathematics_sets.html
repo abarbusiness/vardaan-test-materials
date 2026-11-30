@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 7 ICSE: Physics &amp; Mathematics)</title>
+    
+    <!-- MathJax for Mathematical & Scientific Notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .subject-banner {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 12px;
+            font-size: 13.5pt;
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 7px;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 16px;
+            margin-bottom: 14px;
+            font-size: 12pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 5px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 18px;
+            padding: 13px 15px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        .step {
+            margin: 5px 0;
+        }
+
+        .final-ans {
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 3px;
+        }
+
+        table.diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+        }
+
+        table.diff-table th, table.diff-table td {
+            border: 1px solid #bdc3c7;
+            padding: 6px 8px;
+            text-align: left;
+            font-size: 11pt;
+        }
+
+        table.diff-table th {
+            background-color: #f2f4f4;
+            color: #1b4f72;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+            .subject-banner {
+                background-color: #eee !important;
+                color: #000 !important;
+                border: 1.5px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25 (SOLUTIONS &amp; MARKING SCHEME)</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (ICSE)</span>
+            <span>Subjects: Physics (Heat) &amp; Mathematics (Sets)</span>
+            <span>Duration: 1 Hour | Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PART I: PHYSICS (HEAT) - 20 MARKS                                   -->
+    <!-- =================================================================== -->
+    <div class="subject-banner">PART I: PHYSICS — HEAT (20 Marks)</div>
+    <div class="section-header">SECTION A — SOLUTIONS (8 Marks)</div>
+
+    <!-- P-Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Convert $104^\circ\text{F}$ into the Celsius scale ($^\circ\text{C}$) and Kelvin scale ($\text{K}$).</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(i) Conversion to Celsius ($^\circ\text{C}$):</strong></div>
+            <div class="step">Using the relation $\dfrac{C}{5} = \dfrac{F - 32}{9}$:</div>
+            <div class="step">$$C = \frac{5}{9}(104 - 32) = \frac{5}{9} \times 72 = 5 \times 8 = 40^\circ\text{C}$$</div>
+            <div class="step"><strong>(ii) Conversion to Kelvin ($\text{K}$):</strong></div>
+            <div class="step">$$K = C + 273 = 40 + 273 = 313\text{ K}$$</div>
+            <div class="final-ans">Answer: $104^\circ\text{F} = 40^\circ\text{C} = 313\text{ K}$</div>
+        </div>
+    </div>
+
+    <!-- P-Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. State two points of difference between Heat and Temperature.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <table class="diff-table">
+                <thead>
+                    <tr>
+                        <th>Heat</th>
+                        <th>Temperature</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Heat is a form of internal energy that causes the sensation of hotness or coldness.</td>
+                        <td>1. Temperature is the degree of hotness or coldness of a body that determines the direction of flow of heat.</td>
+                    </tr>
+                    <tr>
+                        <td>2. Its SI unit is <strong>Joule ($\text{J}$)</strong> (and common unit is Calorie).</td>
+                        <td>2. Its SI unit is <strong>Kelvin ($\text{K}$)</strong> (and common units are $^\circ\text{C}$ and $^\circ\text{F}$).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- P-Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Why does a clinical thermometer have a kink near the bulb, whereas a laboratory thermometer does not?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">1. A <strong>clinical thermometer</strong> has a kink (constriction) just above the bulb to <strong>prevent the mercury thread from falling back on its own</strong> into the bulb when the thermometer is removed from the patient's mouth or armpit, allowing accurate reading of body temperature.</div>
+            <div class="step">2. A <strong>laboratory thermometer</strong> does not need a kink because its temperature reading is taken <strong>while the bulb is still immersed</strong> in the substance whose temperature is being measured.</div>
+        </div>
+    </div>
+
+    <!-- P-Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. Scientific reasons: (a) Gaps between railway rails; (b) Metal utensils with Bakelite/wood handles.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> Steel rails expand in length during hot summer days due to <strong>thermal expansion</strong>. Small gaps are left between adjacent rails to provide room for this expansion; otherwise, the rails would bend or buckle and cause train derailments.</div>
+            <div class="step"><strong>(b)</strong> Metals like aluminium and copper are <strong>good conductors of heat</strong>, allowing heat from the stove to reach the food quickly. Bakelite and wood are <strong>insulators (bad conductors of heat)</strong>, so the handles remain cool and safe to hold.</div>
+        </div>
+    </div>
+
+    <div class="section-header">SECTION B — SOLUTIONS (12 Marks)</div>
+
+    <!-- P-Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Three modes of heat transfer, difference between Conduction and Convection, and one application of Radiation.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>Three Modes of Heat Transfer:</strong> Conduction, Convection, and Radiation.</div>
+            <table class="diff-table">
+                <thead>
+                    <tr>
+                        <th>Conduction</th>
+                        <th>Convection</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Heat is transferred from particle to particle without actual movement of the particles from their mean positions.</td>
+                        <td>1. Heat is transferred by the actual bodily movement of the heated particles of the medium (forming convection currents).</td>
+                    </tr>
+                    <tr>
+                        <td>2. Takes place mainly in <strong>solids</strong>.</td>
+                        <td>2. Takes place only in <strong>fluids (liquids and gases)</strong>.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="step"><strong>Application of Radiation:</strong> Heat from the Sun reaches the Earth across empty space (vacuum) by radiation; or electric room heaters use polished shiny reflectors behind heating coils to radiate heat into the room.</div>
+        </div>
+    </div>
+
+    <!-- P-Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. Explain the formation of Sea Breeze during the daytime in coastal areas.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">1. During the daytime, land has a much lower specific heat capacity than water, so <strong>land gets heated faster than sea water</strong> by the Sun's heat.</div>
+            <div class="step">2. The air above the warm land gets heated, becomes lighter (less dense), and rises up, creating a region of low pressure over the land.</div>
+            <div class="step">3. Cooler, denser air from above the sea rushes towards the land to take its place. This cool wind blowing from the sea towards the land during the day is called a <strong>Sea Breeze</strong>.</div>
+        </div>
+    </div>
+
+    <!-- P-Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. Define: (a) Melting point, (b) Boiling (Vaporisation), (c) Sublimation with an example.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a) Melting Point:</strong> The constant temperature at which a solid changes into its liquid state on absorbing heat at normal atmospheric pressure is called its melting point (e.g., melting point of ice is $0^\circ\text{C}$).</div>
+            <div class="step"><strong>(b) Boiling (Vaporisation):</strong> The rapid change of a liquid into its gaseous (vapour) state throughout the bulk of the liquid at a fixed temperature (called the boiling point) on heating is called boiling.</div>
+            <div class="step"><strong>(c) Sublimation:</strong> The process by which a solid directly changes into its gaseous state on heating without passing through the intermediate liquid state is called sublimation. <strong>Example:</strong> Camphor, naphthalene balls, or dry ice (solid $\text{CO}_2$).</div>
+        </div>
+    </div>
+
+    <!-- P-Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. Explain how a Thermos Flask minimizes heat transfer by conduction, convection, and radiation.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">1. <strong>Minimizing Conduction &amp; Convection:</strong> The thermos flask consists of a double-walled glass vessel with a <strong>vacuum</strong> between the two walls. Since both conduction and convection require a material medium, the vacuum prevents heat transfer by these two modes. Additionally, the insulating cork/plastic stopper and rubber supports prevent conduction.</div>
+            <div class="step">2. <strong>Minimizing Radiation:</strong> The inner facing surfaces of the double glass walls are <strong>highly silvered (shiny)</strong>. Shiny surfaces are poor radiators and good reflectors of heat, so they reflect radiant heat back inside (keeping hot liquids hot and cold liquids cold).</div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PART II: MATHEMATICS (SETS) - 20 MARKS                              -->
+    <!-- =================================================================== -->
+    <div class="subject-banner">PART II: MATHEMATICS — SETS (20 Marks)</div>
+    <div class="section-header">SECTION C — SOLUTIONS (8 Marks)</div>
+
+    <!-- M-Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Write in Roster Form and state Cardinal Number: (a) Prime factors of $60$; (b) $x \in \mathbb{Z}, -3 \le x &lt; 2$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> Prime factorization of $60 = 2^2 \times 3 \times 5$.</div>
+            <div class="step">Roster Form: $A = \{2, 3, 5\}$ &nbsp;|&nbsp; Cardinal Number: $n(A) = 3$.</div>
+            <div class="step"><strong>(b)</strong> Integers from $-3$ up to $1$ (since $x &lt; 2$):</div>
+            <div class="step">Roster Form: $B = \{-3, -2, -1, 0, 1\}$ &nbsp;|&nbsp; Cardinal Number: $n(B) = 5$.</div>
+        </div>
+    </div>
+
+    <!-- M-Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. Write in Set-Builder Form: (a) $P = \{1, 4, 9, 16, 25, 36\}$; (b) $Q = \{2, 4, 6, 8, 10, 12\}$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> $P = \{x : x = n^2, \text{ where } n \in \mathbb{N} \text{ and } 1 \le n \le 6\}$</div>
+            <div class="step"><strong>(b)</strong> $Q = \{x : x = 2n, \text{ where } n \in \mathbb{N} \text{ and } 1 \le n \le 6\}$ (or $\{x : x \text{ is an even natural number } \le 12\}$)</div>
+        </div>
+    </div>
+
+    <!-- M-Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. Identify Equal, Equivalent, or Neither sets with reasons.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> $X = \{\text{A, L, H, B, D}\}$ and $Y = \{\text{B, A, L, D}\}$.</div>
+            <div class="step">Here, $\text{H} \in X$ but $\text{H} \notin Y$, and $n(X) = 5 \ne n(Y) = 4$. Therefore, sets $X$ and $Y$ are <strong>Neither Equal nor Equivalent</strong>.</div>
+            <div class="step"><strong>(b)</strong> $M = \{1, 3, 5, 7\} \Rightarrow n(M) = 4$, and $N = \{a, e, i, o\} \Rightarrow n(N) = 4$.</div>
+            <div class="step">Since $n(M) = n(N) = 4$ but their elements are different, sets $M$ and $N$ are <strong>Equivalent Sets</strong> ($M \leftrightarrow N$).</div>
+        </div>
+    </div>
+
+    <!-- M-Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Write all possible subsets of $S = \{a, b, c\}$ and state the number of proper subsets.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step">Since $n(S) = 3$, total number of subsets $= 2^3 = 8$.</div>
+            <div class="step"><strong>All Subsets of $S$:</strong> $\emptyset$, $\{a\}$, $\{b\}$, $\{c\}$, $\{a, b\}$, $\{b, c\}$, $\{a, c\}$, $\{a, b, c\}$.</div>
+            <div class="final-ans">Number of Proper Subsets $= 2^3 - 1 = 8 - 1 = 7$</div>
+        </div>
+    </div>
+
+    <div class="section-header">SECTION D — SOLUTIONS (12 Marks)</div>
+
+    <!-- M-Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Given $\xi = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$, $A = \{2, 4, 6, 8, 10\}$, $B = \{3, 6, 9\}$, find $A \cup B$, $A \cap B$, and $A'$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> $A \cup B = \{2, 3, 4, 6, 8, 9, 10\}$</div>
+            <div class="step"><strong>(b)</strong> $A \cap B = \{6\}$</div>
+            <div class="step"><strong>(c)</strong> $A' = \xi - A = \{1, 3, 5, 7, 9\}$</div>
+        </div>
+    </div>
+
+    <!-- M-Q14 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q14. $P = \{\text{factors of } 18\}$ and $Q = \{\text{factors of } 24\}$. Find Roster form, $P - Q$, $Q - P$, and verify cardinal formula.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a) Roster Form:</strong></div>
+            <div class="step">$P = \{1, 2, 3, 6, 9, 18\} \Rightarrow n(P) = 6$</div>
+            <div class="step">$Q = \{1, 2, 3, 4, 6, 8, 12, 24\} \Rightarrow n(Q) = 8$</div>
+            <div class="step"><strong>(b) Set Differences:</strong></div>
+            <div class="step">$P - Q = \{9, 18\}$ and $Q - P = \{4, 8, 12, 24\}$</div>
+            <div class="step"><strong>(c) Verification:</strong></div>
+            <div class="step">$P \cup Q = \{1, 2, 3, 4, 6, 8, 9, 12, 18, 24\} \Rightarrow n(P \cup Q) = 10$</div>
+            <div class="step">$P \cap Q = \{1, 2, 3, 6\} \Rightarrow n(P \cap Q) = 4$</div>
+            <div class="step">$\text{RHS} = n(P) + n(Q) - n(P \cap Q) = 6 + 8 - 4 = 10 = \text{LHS}$. Hence verified.</div>
+        </div>
+    </div>
+
+    <!-- M-Q15 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q15. Classify the given sets with justification.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a) $C = \emptyset$:</strong> <strong>Empty (Null) Set</strong>, because there is no natural number strictly between $5$ and $6$.</div>
+            <div class="step"><strong>(b) $D = \{2\}$:</strong> <strong>Singleton Set</strong> (also Finite), because $2$ is the only even prime number, so $n(D) = 1$.</div>
+            <div class="step"><strong>(c) $E = \{7, 14, 21, 28, \dots\}$:</strong> <strong>Infinite Set</strong>, because there are endlessly many multiples of $7$.</div>
+        </div>
+    </div>
+
+    <!-- M-Q16 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q16. Given $n(\xi) = 40$, $n(A) = 24$, $n(B) = 18$, $n(A \cap B) = 7$, find $n(A \cup B)$, $n(A - B)$, and $n((A \cup B)')$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <div class="sol-label">Solution:</div>
+            <div class="step"><strong>(a)</strong> $n(A \cup B) = n(A) + n(B) - n(A \cap B) = 24 + 18 - 7 = 35$</div>
+            <div class="step"><strong>(b)</strong> $n(A - B) = n(A) - n(A \cap B) = 24 - 7 = 17$</div>
+            <div class="step"><strong>(c)</strong> $n((A \cup B)') = n(\xi) - n(A \cup B) = 40 - 35 = 5$</div>
+            <div class="final-ans">Answers: (a) $35$ &nbsp;|&nbsp; (b) $17$ &nbsp;|&nbsp; (c) $5$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

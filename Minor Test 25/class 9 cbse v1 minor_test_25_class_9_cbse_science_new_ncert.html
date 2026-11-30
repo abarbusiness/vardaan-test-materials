@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 9 CBSE Science - New NCERT)</title>
+    
+    <!-- MathJax for Mathematical and Chemical Notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .blueprint-bar {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background-color: #f4f6f7;
+            border: 1px solid #bdc3c7;
+            font-size: 10pt;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .instructions {
+            margin-top: 10px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 22px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 12pt;
+            background-color: #f4f4f4;
+            padding: 6px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .chapter-tag {
+            font-size: 9.5pt;
+            font-style: italic;
+            color: #444;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 4px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px 16px;
+            margin-top: 5px;
+            margin-left: 15px;
+        }
+
+        mjx-container {
+            max-width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .options-grid {
+                grid-template-columns: 1fr;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 9 (CBSE — New NCERT)</span>
+            <span>Subject: Science</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="blueprint-bar">
+            Chapter Weightage: Atomic Foundations of Matter (13 Marks) &bull; Sound Waves (15 Marks) &bull; Patterns in Life: Diversity &amp; Classification (12 Marks)
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory and strictly follow the <strong>New NCERT Class 9 Science</strong> textbook.</li>
+                <li>The question paper has 19 questions divided into four sections: <strong>Section A</strong> (8 &times; 1 = 8 Marks), <strong>Section B</strong> (5 &times; 2 = 10 Marks), <strong>Section C</strong> (4 &times; 3 = 12 Marks), and <strong>Section D</strong> (2 &times; 5 = 10 Marks).</li>
+                <li>Write clear, concise answers and show step-by-step calculations for numericals.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: 8 MARKS (8 Questions x 1 Mark)                           -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION A (8 Marks)
+        <span class="marks-info">(Objective / Multiple Choice Questions — 1 Mark Each)</span>
+    </div>
+
+    <!-- Q1 (Atomic Foundations: 1M -> Running: 1/13) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Who proposed the <strong>Law of Constant Proportions</strong> (also known as the Law of Definite Proportions)? <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+                <div class="options-grid">
+                    <div>(a) John Dalton</div>
+                    <div>(b) Joseph Proust</div>
+                    <div>(c) Antoine Lavoisier</div>
+                    <div>(d) Robert Whittaker</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q2 (Atomic Foundations: 1M -> Running: 2/13) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                In a covalent bond, atoms attain a stable electronic configuration by: <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+                <div class="options-grid">
+                    <div>(a) losing protons</div>
+                    <div>(b) gaining neutrons</div>
+                    <div>(c) sharing pairs of valence electrons</div>
+                    <div>(d) complete transfer of electrons</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q3 (Atomic Foundations: 1M -> Running: 3/13) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                Which of the following is a positively charged ion (cation)? <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+                <div class="options-grid">
+                    <div>(a) $\text{Cl}^-$</div>
+                    <div>(b) $\text{O}^{2-}$</div>
+                    <div>(c) $\text{Na}^+$</div>
+                    <div>(d) $\text{SO}_4^{2-}$</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q4 (Sound Waves: 1M -> Running: 1/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                Sound waves cannot travel through which of the following? <span class="chapter-tag">[Sound Waves]</span>
+                <div class="options-grid">
+                    <div>(a) Air</div>
+                    <div>(b) Water</div>
+                    <div>(c) Steel rod</div>
+                    <div>(d) Vacuum</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q5 (Sound Waves: 1M -> Running: 2/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                The <strong>pitch</strong> of a sound depends directly on its: <span class="chapter-tag">[Sound Waves]</span>
+                <div class="options-grid">
+                    <div>(a) Amplitude</div>
+                    <div>(b) Frequency</div>
+                    <div>(c) Speed</div>
+                    <div>(d) Loudness</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q6 (Sound Waves: 1M -> Running: 3/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                The audible range of sound frequency for a normal human ear is: <span class="chapter-tag">[Sound Waves]</span>
+                <div class="options-grid">
+                    <div>(a) $2\text{ Hz}$ to $200\text{ Hz}$</div>
+                    <div>(b) $20\text{ Hz}$ to $20,000\text{ Hz}$</div>
+                    <div>(c) $200\text{ Hz}$ to $2,000\text{ Hz}$</div>
+                    <div>(d) Above $20,000\text{ Hz}$</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q7 (Patterns in Life: 1M -> Running: 1/12) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                Which kingdom in the Five Kingdom classification includes single-celled <strong>prokaryotic</strong> organisms such as bacteria and cyanobacteria? <span class="chapter-tag">[Patterns in Life]</span>
+                <div class="options-grid">
+                    <div>(a) Protista</div>
+                    <div>(b) Fungi</div>
+                    <div>(c) Monera</div>
+                    <div>(d) Plantae</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- Q8 (Patterns in Life: 1M -> Running: 2/12) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                Which group of plants is known as the <strong>"amphibians of the plant kingdom"</strong> because they live on land but require water for reproduction? <span class="chapter-tag">[Patterns in Life]</span>
+                <div class="options-grid">
+                    <div>(a) Thallophyta</div>
+                    <div>(b) Bryophyta</div>
+                    <div>(c) Gymnosperms</div>
+                    <div>(d) Angiosperms</div>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[1]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: 10 MARKS (5 Questions x 2 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION B (10 Marks)
+        <span class="marks-info">(Very Short Answer Questions — 2 Marks Each)</span>
+    </div>
+
+    <!-- Q9 (Atomic Foundations: 2M -> Running: 5/13) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                State the <strong>Law of Conservation of Mass</strong>. If $12\text{ g}$ of carbon burns completely in $32\text{ g}$ of oxygen to form carbon dioxide, what mass of carbon dioxide will be produced? <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q10 (Sound Waves: 2M -> Running: 5/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                Define <strong>wavelength ($\lambda$)</strong> and <strong>frequency ($\nu$)</strong> of a sound wave, and write their SI units. <span class="chapter-tag">[Sound Waves]</span>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q11 (Sound Waves: 2M -> Running: 7/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                Distinguish between <strong>infrasound</strong> and <strong>ultrasound</strong> with one example of an animal that uses each. <span class="chapter-tag">[Sound Waves]</span>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q12 (Patterns in Life: 2M -> Running: 4/12) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                What is <strong>binomial nomenclature</strong>? Write the two main rules for writing the scientific name of an organism (for example, <em>Mangifera indica</em>). <span class="chapter-tag">[Patterns in Life]</span>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Q13 (Patterns in Life: 2M -> Running: 6/12) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                State any two differences between <strong>Gymnosperms</strong> and <strong>Angiosperms</strong> with one example of each. <span class="chapter-tag">[Patterns in Life]</span>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION C: 12 MARKS (4 Questions x 3 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION C (12 Marks)
+        <span class="marks-info">(Short Answer Questions — 3 Marks Each)</span>
+    </div>
+
+    <!-- Q14 (Atomic Foundations: 3M -> Running: 8/13) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q14.</div>
+            <div class="q-content">
+                Write the chemical formulae of the following compounds using the criss-cross method: <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+                <div class="sub-question">(a) Magnesium chloride (valency of $\text{Mg} = 2$, $\text{Cl} = 1$)</div>
+                <div class="sub-question">(b) Aluminium oxide (valency of $\text{Al} = 3$, $\text{O} = 2$)</div>
+                <div class="sub-question">(c) Calcium carbonate (ions: $\text{Ca}^{2+}$ and $\text{CO}_3^{2-}$)</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q15 (Sound Waves: 3M -> Running: 10/15) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q15.</div>
+            <div class="q-content">
+                A sound wave has a frequency of $500\text{ Hz}$ and travels in air with a speed of $340\text{ m/s}$. Calculate: <span class="chapter-tag">[Sound Waves]</span>
+                <div class="sub-question">(a) the time period ($T$) of the sound wave, and</div>
+                <div class="sub-question">(b) the wavelength ($\lambda$) of the sound wave.</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q16 (Patterns in Life: 3M -> Running: 9/12) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q16.</div>
+            <div class="q-content">
+                Write the correct sequence of the seven main levels of <strong>taxonomic hierarchy</strong> from highest (Kingdom) to lowest (Species), and name the five kingdoms proposed in the Five Kingdom classification. <span class="chapter-tag">[Patterns in Life]</span>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Q17 (Patterns in Life: 3M -> Running: 12/12 - COMPLETE!) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q17.</div>
+            <div class="q-content">
+                Identify the vertebrate class to which each of the following animals belongs and mention one key characteristic feature of that class: <span class="chapter-tag">[Patterns in Life]</span>
+                <div class="sub-question">(a) Rohu (a fish)</div>
+                <div class="sub-question">(b) Frog</div>
+                <div class="sub-question">(c) Pigeon</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- SECTION D: 10 MARKS (2 Questions x 5 Marks)                         -->
+    <!-- =================================================================== -->
+    <div class="section-header">
+        SECTION D (10 Marks)
+        <span class="marks-info">(Long Answer / Application-Based Questions — 5 Marks Each)</span>
+    </div>
+
+    <!-- Q18 (Atomic Foundations: 5M -> Running: 13/13 - COMPLETE!) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q18.</div>
+            <div class="q-content">
+                Answer the following questions based on chemical bonding and molecular mass: <span class="chapter-tag">[Atomic Foundations of Matter]</span>
+                <div class="sub-question">(a) Explain how an ionic bond is formed between a sodium atom ($\text{Na}$, atomic number $11$) and a chlorine atom ($\text{Cl}$, atomic number $17$) to form sodium chloride ($\text{NaCl}$). <strong>[2]</strong></div>
+                <div class="sub-question">(b) State any two differences between ionic compounds and covalent compounds. <strong>[2]</strong></div>
+                <div class="sub-question">(c) Calculate the molecular mass of water ($\text{H}_2\text{O}$). (Atomic masses: $\text{H} = 1\text{ u}$, $\text{O} = 16\text{ u}$) <strong>[1]</strong></div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <!-- Q19 (Sound Waves: 5M -> Running: 15/15 - COMPLETE!) -->
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q19.</div>
+            <div class="q-content">
+                Answer the following questions on reflection of sound and its applications: <span class="chapter-tag">[Sound Waves]</span>
+                <div class="sub-question">(a) What is an <strong>echo</strong>? Calculate the minimum distance required between a listener and a reflecting obstacle to hear a distinct echo in air when the speed of sound is $344\text{ m/s}$. <strong>[3]</strong></div>
+                <div class="sub-question">(b) What is <strong>reverberation</strong>, and state any two practical applications of ultrasound in medicine or industry. <strong>[2]</strong></div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>
