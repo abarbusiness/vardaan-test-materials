@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 8 CBSE Mathematics - Simple Interest)</title>
+    <!-- MathJax Configuration -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 13pt;
+            background-color: #f9f9f9;
+            padding: 6px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        mjx-container {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 8 (CBSE)</span>
+            <span>Subject: Mathematics (Simple Interest)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions (Class 8 CBSE NCERT Curriculum Standard):</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The question paper consists of 13 questions divided into three sections: <strong>Section A</strong> (10 Marks), <strong>Section B</strong> (15 Marks), and <strong>Section C</strong> (15 Marks).</li>
+                <li>Show complete step-by-step calculations and clearly state the formulas used.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A: 5 Questions x 2 Marks = 10 Marks -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Very Short Answer Type Questions — 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Find the simple interest and the total amount to be paid at the end of $3$ years on a sum of ₹$4,500$ borrowed at $6\%$ per annum.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Calculate the simple interest on ₹$8,000$ for $9$ months at $10\%$ per annum.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                What principal sum will earn a simple interest of ₹$750$ in $2\frac{1}{2}$ years at $5\%$ per annum?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                At what rate percent per annum will a sum of ₹$3,200$ yield a simple interest of ₹$640$ in $4$ years?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                In how many years will ₹$5,000$ amount to ₹$6,200$ at $8\%$ per annum simple interest?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Section B: 5 Questions x 3 Marks = 15 Marks -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type Questions — 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                Rohan deposits ₹$7,300$ in a bank on $12\text{th March } 2026$ and withdraws the entire amount on $24\text{th May } 2026$. If the bank pays simple interest at $5\%$ per annum, find the interest earned and the amount received by him.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                A certain sum of money amounts to ₹$6,720$ in $2$ years and to ₹$7,800$ in $5$ years at the same rate of simple interest. Find the principal sum and the rate of interest per annum.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                In how many years will a sum of money double itself at $12\frac{1}{2}\%$ per annum simple interest?
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                Ananya borrowed ₹$12,000$ from a cooperative society at $9\%$ per annum simple interest for $3$ years $4$ months. At the end of this period, she cleared her loan by paying ₹$13,500$ in cash and a wristwatch. Find the cost of the wristwatch.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                The simple interest on a certain sum for $4$ years at $7\%$ per annum is ₹$360$ more than the simple interest on the same sum for $2\frac{1}{2}$ years at $8\%$ per annum. Find the sum.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Section C: 3 Questions x 5 Marks = 15 Marks -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Long Answer Type Questions — 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                Mr. Sharma lent ₹$15,000$ to his friend Kartik at $8\%$ per annum for $3$ years and ₹$18,000$ to his cousin Neha at $10\%$ per annum for $2\frac{1}{2}$ years on simple interest.
+                <div class="sub-question">(a) Calculate the simple interest received from Kartik and Neha separately. (3 Marks)</div>
+                <div class="sub-question">(b) Find the total simple interest earned by Mr. Sharma and the total amount returned to him by both combined. (2 Marks)</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                A sum of money triples itself in $16$ years at a certain rate of simple interest per annum.
+                <div class="sub-question">(a) Find the rate percent per annum. (2.5 Marks)</div>
+                <div class="sub-question">(b) In how many years will the same sum become $5$ times itself at the same rate of simple interest? (2.5 Marks)</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                Divide ₹$20,000$ into two parts such that the simple interest on the first part for $2$ years at $6\%$ per annum is equal to the simple interest on the second part for $3$ years at $8\%$ per annum. Also find the equal simple interest earned on each part.
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

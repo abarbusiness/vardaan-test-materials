@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Question Paper)</title>
+    <!-- MathJax Configuration for Responsive Equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            text-decoration: underline;
+            font-size: 13pt;
+            background-color: #f9f9f9;
+            padding: 6px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 6px;
+        }
+
+        /* MathJax responsive wrapping */
+        mjx-container {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        /* Tablet & Mobile Responsiveness */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+            .watermark {
+                width: 90%;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 8</span>
+            <span>Subject: Mathematics (Compound Interest)</span>
+            <span>Time: 1.5 Hours</span>
+            <span>Max. Marks: 50</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The question paper is divided into three sections: <strong>Section A</strong> (12 Marks), <strong>Section B</strong> (18 Marks), and <strong>Section C</strong> (20 Marks).</li>
+                <li>Show all necessary steps and formulas clearly. Use of calculators is not permitted.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A: 6 Questions x 2 Marks = 12 Marks -->
+    <div class="section-header">
+        SECTION A (12 Marks)
+        <span class="marks-info">(Very Short Answer Type Questions — 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Define <strong>Compound Interest</strong>. State the fundamental difference between Simple Interest and Compound Interest regarding the principal amount over successive conversion periods.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Write the mathematical formula to calculate the Amount ($A$) when Principal ($P$) is compounded <strong>half-yearly</strong> at an annual rate of $R\%$ per annum for $n$ years. Mention the effective rate and number of conversion periods clearly.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                Find the amount on a sum of ₹ $5,000$ for $2$ years at $10\%$ per annum compounded annually.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                The present value of a smartphone is ₹ $20,000$. If its value depreciates at a constant rate of $15\%$ per annum, find its value after $1$ year.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                Calculate the compound interest on ₹ $8,000$ for $1$ year at $8\%$ per annum when the interest is compounded half-yearly.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                If the compound interest on a certain sum for the first year is ₹ $450$ and for the second year is ₹ $495$, find the rate of interest per annum.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Section B: 6 Questions x 3 Marks = 18 Marks -->
+    <div class="section-header">
+        SECTION B (18 Marks)
+        <span class="marks-info">(Short Answer Type Questions — 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                Without using the direct formula for compound interest, calculate the amount and compound interest on ₹ $12,000$ for $2$ years at $5\%$ per annum compounded annually (step-by-step year-wise calculation).
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                Find the difference between the Compound Interest and Simple Interest on a sum of ₹ $15,000$ for $2$ years at $8\%$ per annum.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                In how many years will a sum of ₹ $6,400$ amount to ₹ $7,744$ at $10\%$ per annum compounded annually?
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                At what rate percent per annum will a sum of ₹ $10,000$ yield a compound interest of ₹ $3,310$ in $3$ years, interest being compounded annually?
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                The population of a town was $62,500$ two years ago. If the population increases at the rate of $4\%$ every year, find its present population and the net increase in population over these two years.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                Calculate the amount to be paid at the end of $1\frac{1}{2}$ years on ₹ $16,000$ at $10\%$ per annum compounded half-yearly.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Section C: 4 Questions x 5 Marks = 20 Marks -->
+    <div class="section-header">
+        SECTION C (20 Marks)
+        <span class="marks-info">(Long Answer Type Questions — 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                Aarav borrowed ₹ $25,000$ from a bank for $2\frac{1}{2}$ years at $12\%$ per annum compounded annually.
+                <div class="sub-question">(a) Calculate the total amount he has to pay back at the end of $2\frac{1}{2}$ years.</div>
+                <div class="sub-question">(b) How much extra interest did he pay compared to Simple Interest for the same period and rate?</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q14.</div>
+            <div class="q-content">
+                Find the principal sum on which the difference between the Compound Interest (compounded annually) and Simple Interest for $3$ years at $10\%$ per annum is ₹ $930$.
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q15.</div>
+            <div class="q-content">
+                An industrial machine was purchased $3$ years ago. Its value depreciates at the rate of $10\%$ per annum during the first two years and $20\%$ during the third year. If its present depreciated value is ₹ $1,29,600$, find:
+                <div class="sub-question">(a) The original purchase price of the machine $3$ years ago.</div>
+                <div class="sub-question">(b) The total depreciation in its value over the three years.</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q16.</div>
+            <div class="q-content">
+                <strong>Case-Based Analytical Problem:</strong><br>
+                Riya wants to invest ₹ $40,000$ for $1$ year. Two financial institutions offer her the following schemes:
+                <div class="sub-question"><strong>Scheme A:</strong> Offers $12\%$ per annum compounded half-yearly.</div>
+                <div class="sub-question"><strong>Scheme B:</strong> Offers $12\%$ per annum compounded quarterly (Note: Use $(1.03)^4 \approx 1.1255$).</div>
+                Answer the following:
+                <div class="sub-question">(i) Calculate the maturity amount under Scheme A.</div>
+                <div class="sub-question">(ii) Calculate the maturity amount under Scheme B.</div>
+                <div class="sub-question">(iii) Which scheme should Riya choose and by how much is it more profitable?</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

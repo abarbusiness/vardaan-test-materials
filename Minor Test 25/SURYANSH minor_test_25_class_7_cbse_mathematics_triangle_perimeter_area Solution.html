@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 7 CBSE Mathematics)</title>
+    <!-- MathJax Configuration -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 15px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 20px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25 (DETAILED SOLUTIONS)</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (CBSE)</span>
+            <span>Subject: Mathematics</span>
+            <span>Topics: Triangle &amp; Its Properties; Perimeter &amp; Area</span>
+            <span>Duration: 1 Hour | Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A — SOLUTIONS (10 Marks)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Exterior angle = $125^\circ$, one interior opposite angle = $55^\circ$. Find $x$ and classify the triangle.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            By the <strong>Exterior Angle Property</strong> of a triangle, an exterior angle is equal to the sum of its two interior opposite angles:<br>
+            $$x + 55^\circ = 125^\circ \implies x = 125^\circ - 55^\circ = 70^\circ$$
+            By Linear Pair, the third interior angle is $180^\circ - 125^\circ = 55^\circ$.<br>
+            Since all three interior angles ($70^\circ, 55^\circ, 55^\circ$) are less than $90^\circ$, it is an <strong>acute-angled triangle</strong> (and also isosceles).
+            <div class="final-ans">Answer: $x = 70^\circ$; Acute-angled triangle</div>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Is it possible to have a triangle with sides $3\text{ cm}$, $6\text{ cm}$, and $8\text{ cm}$?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            According to the <strong>Triangle Inequality Property</strong>, the sum of the lengths of any two sides of a triangle must be greater than the length of the third side.<br>
+            Checking the sum of the two smaller sides:<br>
+            $$3\text{ cm} + 6\text{ cm} = 9\text{ cm} &gt; 8\text{ cm}$$
+            Also, $6 + 8 = 14 &gt; 3$ and $3 + 8 = 11 &gt; 6$.
+            <div class="final-ans">Answer: Yes, it is possible to construct this triangle.</div>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Area of parallelogram = $96\text{ cm}^2$, base = $12\text{ cm}$. Find height.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            $$\text{Area of a parallelogram} = \text{Base} \times \text{Height}$$
+            $$96 = 12 \times \text{Height} \implies \text{Height} = \frac{96}{12} = 8\text{ cm}$$
+            <div class="final-ans">Answer: Height $= 8\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. Find circumference and area of a circular disc of radius $r = 7\text{ cm}$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $r = 7\text{ cm}$, $\pi = \frac{22}{7}$.<br>
+            1. $\text{Circumference} = 2\pi r = 2 \times \frac{22}{7} \times 7 = 44\text{ cm}$<br>
+            2. $\text{Area} = \pi r^2 = \frac{22}{7} \times 7 \times 7 = 22 \times 7 = 154\text{ cm}^2$
+            <div class="final-ans">Answer: Circumference $= 44\text{ cm}$, Area $= 154\text{ cm}^2$</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. In right-angled $\triangle PQR$ ($\angle Q = 90^\circ$), $PQ = 5\text{ cm}$ and $QR = 12\text{ cm}$. Find $PR$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            By the <strong>Pythagoras Property</strong> in right-angled $\triangle PQR$:<br>
+            $$PR^2 = PQ^2 + QR^2 = 5^2 + 12^2 = 25 + 144 = 169$$
+            $$PR = \sqrt{169} = 13\text{ cm}$$
+            <div class="final-ans">Answer: $PR = 13\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. Angles of a triangle are in the ratio $2 : 3 : 4$. Find each angle.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the three angles of the triangle be $2x$, $3x$, and $4x$.<br>
+            By the <strong>Angle Sum Property</strong> of a triangle, the sum of interior angles is $180^\circ$:<br>
+            $$2x + 3x + 4x = 180^\circ \implies 9x = 180^\circ \implies x = \frac{180^\circ}{9} = 20^\circ$$
+            Therefore:<br>
+            • First angle $= 2x = 2 \times 20^\circ = 40^\circ$<br>
+            • Second angle $= 3x = 3 \times 20^\circ = 60^\circ$<br>
+            • Third angle $= 4x = 4 \times 20^\circ = 80^\circ$
+            <div class="final-ans">Answer: The angles are $40^\circ$, $60^\circ$, and $80^\circ$.</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. $15\text{ m}$ ladder reaches a window $12\text{ m}$ high. Find distance $a$ from the wall.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            The wall, ground, and ladder form a right-angled triangle where the ladder is the hypotenuse ($15\text{ m}$) and the wall height is the perpendicular ($12\text{ m}$).<br>
+            By Pythagoras theorem:<br>
+            $$15^2 = 12^2 + a^2 \implies 225 = 144 + a^2$$
+            $$a^2 = 225 - 144 = 81 \implies a = \sqrt{81} = 9\text{ m}$$
+            <div class="final-ans">Answer: Distance of the foot of the ladder from the wall $= 9\text{ m}$</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. In $\triangle ABC$, $AC = 8\text{ cm}$, $BC = 6\text{ cm}$, altitude $AD = 4\text{ cm}$. Find (a) Area, (b) Altitude $BE$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a)</strong> Taking base $BC = 6\text{ cm}$ and corresponding height $AD = 4\text{ cm}$:<br>
+            $$\text{Area of } \triangle ABC = \frac{1}{2} \times \text{Base} \times \text{Height} = \frac{1}{2} \times 6 \times 4 = 12\text{ cm}^2$$<br>
+            <strong>(b)</strong> Now, taking base $AC = 8\text{ cm}$ and corresponding height $BE$:<br>
+            $$\text{Area of } \triangle ABC = \frac{1}{2} \times AC \times BE$$
+            $$12 = \frac{1}{2} \times 8 \times BE \implies 12 = 4 \times BE \implies BE = \frac{12}{4} = 3\text{ cm}$$
+            <div class="final-ans">Answers: (a) Area $= 12\text{ cm}^2$ &nbsp;|&nbsp; (b) $BE = 3\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Find the perimeter of the semicircular shape of diameter $14\text{ cm}$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Diameter $d = 14\text{ cm} \implies \text{Radius } r = \frac{14}{2} = 7\text{ cm}$.<br>
+            $$\text{Perimeter of semicircular figure} = \text{Curved semicircular arc} + \text{Diameter}$$
+            $$= \pi r + d = \left(\frac{22}{7} \times 7\right) + 14 = 22 + 14 = 36\text{ cm}$$
+            <div class="final-ans">Answer: Perimeter $= 36\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. Square wire of side $11\text{ cm}$ is rebent into a circle. Find radius and area of the circle.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Length of the wire $= \text{Perimeter of the square} = 4 \times \text{side} = 4 \times 11 = 44\text{ cm}$.<br>
+            When rebent into a circle, $\text{Circumference of circle} = 44\text{ cm}$:<br>
+            $$2\pi r = 44 \implies 2 \times \frac{22}{7} \times r = 44 \implies \frac{44}{7} r = 44 \implies r = 7\text{ cm}$$
+            Now, $\text{Area of the circle} = \pi r^2 = \frac{22}{7} \times 7 \times 7 = 154\text{ cm}^2$.
+            <div class="final-ans">Answer: Radius $= 7\text{ cm}$, Area $= 154\text{ cm}^2$</div>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C — SOLUTIONS (15 Marks)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. (a) Broken tree problem &emsp; (b) Perimeter of rectangle with length $40\text{ cm}$ and diagonal $41\text{ cm}$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a)</strong> Let the standing vertical part be $5\text{ m}$ and horizontal distance from base to top be $12\text{ m}$.<br>
+            By Pythagoras theorem, the broken sloping part $x$ is:<br>
+            $$x^2 = 5^2 + 12^2 = 25 + 144 = 169 \implies x = \sqrt{169} = 13\text{ m}$$
+            $$\text{Original height of the tree} = \text{Standing part} + \text{Broken part} = 5\text{ m} + 13\text{ m} = 18\text{ m}$$<br>
+            <strong>(b)</strong> In a rectangle, length ($l$) $= 40\text{ cm}$, diagonal ($d$) $= 41\text{ cm}$. Let breadth be $b$.<br>
+            By Pythagoras theorem: $d^2 = l^2 + b^2 \implies 41^2 = 40^2 + b^2$<br>
+            $$1681 = 1600 + b^2 \implies b^2 = 81 \implies b = 9\text{ cm}$$
+            $$\text{Perimeter of rectangle} = 2(l + b) = 2(40 + 9) = 2 \times 49 = 98\text{ cm}$$
+            <div class="final-ans">Answers: (a) Original height $= 18\text{ m}$ &nbsp;|&nbsp; (b) Perimeter $= 98\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Circular flower bed (diameter $66\text{ m}$) surrounded by a $4\text{ m}$ wide path. Find path area and levelling cost at Rs. $20/\text{m}^2$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Diameter of inner flower bed $= 66\text{ m} \implies \text{Inner radius } (r) = \frac{66}{2} = 33\text{ m}$.<br>
+            Width of path $= 4\text{ m} \implies \text{Outer radius } (R) = 33 + 4 = 37\text{ m}$.<br><br>
+            $$\text{Area of the path} = \pi R^2 - \pi r^2 = \pi(R^2 - r^2) = \pi(R + r)(R - r)$$
+            $$= 3.14 \times (37 + 33)(37 - 33) = 3.14 \times 70 \times 4 = 3.14 \times 280 = 879.2\text{ m}^2$$
+            $$\text{Cost of levelling} = \text{Area} \times \text{Rate} = 879.2 \times 20 = \text{Rs. } 17,584$$
+            <div class="final-ans">Answer: Area of path $= 879.2\text{ m}^2$; Cost of levelling $= \text{Rs. } 17,584$</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) Find angles $x, y, z$ from figure &emsp; (b) Prove $AB + BC + CA &gt; 2AM$ for median $AM$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a)</strong><br>
+            1. By Linear Pair at vertex $C$: $y + 115^\circ = 180^\circ \implies y = 180^\circ - 115^\circ = 65^\circ$.<br>
+            2. By Exterior Angle Property at $C$: $x + 50^\circ = 115^\circ \implies x = 115^\circ - 50^\circ = 65^\circ$.<br>
+            3. By Linear Pair at vertex $B$: $z + x = 180^\circ \implies z = 180^\circ - 65^\circ = 115^\circ$.<br><br>
+            <strong>(b) Proof:</strong><br>
+            Since the sum of any two sides of a triangle is greater than the third side:<br>
+            • In $\triangle ABM$: $AB + BM &gt; AM$ &emsp; --- (Equation 1)<br>
+            • In $\triangle ACM$: $AC + MC &gt; AM$ &emsp; --- (Equation 2)<br>
+            Adding Equation (1) and Equation (2):<br>
+            $$AB + (BM + MC) + CA &gt; AM + AM$$
+            Since $BM + MC = BC$, we get:<br>
+            $$AB + BC + CA &gt; 2AM \quad \text{(Hence Proved)}$$
+            <div class="final-ans">Answer (a): $x = 65^\circ$, $y = 65^\circ$, $z = 115^\circ$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

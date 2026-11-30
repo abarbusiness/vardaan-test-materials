@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 6 ICSE)</title>
+    <!-- MathJax Configuration with Automatic Line Breaking -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 15px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 20px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        .eq-block {
+            margin: 8px 0;
+            padding: 6px 10px;
+            background-color: #f8f9f9;
+            border-radius: 4px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTIONS &amp; MARKING SCHEME: MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 6 (ICSE)</span>
+            <span>Subject: Mathematics (Perimeter &amp; Area)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A (10 Marks — 2 Marks Each)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Find the perimeter of a regular pentagon whose each side measures $7.4\text{ cm}$. Also, write the formula for the perimeter of a regular polygon having $n$ sides of length $a$ units each.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            A regular pentagon has $5$ equal sides. Given side length ($a$) $= 7.4\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Perimeter of regular pentagon} = 5 \times \text{side} = 5 \times 7.4\text{ cm} = 37.0\text{ cm}$$
+                $$\text{General Formula} = n \times a \text{ units}$$
+            </div>
+            <div class="final-ans">Final Answer: Perimeter = 37 cm; Formula = n × a units</div>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. The perimeter of a square blackboard is $520\text{ cm}$. Find the length of each side and its area in square metres ($\text{m}^2$).</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Perimeter of square $= 520\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Side of square} = \frac{\text{Perimeter}}{4} = \frac{520}{4} = 130\text{ cm} = 1.3\text{ m}$$
+                $$\text{Area of square} = (\text{Side})^2 = 1.3\text{ m} \times 1.3\text{ m} = 1.69\text{ m}^2$$
+            </div>
+            <div class="final-ans">Final Answer: Side = 130 cm (or 1.3 m); Area = 1.69 m²</div>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Find the area of a triangle whose base is $18\text{ cm}$ and corresponding altitude (height) is $12.5\text{ cm}$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Base ($b$) $= 18\text{ cm}$, Height ($h$) $= 12.5\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Area of triangle} = \frac{1}{2} \times \text{base} \times \text{height}$$
+                $$\text{Area} = \frac{1}{2} \times 18 \times 12.5 = 9 \times 12.5 = 112.5\text{ cm}^2$$
+            </div>
+            <div class="final-ans">Final Answer: Area = 112.5 cm²</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. Find the circumference of a circular plate whose diameter is $28\text{ cm}$. (Take $\pi = \frac{22}{7}$)</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Diameter ($d$) $= 28\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Circumference } (C) = \pi d = \frac{22}{7} \times 28 = 22 \times 4 = 88\text{ cm}$$
+            </div>
+            <div class="final-ans">Final Answer: Circumference = 88 cm</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Find the area of a circle whose radius is $14\text{ cm}$. (Take $\pi = \frac{22}{7}$)</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Radius ($r$) $= 14\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Area of circle} = \pi r^2 = \frac{22}{7} \times 14 \times 14 = 22 \times 2 \times 14 = 616\text{ cm}^2$$
+            </div>
+            <div class="final-ans">Final Answer: Area = 616 cm²</div>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B (15 Marks — 3 Marks Each)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. A wire is bent in the shape of a rectangle of length $32\text{ cm}$ and breadth $20\text{ cm}$. If the same wire is rebent into the shape of a square, find the side of the square. Which figure encloses more area and by how much?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Step 1:</strong> Length of wire = Perimeter of rectangle:
+            <div class="eq-block">
+                $$\text{Perimeter} = 2(l + b) = 2(32 + 20) = 2 \times 52 = 104\text{ cm}$$
+            </div>
+            <strong>Step 2:</strong> Side of the square formed by the same wire:
+            <div class="eq-block">
+                $$\text{Side of square} = \frac{104}{4} = 26\text{ cm}$$
+            </div>
+            <strong>Step 3:</strong> Compare areas:
+            <div class="eq-block">
+                $$\text{Area of rectangle} = 32 \times 20 = 640\text{ cm}^2$$
+                $$\text{Area of square} = 26 \times 26 = 676\text{ cm}^2$$
+                $$\text{Difference in area} = 676 - 640 = 36\text{ cm}^2$$
+            </div>
+            <div class="final-ans">Final Answer: Side = 26 cm; Square encloses more area by 36 cm²</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. Find the perimeter of the given rectilinear figure (all angles are right angles and measurements are in $\text{cm}$).</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            The perimeter of a closed rectilinear figure is the sum of the lengths of all its outer boundary sides.<br>
+            Moving clockwise starting from the top edge:
+            <div class="eq-block">
+                $$\text{Perimeter} = 8\text{ cm} + 7\text{ cm} + 10\text{ cm} + 5\text{ cm} + 18\text{ cm} + 12\text{ cm}$$
+                $$\text{Perimeter} = 60\text{ cm}$$
+            </div>
+            <div class="final-ans">Final Answer: Perimeter = 60 cm</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. A rectangular park is $45\text{ m}$ long and $30\text{ m}$ wide. Rohan runs $4$ complete rounds around the park, whereas Kabir runs $3$ complete rounds around a square field of side $55\text{ m}$. Who covers a greater distance and by how many metres?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Distance covered by Rohan:</strong>
+            <div class="eq-block">
+                $$\text{Perimeter of rectangular park} = 2(45 + 30) = 2 \times 75 = 150\text{ m}$$
+                $$\text{Distance in 4 rounds} = 4 \times 150 = 600\text{ m}$$
+            </div>
+            <strong>Distance covered by Kabir:</strong>
+            <div class="eq-block">
+                $$\text{Perimeter of square field} = 4 \times 55 = 220\text{ m}$$
+                $$\text{Distance in 3 rounds} = 3 \times 220 = 660\text{ m}$$
+            </div>
+            Comparing both: $660\text{ m} > 600\text{ m}$. Difference $= 660 - 600 = 60\text{ m}$.
+            <div class="final-ans">Final Answer: Kabir covers a greater distance by 60 m</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. The area of a parallelogram is $288\text{ cm}^2$. If its base is twice its corresponding height, find the base and the height of the parallelogram.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the height of the parallelogram be $h\text{ cm}$. Then, its base ($b$) $= 2h\text{ cm}$.
+            <div class="eq-block">
+                $$\text{Area of parallelogram} = \text{base} \times \text{height}$$
+                $$288 = 2h \times h \Rightarrow 2h^2 = 288$$
+                $$h^2 = \frac{288}{2} = 144 \Rightarrow h = \sqrt{144} = 12\text{ cm}$$
+                $$\text{Base } (b) = 2h = 2 \times 12 = 24\text{ cm}$$
+            </div>
+            <div class="final-ans">Final Answer: Height = 12 cm; Base = 24 cm</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. The sides containing the right angle of a right-angled triangle are $15\text{ cm}$ and $8\text{ cm}$, and its hypotenuse is $17\text{ cm}$. Find its perimeter and area. Also, find the length of the altitude drawn to the hypotenuse.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Step 1: Perimeter of the triangle:</strong>
+            <div class="eq-block">
+                $$\text{Perimeter} = 15 + 8 + 17 = 40\text{ cm}$$
+            </div>
+            <strong>Step 2: Area of the right-angled triangle:</strong>
+            <div class="eq-block">
+                $$\text{Area} = \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 15 \times 8 = 60\text{ cm}^2$$
+            </div>
+            <strong>Step 3: Altitude ($h$) corresponding to hypotenuse ($17\text{ cm}$):</strong>
+            <div class="eq-block">
+                $$\text{Area} = \frac{1}{2} \times 17 \times h = 60 \Rightarrow h = \frac{120}{17} = 7\frac{1}{17}\text{ cm} \approx 7.06\text{ cm}$$
+            </div>
+            <div class="final-ans">Final Answer: Perimeter = 40 cm; Area = 60 cm²; Altitude = 120/17 cm (or 7.06 cm)</div>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C (15 Marks — 5 Marks Each)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. A rectangular courtyard is $18\text{ m } 72\text{ cm}$ long and $13\text{ m } 20\text{ cm}$ broad. It is to be paved with square tiles of size $24\text{ cm} \times 24\text{ cm}$. Find total area, number of tiles, and total cost at ₹ $35$ per tile.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Convert dimensions to cm and find area:</strong><br>
+            Length ($l$) $= 18\text{ m } 72\text{ cm} = 1872\text{ cm}$<br>
+            Breadth ($b$) $= 13\text{ m } 20\text{ cm} = 1320\text{ cm}$
+            <div class="eq-block">
+                $$\text{Area of courtyard} = 1872 \times 1320 = 24,71,040\text{ cm}^2$$
+            </div>
+            <strong>(b) Number of square tiles required:</strong><br>
+            Area of $1$ square tile $= 24 \times 24 = 576\text{ cm}^2$.
+            <div class="eq-block">
+                $$\text{Number of tiles} = \frac{\text{Area of courtyard}}{\text{Area of 1 tile}} = \frac{1872 \times 1320}{24 \times 24} = 78 \times 55 = 4,290\text{ tiles}$$
+            </div>
+            <strong>(c) Total cost of tiling:</strong>
+            <div class="eq-block">
+                $$\text{Total Cost} = 4290 \times 35 = \text{Rs. } 1,50,150$$
+            </div>
+            <div class="final-ans">Final Answer: (a) 24,71,040 cm²; (b) 4,290 tiles; (c) ₹ 1,50,150</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. A rectangular grassy lawn measures $38\text{ m}$ by $25\text{ m}$. A gravel path of uniform width $2.5\text{ m}$ is constructed all around inside the lawn along its boundary. Find the area of the gravel path and cost at ₹ $120$ per $\text{m}^2$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Area of the gravel path:</strong><br>
+            Outer dimensions of lawn: $L = 38\text{ m}$, $B = 25\text{ m}$.
+            <div class="eq-block">
+                $$\text{Outer Area} = 38 \times 25 = 950\text{ m}^2$$
+            </div>
+            Since a path of width $2.5\text{ m}$ runs <em>inside</em> all around:<br>
+            Inner length ($l$) $= 38 - 2(2.5) = 38 - 5 = 33\text{ m}$<br>
+            Inner breadth ($b$) $= 25 - 2(2.5) = 25 - 5 = 20\text{ m}$
+            <div class="eq-block">
+                $$\text{Inner Area} = 33 \times 20 = 660\text{ m}^2$$
+                $$\text{Area of gravel path} = \text{Outer Area} - \text{Inner Area} = 950 - 660 = 290\text{ m}^2$$
+            </div>
+            <strong>(b) Cost of gravelling the path:</strong>
+            <div class="eq-block">
+                $$\text{Total Cost} = 290 \times 120 = \text{Rs. } 34,800$$
+            </div>
+            <div class="final-ans">Final Answer: (a) Area of path = 290 m²; (b) Cost = ₹ 34,800</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Two crossroads, each of width $4\text{ m}$, run at right angles through the centre of a rectangular garden of length $70\text{ m}$ and breadth $45\text{ m}$, parallel to its sides. Find the area of crossroads and cost of turfing the remaining garden at ₹ $25$ per $\text{m}^2$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Area of the two crossroads:</strong><br>
+            Area of road parallel to length $= 70 \times 4 = 280\text{ m}^2$<br>
+            Area of road parallel to breadth $= 45 \times 4 = 180\text{ m}^2$<br>
+            Area of common central square overlap $= 4 \times 4 = 16\text{ m}^2$
+            <div class="eq-block">
+                $$\text{Area of crossroads} = 280 + 180 - 16 = 460 - 16 = 444\text{ m}^2$$
+            </div>
+            <strong>(b) Remaining area and cost of turfing:</strong><br>
+            Total area of rectangular garden $= 70 \times 45 = 3150\text{ m}^2$
+            <div class="eq-block">
+                $$\text{Remaining area for grass} = 3150 - 444 = 2706\text{ m}^2$$
+                $$\text{Cost of turfing} = 2706 \times 25 = \text{Rs. } 67,650$$
+            </div>
+            <div class="final-ans">Final Answer: (a) Crossroads Area = 444 m²; (b) Grass Area = 2706 m², Cost = ₹ 67,650</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 8 ICSE Chemistry - Language of Chemistry)</title>
+    <!-- MathJax Configuration for Chemical Equations and Subscripts -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 13pt;
+            background-color: #f9f9f9;
+            padding: 6px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        table.chem-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+            font-size: 11pt;
+        }
+
+        table.chem-table th, table.chem-table td {
+            border: 1px solid #444;
+            padding: 6px 10px;
+            text-align: left;
+        }
+
+        table.chem-table th {
+            background-color: #f2f2f2;
+        }
+
+        mjx-container {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 8 (ICSE)</span>
+            <span>Subject: Chemistry</span>
+            <span>Topic: Language of Chemistry</span>
+            <span>Duration: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory and strictly based on the Class 8 ICSE Chemistry syllabus.</li>
+                <li>Write chemical symbols, charges of radicals, and subscripts clearly.</li>
+                <li>Marks for each question are indicated on the right-hand side.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION A: 10 MARKS -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Very Short Answer Type Questions — 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                Define the following terms:
+                <div class="sub-question">(a) Valency of an element</div>
+                <div class="sub-question">(b) Radical (Ion)</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Write the Latin names and chemical symbols for the following elements:
+                <div class="sub-question">(a) Sodium &emsp;&emsp;&emsp;&emsp; (b) Iron</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                Identify the cation (basic radical) and anion (acidic radical) present in each of the following compounds:
+                <div class="sub-question">(a) $\text{MgCl}_2$ &emsp;&emsp;&emsp;&emsp; (b) $\text{K}_2\text{SO}_4$</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                Write the chemical formulae and valencies of the following radicals:
+                <div class="sub-question">(a) Ammonium radical &emsp;&emsp; (b) Carbonate radical</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                State the Law of Conservation of Mass. Why is it necessary to balance a chemical equation?
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- SECTION B: 15 MARKS -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type Questions — 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                Write the chemical names of the following compounds:
+                <div class="sub-question">(a) $\text{Ca(OH)}_2$</div>
+                <div class="sub-question">(b) $\text{Al}_2(\text{SO}_4)_3$</div>
+                <div class="sub-question">(c) $\text{NaHCO}_3$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                What is meant by <strong>variable valency</strong>? Name two metals that exhibit variable valency and write their lower and higher valencies with their respective suffix names (<em>-ous</em> and <em>-ic</em>).
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                Calculate the number of atoms of each element present in one molecule of the following compounds:
+                <div class="sub-question">(a) $\text{H}_2\text{SO}_4$ (Sulphuric acid)</div>
+                <div class="sub-question">(b) $\text{Ca}_3(\text{PO}_4)_2$ (Calcium phosphate)</div>
+                <div class="sub-question">(c) $\text{NH}_4\text{NO}_3$ (Ammonium nitrate)</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                Translate the following word equations into balanced chemical equations:
+                <div class="sub-question">(a) $\text{Zinc} + \text{Hydrochloric acid} \longrightarrow \text{Zinc chloride} + \text{Hydrogen}$</div>
+                <div class="sub-question">(b) $\text{Magnesium} + \text{Oxygen} \longrightarrow \text{Magnesium oxide}$</div>
+                <div class="sub-question">(c) $\text{Calcium carbonate} \xrightarrow{\Delta} \text{Calcium oxide} + \text{Carbon dioxide}$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                Give three pieces of information conveyed by the following balanced chemical equation:
+                <div class="sub-question">$$\text{CaCO}_3\text{(s)} + 2\text{HCl(aq)} \longrightarrow \text{CaCl}_2\text{(aq)} + \text{H}_2\text{O(l)} + \text{CO}_2\text{(g)}$$</div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- SECTION C: 15 MARKS -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Application &amp; Formula/Equation Writing Questions — 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                Using the <strong>criss-cross method</strong>, write the chemical formulae of the following compounds (show valency steps clearly):
+                <div class="sub-question">(a) Aluminium oxide</div>
+                <div class="sub-question">(b) Calcium hydroxide</div>
+                <div class="sub-question">(c) Ferric chloride</div>
+                <div class="sub-question">(d) Ammonium sulphate</div>
+                <div class="sub-question">(e) Sodium zincate</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                Balance the following chemical equations:
+                <div class="sub-question">(a) $\text{H}_2 + \text{O}_2 \longrightarrow \text{H}_2\text{O}$</div>
+                <div class="sub-question">(b) $\text{N}_2 + \text{H}_2 \longrightarrow \text{NH}_3$</div>
+                <div class="sub-question">(c) $\text{KClO}_3 \longrightarrow \text{KCl} + \text{O}_2$</div>
+                <div class="sub-question">(d) $\text{NaOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O}$</div>
+                <div class="sub-question">(e) $\text{Fe} + \text{H}_2\text{O} \longrightarrow \text{Fe}_3\text{O}_4 + \text{H}_2$</div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                <strong>(a)</strong> Write three limitations of a chemical equation. <span style="float:right; font-weight:bold;">[3]</span>
+                <div class="sub-question" style="margin-left:0; margin-top:8px;">
+                    <strong>(b)</strong> An element $X$ has a valency of $3$, and another element $Y$ has a valency of $2$. Write the chemical formula of the compound formed between $X$ and $Y$, and also write the formula of the sulphate of element $X$. <span style="float:right; font-weight:bold;">[2]</span>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

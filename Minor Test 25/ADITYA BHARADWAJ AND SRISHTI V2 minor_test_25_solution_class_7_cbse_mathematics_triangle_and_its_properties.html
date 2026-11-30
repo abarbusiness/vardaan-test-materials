@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 7 CBSE Mathematics - The Triangle and its Properties)</title>
+    <!-- MathJax Configuration with Automatic Line Breaking -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 15px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 20px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        .eq-block {
+            margin: 8px 0;
+            padding: 6px 10px;
+            background-color: #f8f9f9;
+            border-radius: 4px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTIONS &amp; MARKING SCHEME: MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (CBSE)</span>
+            <span>Subject: Mathematics (The Triangle and its Properties)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A (10 Marks — 2 Marks Each)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. In $\triangle PQR$, $D$ is the mid-point of side $\overline{QR}$ and $PM \perp QR$. (a) What is $\overline{PM}$ called? (b) What is $\overline{PD}$ called? Is $QM = MR$?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a)</strong> Since $PM \perp QR$ (perpendicular drawn from vertex $P$ to opposite side $QR$), $\overline{PM}$ is called an <strong>Altitude</strong> of $\triangle PQR$. <em>(1 Mark)</em><br><br>
+            <strong>(b)</strong> Since $D$ is the mid-point of $QR$, $\overline{PD}$ is called a <strong>Median</strong> of $\triangle PQR$. <strong>No</strong>, $QM \neq MR$ because $M$ is the foot of the perpendicular, whereas $D$ is the mid-point ($QD = DR$). <em>(1 Mark)</em>
+            <div class="final-ans">Answers: (a) Altitude &nbsp;|&nbsp; (b) Median; No ($QM \neq MR$)</div>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Find the value of the unknown exterior angle $x$ if the two interior opposite angles of a triangle are $55^\circ$ and $65^\circ$. State the property used.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Property (1 Mark):</strong> <em>Exterior Angle Property of a Triangle</em> — An exterior angle of a triangle is equal to the sum of its two interior opposite angles.
+            <div class="eq-block">
+                $x = 55^\circ + 65^\circ = 120^\circ$ \quad \textit{(1 Mark)}
+            </div>
+            <div class="final-ans">Answer: $x = 120^\circ$</div>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Is it possible to have a triangle with sides of lengths $3\text{ cm}$, $6\text{ cm}$, and $7\text{ cm}$? Justify using triangle inequality property.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Property:</strong> The sum of the lengths of any two sides of a triangle is always greater than the third side. <em>(1 Mark)</em><br>
+            Checking all three pairs:
+            <ul>
+                <li>$3 + 6 = 9 > 7$ (True)</li>
+                <li>$6 + 7 = 13 > 3$ (True)</li>
+                <li>$3 + 7 = 10 > 6$ (True)</li>
+            </ul>
+            Since the sum of every pair of sides is greater than the third side, a triangle is possible. <em>(1 Mark)</em>
+            <div class="final-ans">Answer: Yes, it is possible to form this triangle.</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. Find the value of $x$ in an isosceles triangle where the vertical angle is $100^\circ$ and each equal base angle is $x$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            By the <strong>Angle Sum Property of a Triangle</strong>, the sum of all interior angles of a triangle is $180^\circ$:
+            <div class="eq-block">
+                $100^\circ + x + x = 180^\circ$ \quad \textit{(1 Mark)}<br>
+                $100^\circ + 2x = 180^\circ \implies 2x = 180^\circ - 100^\circ = 80^\circ$<br>
+                $x = \frac{80^\circ}{2} = 40^\circ$ \quad \textit{(1 Mark)}
+            </div>
+            <div class="final-ans">Answer: $x = 40^\circ$</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. $\triangle ABC$ is right-angled at $C$. If $AC = 5\text{ cm}$ and $BC = 12\text{ cm}$, find the length of hypotenuse $AB$.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Since $\triangle ABC$ is right-angled at $C$, $AB$ is the hypotenuse. By <strong>Pythagoras Property</strong>:
+            <div class="eq-block">
+                $AB^2 = AC^2 + BC^2$ \quad \textit{(1 Mark)}<br>
+                $AB^2 = 5^2 + 12^2 = 25 + 144 = 169$<br>
+                $AB = \sqrt{169} = 13\text{ cm}$ \quad \textit{(1 Mark)}
+            </div>
+            <div class="final-ans">Answer: $AB = 13\text{ cm}$</div>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B (15 Marks — 3 Marks Each)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. In the given figure, find the values of the unknown angles $x$ and $y$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>1. Finding $x$ (Exterior Angle Property — 1.5 Marks):</strong><br>
+            An exterior angle equals the sum of its two interior opposite angles:
+            <div class="eq-block">
+                $50^\circ + x = 120^\circ \implies x = 120^\circ - 50^\circ = 70^\circ$
+            </div>
+            <strong>2. Finding $y$ (Linear Pair / Angle Sum Property — 1.5 Marks):</strong><br>
+            Since $y$ and $120^\circ$ form a linear pair on a straight line:
+            <div class="eq-block">
+                $y + 120^\circ = 180^\circ \implies y = 180^\circ - 120^\circ = 60^\circ$
+            </div>
+            <div class="final-ans">Answers: $x = 70^\circ$ and $y = 60^\circ$</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. The three angles of a triangle are in the ratio $2 : 3 : 4$. Find the measure of each angle of the triangle.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the three angles of the triangle be $2x$, $3x$, and $4x$. <em>(0.5 Mark)</em><br>
+            By <strong>Angle Sum Property of a Triangle</strong>:
+            <div class="eq-block">
+                $2x + 3x + 4x = 180^\circ$ \quad \textit{(1 Mark)}<br>
+                $9x = 180^\circ \implies x = \frac{180^\circ}{9} = 20^\circ$
+            </div>
+            Therefore, the three angles are <em>(1.5 Marks)</em>:
+            <ul>
+                <li>First angle $= 2x = 2 \times 20^\circ = 40^\circ$</li>
+                <li>Second angle $= 3x = 3 \times 20^\circ = 60^\circ$</li>
+                <li>Third angle $= 4x = 4 \times 20^\circ = 80^\circ$</li>
+            </ul>
+            <div class="final-ans">Answer: The angles are $40^\circ$, $60^\circ$, and $80^\circ$.</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. $AM$ is a median of $\triangle ABC$. Prove that $AB + BC + CA > 2AM$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Proof:</span><br>
+            We know that the sum of lengths of any two sides of a triangle is greater than the third side.<br><br>
+            <strong>In $\triangle ABM$ (1 Mark):</strong>
+            <div class="eq-block">$AB + BM > AM \quad \text{--- (Equation 1)}$</div>
+            <strong>In $\triangle AMC$ (1 Mark):</strong>
+            <div class="eq-block">$CA + MC > AM \quad \text{--- (Equation 2)}$</div>
+            Adding Equation (1) and Equation (2) <em>(1 Mark)</em>:
+            <div class="eq-block">
+                $(AB + BM) + (CA + MC) > AM + AM$<br>
+                $AB + (BM + MC) + CA > 2AM$<br>
+                Since $BM + MC = BC$, we get:<br>
+                <strong>$AB + BC + CA > 2AM$</strong> \quad (Hence Proved)
+            </div>
+            <div class="final-ans">Hence Proved: $AB + BC + CA > 2AM$</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. A $15\text{ m}$ long ladder reached a window $12\text{ m}$ high from the ground on placing it against a wall at a distance $a$. Find $a$.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            The wall makes a right angle ($90^\circ$) with the ground, forming a right-angled triangle where:<br>
+            Hypotenuse (length of ladder) $= 15\text{ m}$, Height of window $= 12\text{ m}$, Base $= a$. <em>(1 Mark)</em><br>
+            By <strong>Pythagoras Property</strong>:
+            <div class="eq-block">
+                $15^2 = 12^2 + a^2$ \quad \textit{(1 Mark)}<br>
+                $225 = 144 + a^2$<br>
+                $a^2 = 225 - 144 = 81$<br>
+                $a = \sqrt{81} = 9\text{ m}$ \quad \textit{(1 Mark)}
+            </div>
+            <div class="final-ans">Answer: The distance of the foot of the ladder from the wall is $9\text{ m}$.</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. Determine whether the triangle with sides $6.5\text{ cm}$, $6\text{ cm}$, and $2.5\text{ cm}$ is a right-angled triangle. Identify the right angle.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            The longest side is $6.5\text{ cm}$. Let us check whether the square of the longest side equals the sum of the squares of the other two sides:
+            <div class="eq-block">
+                $\text{Square of longest side} = (6.5)^2 = 42.25$ \quad \textit{(1 Mark)}<br>
+                $\text{Sum of squares of other two sides} = 6^2 + (2.5)^2 = 36 + 6.25 = 42.25$ \quad \textit{(1 Mark)}
+            </div>
+            Since $(6.5)^2 = 6^2 + (2.5)^2$, the Pythagoras property holds true.<br>
+            Therefore, it is a <strong>right-angled triangle</strong>, and the <strong>right angle lies opposite to the longest side ($6.5\text{ cm}$)</strong>. <em>(1 Mark)</em>
+            <div class="final-ans">Answer: Yes, it is a right-angled triangle; the right angle is opposite to the $6.5\text{ cm}$ side.</div>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C (15 Marks — 5 Marks Each)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. A tree is broken at a height of $5\text{ m}$ from the ground and its top touches the ground at a distance of $12\text{ m}$ from the base. Find the original height of the tree.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>1. Sketch &amp; Setup (1.5 Marks):</strong><br>
+            Let $AB$ represent the unbroken standing part of the tree $= 5\text{ m}$, $BC$ represent the distance from the base to where the top touches the ground $= 12\text{ m}$, and $AC$ be the broken part of the tree. Since the tree stands vertically, $\angle ABC = 90^\circ$.<br><br>
+            <strong>2. Applying Pythagoras Property in right $\triangle ABC$ (2 Marks):</strong>
+            <div class="eq-block">
+                $AC^2 = AB^2 + BC^2$<br>
+                $AC^2 = 5^2 + 12^2 = 25 + 144 = 169$<br>
+                $AC = \sqrt{169} = 13\text{ m}$
+            </div>
+            <strong>3. Original Height of the Tree (1.5 Marks):</strong>
+            <div class="eq-block">
+                $\text{Original height of the tree} = AB + AC = 5\text{ m} + 13\text{ m} = 18\text{ m}$
+            </div>
+            <div class="final-ans">Final Answer: The original height of the tree is $18\text{ m}$.</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Find the perimeter of a rectangle whose length is $40\text{ cm}$ and a diagonal is $41\text{ cm}$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>1. Setup (1 Mark):</strong><br>
+            In a rectangle, each corner angle is $90^\circ$. Let length $l = 40\text{ cm}$, breadth $= b\text{ cm}$, and diagonal $d = 41\text{ cm}$.<br><br>
+            <strong>2. Finding Breadth using Pythagoras Property (2.5 Marks):</strong>
+            <div class="eq-block">
+                $d^2 = l^2 + b^2$<br>
+                $41^2 = 40^2 + b^2$<br>
+                $1681 = 1600 + b^2$<br>
+                $b^2 = 1681 - 1600 = 81$<br>
+                $b = \sqrt{81} = 9\text{ cm}$
+            </div>
+            <strong>3. Finding Perimeter of the Rectangle (1.5 Marks):</strong>
+            <div class="eq-block">
+                $\text{Perimeter} = 2 \times (l + b) = 2 \times (40 + 9) = 2 \times 49 = 98\text{ cm}$
+            </div>
+            <div class="final-ans">Final Answer: The perimeter of the rectangle is $98\text{ cm}$.</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) Sides of a triangle are $12\text{ cm}$ and $15\text{ cm}$; find range of third side. (b) Find $x$ and $y$ in the given figure.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Range of the third side (3 Marks):</strong><br>
+            The third side of a triangle must be <strong>greater than the difference</strong> of the two given sides and <strong>less than the sum</strong> of the two given sides:
+            <ul>
+                <li>$\text{Sum of two sides} = 15 + 12 = 27\text{ cm}$</li>
+                <li>$\text{Difference of two sides} = 15 - 12 = 3\text{ cm}$</li>
+            </ul>
+            Therefore, the length of the third side must fall between <strong>$3\text{ cm}$ and $27\text{ cm}$</strong> ($3\text{ cm} < \text{Third side} < 27\text{ cm}$).<br><br>
+            <strong>(b) Finding $y$ and $x$ (2 Marks):</strong><br>
+            <ul>
+                <li><strong>$y = 90^\circ$</strong> (Vertically opposite angles are equal). <em>(1 Mark)</em></li>
+                <li>By Angle Sum Property of a triangle:
+                    <div class="eq-block">
+                        $y + x + x = 180^\circ \implies 90^\circ + 2x = 180^\circ \implies 2x = 90^\circ \implies x = 45^\circ$ \quad \textit{(1 Mark)}
+                    </div>
+                </li>
+            </ul>
+            <div class="final-ans">Answers: (a) Between $3\text{ cm}$ and $27\text{ cm}$ &nbsp;|&nbsp; (b) $y = 90^\circ, x = 45^\circ$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

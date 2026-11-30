@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Solutions)</title>
+    <!-- MathJax Configuration with Automatic Line Breaking / Equation Chunking for Small Screens -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 28px;
+            margin-bottom: 16px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 22px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        /* Responsive Equation Chunking Container */
+        .eq-block {
+            margin: 8px 0;
+            padding: 6px 10px;
+            background-color: #f8f9f9;
+            border-radius: 4px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        .step-mark {
+            float: right;
+            font-size: 9.5pt;
+            color: #566573;
+            font-style: italic;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        /* Small Screen & Mobile Chunking Adjustments */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+            .eq-block {
+                padding: 6px;
+                font-size: 10pt;
+            }
+            .step-mark {
+                float: none;
+                display: block;
+                margin-top: 2px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTIONS &amp; MARKING SCHEME: MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 8</span>
+            <span>Subject: Mathematics (Compound Interest)</span>
+            <span>Time: 1.5 Hours</span>
+            <span>Max. Marks: 50</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A (12 Marks — 2 Marks Each)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Define Compound Interest. State the fundamental difference between Simple Interest and Compound Interest regarding the principal amount over successive conversion periods.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Definition of Compound Interest:</strong> Compound Interest ($CI$) is the interest calculated on the initial principal as well as on the accumulated interest of previous conversion periods. <span class="step-mark">[1 Mark]</span><br><br>
+            <strong>Fundamental Difference:</strong> In <em>Simple Interest</em>, the principal remains constant throughout the entire loan/investment period. In <em>Compound Interest</em>, the interest earned at the end of each conversion period is added to the principal to form a new principal for the next period. <span class="step-mark">[1 Mark]</span>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Write the mathematical formula to calculate the Amount ($A$) when Principal ($P$) is compounded half-yearly at an annual rate of $R\%$ per annum for $n$ years. Mention the effective rate and number of conversion periods clearly.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span>
+            <div class="eq-block">
+                $$A = P \left(1 + \frac{R}{200}\right)^{2n}$$
+            </div>
+            <ul>
+                <li><strong>Effective Rate per half-year:</strong> $\frac{R}{2}\%$ <span class="step-mark">[0.5 Mark]</span></li>
+                <li><strong>Number of conversion periods:</strong> $2n$ half-years <span class="step-mark">[0.5 Mark]</span></li>
+                <li><strong>Formula Accuracy:</strong> $A = P\left(1 + \frac{R/2}{100}\right)^{2n}$ <span class="step-mark">[1 Mark]</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Find the amount on a sum of ₹ $5,000$ for $2$ years at $10\%$ per annum compounded annually.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Principal ($P$) $= \text{Rs. } 5,000$, Rate ($R$) $= 10\%$ p.a., Time ($n$) $= 2$ years.
+            <div class="eq-block">
+                $$A = P\left(1 + \frac{R}{100}\right)^n$$
+                $$A = 5000 \left(1 + \frac{10}{100}\right)^2$$
+                $$A = 5000 \times \left(\frac{11}{10}\right)^2 = 5000 \times \frac{121}{100}$$
+                $$A = 50 \times 121 = \text{Rs. } 6,050$$
+            </div>
+            <div class="final-ans">Final Answer: Amount = ₹ 6,050</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. The present value of a smartphone is ₹ $20,000$. If its value depreciates at a constant rate of $15\%$ per annum, find its value after $1$ year.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Present Value ($V_0$) $= \text{Rs. } 20,000$, Rate of depreciation ($R$) $= 15\%$ p.a., Time ($n$) $= 1$ year.
+            <div class="eq-block">
+                $$V = V_0 \left(1 - \frac{R}{100}\right)^n$$
+                $$V = 20000 \left(1 - \frac{15}{100}\right)^1$$
+                $$V = 20000 \times \frac{85}{100} = 200 \times 85 = \text{Rs. } 17,000$$
+            </div>
+            <div class="final-ans">Final Answer: Value after 1 year = ₹ 17,000</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Calculate the compound interest on ₹ $8,000$ for $1$ year at $8\%$ per annum when the interest is compounded half-yearly.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{Rs. } 8,000$, Annual Rate $= 8\%$ $\Rightarrow$ Half-yearly rate ($r$) $= \frac{8}{2} = 4\%$.<br>
+            Time $= 1$ year $\Rightarrow$ Number of conversion periods ($n$) $= 1 \times 2 = 2$ half-years.
+            <div class="eq-block">
+                $$A = 8000 \left(1 + \frac{4}{100}\right)^2 = 8000 \times \left(\frac{26}{25}\right)^2$$
+                $$A = 8000 \times \frac{676}{625} = 12.8 \times 676 = \text{Rs. } 8,652.80$$
+                $$CI = A - P = 8652.80 - 8000 = \text{Rs. } 652.80$$
+            </div>
+            <div class="final-ans">Final Answer: Compound Interest = ₹ 652.80</div>
+        </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. If the compound interest on a certain sum for the first year is ₹ $450$ and for the second year is ₹ $495$, find the rate of interest per annum.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Difference between CI of 2nd year and 1st year $= 495 - 450 = \text{Rs. } 45$.<br>
+            This extra ₹ $45$ is the simple interest earned on the 1st year's interest (₹ $450$) for $1$ year.
+            <div class="eq-block">
+                $$\text{Rate } (R) = \frac{\text{Extra Interest} \times 100}{\text{1st Year Interest} \times 1}$$
+                $$R = \frac{45 \times 100}{450 \times 1} = 10\% \text{ p.a.}$$
+            </div>
+            <div class="final-ans">Final Answer: Rate of Interest = 10% per annum</div>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B (18 Marks — 3 Marks Each)</div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. Without using the direct formula for compound interest, calculate the amount and compound interest on ₹ $12,000$ for $2$ years at $5\%$ per annum compounded annually (step-by-step year-wise calculation).</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>For the 1st Year:</strong><br>
+            Principal ($P_1$) $= \text{Rs. } 12,000$, Rate ($R$) $= 5\%$, Time ($T$) $= 1$ year.
+            <div class="eq-block">
+                $$I_1 = \frac{P_1 \times R \times T}{100} = \frac{12000 \times 5 \times 1}{100} = \text{Rs. } 600$$
+                $$\text{Amount at end of 1st year } (A_1) = 12000 + 600 = \text{Rs. } 12,600$$
+            </div>
+            <strong>For the 2nd Year:</strong><br>
+            Principal ($P_2$) $= A_1 = \text{Rs. } 12,600$, Rate ($R$) $= 5\%$, Time ($T$) $= 1$ year.
+            <div class="eq-block">
+                $$I_2 = \frac{12600 \times 5 \times 1}{100} = \text{Rs. } 630$$
+                $$\text{Amount at end of 2nd year } (A_2) = 12600 + 630 = \text{Rs. } 13,230$$
+                $$\text{Total Compound Interest } (CI) = I_1 + I_2 = 600 + 630 = \text{Rs. } 1,230$$
+            </div>
+            <div class="final-ans">Final Answer: Amount = ₹ 13,230; Compound Interest = ₹ 1,230</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. Find the difference between the Compound Interest and Simple Interest on a sum of ₹ $15,000$ for $2$ years at $8\%$ per annum.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{Rs. } 15,000$, $R = 8\%$ p.a., $T = n = 2$ years.<br>
+            <strong>Step 1: Calculate Simple Interest ($SI$)</strong>
+            <div class="eq-block">
+                $$SI = \frac{P \times R \times T}{100} = \frac{15000 \times 8 \times 2}{100} = \text{Rs. } 2,400$$
+            </div>
+            <strong>Step 2: Calculate Compound Interest ($CI$)</strong>
+            <div class="eq-block">
+                $$A = 15000 \left(1 + \frac{8}{100}\right)^2 = 15000 \times \left(\frac{27}{25}\right)^2$$
+                $$A = 15000 \times \frac{729}{625} = 24 \times 729 = \text{Rs. } 17,496$$
+                $$CI = A - P = 17496 - 15000 = \text{Rs. } 2,496$$
+            </div>
+            <strong>Step 3: Difference ($CI - SI$)</strong>
+            <div class="eq-block">
+                $$\text{Difference} = 2496 - 2400 = \text{Rs. } 96$$
+            </div>
+            <div class="final-ans">Final Answer: Difference = ₹ 96</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. In how many years will a sum of ₹ $6,400$ amount to ₹ $7,744$ at $10\%$ per annum compounded annually?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{Rs. } 6,400$, $A = \text{Rs. } 7,744$, $R = 10\%$ p.a. Let the time be $n$ years.
+            <div class="eq-block">
+                $$A = P\left(1 + \frac{R}{100}\right)^n$$
+                $$7744 = 6400\left(1 + \frac{10}{100}\right)^n$$
+                $$\frac{7744}{6400} = \left(\frac{11}{10}\right)^n$$
+            </div>
+            Dividing numerator and denominator on LHS by $64$:
+            <div class="eq-block">
+                $$\frac{121}{100} = \left(\frac{11}{10}\right)^n$$
+                $$\left(\frac{11}{10}\right)^2 = \left(\frac{11}{10}\right)^n$$
+            </div>
+            Comparing exponents on both sides, we get $n = 2$.
+            <div class="final-ans">Final Answer: Time = 2 years</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. At what rate percent per annum will a sum of ₹ $10,000$ yield a compound interest of ₹ $3,310$ in $3$ years, interest being compounded annually?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{Rs. } 10,000$, $CI = \text{Rs. } 3,310$, $n = 3$ years.<br>
+            Total Amount ($A$) $= P + CI = 10000 + 3310 = \text{Rs. } 13,310$.
+            <div class="eq-block">
+                $$A = P\left(1 + \frac{R}{100}\right)^n$$
+                $$13310 = 10000\left(1 + \frac{R}{100}\right)^3$$
+                $$\frac{13310}{10000} = \left(1 + \frac{R}{100}\right)^3$$
+                $$\frac{1331}{1000} = \left(1 + \frac{R}{100}\right)^3$$
+                $$\left(\frac{11}{10}\right)^3 = \left(1 + \frac{R}{100}\right)^3$$
+            </div>
+            Taking cube root on both sides:
+            <div class="eq-block">
+                $$1 + \frac{R}{100} = \frac{11}{10} \Rightarrow \frac{R}{100} = \frac{11}{10} - 1 = \frac{1}{10}$$
+                $$R = \frac{100}{10} = 10\% \text{ p.a.}$$
+            </div>
+            <div class="final-ans">Final Answer: Rate of Interest = 10% per annum</div>
+        </div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. The population of a town was $62,500$ two years ago. If the population increases at the rate of $4\%$ every year, find its present population and the net increase in population over these two years.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Initial Population ($P_0$) $= 62,500$, Growth Rate ($R$) $= 4\%$ p.a., Time ($n$) $= 2$ years.
+            <div class="eq-block">
+                $$\text{Present Population } (P) = P_0 \left(1 + \frac{R}{100}\right)^n$$
+                $$P = 62500 \left(1 + \frac{4}{100}\right)^2 = 62500 \times \left(\frac{26}{25}\right)^2$$
+                $$P = 62500 \times \frac{676}{625} = 100 \times 676 = 67,600$$
+            </div>
+            Net increase in population $= 67,600 - 62,500 = 5,100$.
+            <div class="final-ans">Final Answer: Present Population = 67,600; Net Increase = 5,100</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. Calculate the amount to be paid at the end of $1\frac{1}{2}$ years on ₹ $16,000$ at $10\%$ per annum compounded half-yearly.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{Rs. } 16,000$, Annual Rate $= 10\%$ $\Rightarrow$ Half-yearly rate ($r$) $= \frac{10}{2} = 5\%$.<br>
+            Time $= 1\frac{1}{2}$ years $= \frac{3}{2}$ years $\Rightarrow$ Conversion periods ($n$) $= \frac{3}{2} \times 2 = 3$ half-years.
+            <div class="eq-block">
+                $$A = P\left(1 + \frac{r}{100}\right)^n$$
+                $$A = 16000 \left(1 + \frac{5}{100}\right)^3 = 16000 \times \left(\frac{21}{20}\right)^3$$
+                $$A = 16000 \times \frac{9261}{8000} = 2 \times 9261 = \text{Rs. } 18,522$$
+            </div>
+            <div class="final-ans">Final Answer: Amount to be paid = ₹ 18,522</div>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C (20 Marks — 5 Marks Each)</div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Aarav borrowed ₹ $25,000$ from a bank for $2\frac{1}{2}$ years at $12\%$ per annum compounded annually.<br>(a) Calculate the total amount he has to pay back at the end of $2\frac{1}{2}$ years.<br>(b) How much extra interest did he pay compared to Simple Interest for the same period and rate?</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Part (a):</strong> Given $P = \text{Rs. } 25,000$, $R = 12\%$ p.a., Time $= 2\frac{1}{2}$ years ($2$ complete years and $\frac{1}{2}$ year).
+            <div class="eq-block">
+                $$A = P\left(1 + \frac{R}{100}\right)^2 \left(1 + \frac{\frac{1}{2} \times R}{100}\right)$$
+                $$A = 25000 \left(1 + \frac{12}{100}\right)^2 \left(1 + \frac{6}{100}\right)$$
+                $$A = 25000 \times \left(\frac{28}{25}\right)^2 \times \frac{53}{50}$$
+                $$A = 25000 \times \frac{784}{625} \times \frac{53}{50}$$
+            </div>
+            Simplifying: $\frac{25000}{625} = 40$, and $\frac{40}{50} = \frac{4}{5} = 0.8$:
+            <div class="eq-block">
+                $$A = 0.8 \times 784 \times 53 = 627.2 \times 53 = \text{Rs. } 33,241.60$$
+                $$CI = A - P = 33241.60 - 25000 = \text{Rs. } 8,241.60$$
+            </div>
+            <strong>Part (b):</strong> Simple Interest for $2.5$ years:
+            <div class="eq-block">
+                $$SI = \frac{25000 \times 12 \times 2.5}{100} = 250 \times 30 = \text{Rs. } 7,500$$
+                $$\text{Extra Interest Paid} = CI - SI = 8241.60 - 7500 = \text{Rs. } 741.60$$
+            </div>
+            <div class="final-ans">Final Answer: (a) Amount = ₹ 33,241.60; (b) Extra Interest = ₹ 741.60</div>
+        </div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q14. Find the principal sum on which the difference between the Compound Interest (compounded annually) and Simple Interest for $3$ years at $10\%$ per annum is ₹ $930$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the Principal sum be ₹ $P$. Given: $R = 10\%$ p.a., $n = T = 3$ years.<br>
+            <strong>Step 1: Express Simple Interest ($SI$) in terms of $P$</strong>
+            <div class="eq-block">
+                $$SI = \frac{P \times 10 \times 3}{100} = \frac{30P}{100} = 0.3P$$
+            </div>
+            <strong>Step 2: Express Compound Interest ($CI$) in terms of $P$</strong>
+            <div class="eq-block">
+                $$CI = P\left[\left(1 + \frac{10}{100}\right)^3 - 1\right]$$
+                $$CI = P\left[\left(\frac{11}{10}\right)^3 - 1\right] = P\left[\frac{1331}{1000} - 1\right]$$
+                $$CI = P\left(\frac{331}{1000}\right) = 0.331P$$
+            </div>
+            <strong>Step 3: Equate the difference to ₹ $930$</strong>
+            <div class="eq-block">
+                $$CI - SI = 930$$
+                $$0.331P - 0.300P = 930$$
+                $$0.031P = 930$$
+                $$P = \frac{930}{0.031} = \frac{930000}{31} = \text{Rs. } 30,000$$
+            </div>
+            <div class="final-ans">Final Answer: Principal Sum = ₹ 30,000</div>
+        </div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q15. An industrial machine was purchased $3$ years ago. Its value depreciates at the rate of $10\%$ per annum during the first two years and $20\%$ during the third year. If its present depreciated value is ₹ $1,29,600$, find:<br>(a) The original purchase price of the machine $3$ years ago.<br>(b) The total depreciation in its value over the three years.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Part (a):</strong> Let the original purchase price $3$ years ago be ₹ $P$.<br>
+            Depreciation rates: $r_1 = 10\%$, $r_2 = 10\%$, $r_3 = 20\%$. Present value ($V$) $= \text{Rs. } 1,29,600$.
+            <div class="eq-block">
+                $$V = P \left(1 - \frac{r_1}{100}\right)\left(1 - \frac{r_2}{100}\right)\left(1 - \frac{r_3}{100}\right)$$
+                $$129600 = P \left(1 - \frac{10}{100}\right)\left(1 - \frac{10}{100}\right)\left(1 - \frac{20}{100}\right)$$
+                $$129600 = P \times \frac{9}{10} \times \frac{9}{10} \times \frac{8}{10}$$
+                $$129600 = P \times \frac{648}{1000}$$
+                $$P = \frac{129600 \times 1000}{648} = 200 \times 1000 = \text{Rs. } 2,00,000$$
+            </div>
+            <strong>Part (b):</strong> Total Depreciation in value:
+            <div class="eq-block">
+                $$\text{Total Depreciation} = P - V = 200000 - 129600 = \text{Rs. } 70,400$$
+            </div>
+            <div class="final-ans">Final Answer: (a) Original Price = ₹ 2,00,000; (b) Total Depreciation = ₹ 70,400</div>
+        </div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q16. Case-Based Analytical Problem: Riya wants to invest ₹ $40,000$ for $1$ year.<br>Scheme A: $12\%$ p.a. compounded half-yearly.<br>Scheme B: $12\%$ p.a. compounded quarterly (Use $(1.03)^4 \approx 1.1255$).<br>Calculate maturity amounts under both schemes and determine the more profitable choice.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Principal ($P$) $= \text{Rs. } 40,000$, Time $= 1$ year.<br><br>
+            <strong>(i) Maturity Amount under Scheme A (Half-Yearly):</strong><br>
+            Half-yearly rate ($r$) $= \frac{12}{2} = 6\%$, Conversion periods ($n$) $= 2$.
+            <div class="eq-block">
+                $$A_1 = 40000 \left(1 + \frac{6}{100}\right)^2 = 40000 \times (1.06)^2$$
+                $$A_1 = 40000 \times 1.1236 = \text{Rs. } 44,944$$
+            </div>
+            <strong>(ii) Maturity Amount under Scheme B (Quarterly):</strong><br>
+            Quarterly rate ($r$) $= \frac{12}{4} = 3\%$, Conversion periods ($n$) $= 4$ quarters.
+            <div class="eq-block">
+                $$A_2 = 40000 \left(1 + \frac{3}{100}\right)^4 = 40000 \times (1.03)^4$$
+                $$A_2 = 40000 \times 1.1255 = \text{Rs. } 45,020$$
+            </div>
+            <strong>(iii) Comparison &amp; Recommendation:</strong>
+            <div class="eq-block">
+                $$\text{Extra Profit in Scheme B} = A_2 - A_1 = 45020 - 44944 = \text{Rs. } 76$$
+            </div>
+            <div class="final-ans">Final Answer: (i) ₹ 44,944; (ii) ₹ 45,020; (iii) Choose Scheme B (more profitable by ₹ 76)</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 Solutions (Class 8 CBSE Mathematics - Simple Interest)</title>
+    <!-- MathJax Configuration with Automatic Line Breaking -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: {
+                    automatic: true,
+                    width: "container"
+                }
+            },
+            options: {
+                renderActions: {
+                    addMenu: []
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.6;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.08;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 22px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 12px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b4f72;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 26px;
+            margin-bottom: 15px;
+            font-size: 13pt;
+            background-color: #eef5f9;
+            border-top: 1.5px solid #1b4f72;
+            border-bottom: 1.5px solid #1b4f72;
+            padding: 6px;
+            color: #1b4f72;
+        }
+
+        .solution-card {
+            margin-bottom: 20px;
+            padding: 14px 16px;
+            border: 1px solid #d5dbdb;
+            border-left: 4px solid #1b4f72;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.92);
+            break-inside: avoid;
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #bdc3c7;
+            margin-bottom: 10px;
+        }
+
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .marks-badge {
+            background-color: #1b4f72;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 10pt;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .sol-body {
+            padding-left: 4px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .sol-label {
+            font-weight: bold;
+            color: #1e8449;
+            text-decoration: underline;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        .eq-block {
+            margin: 8px 0;
+            padding: 6px 10px;
+            background-color: #f8f9f9;
+            border-radius: 4px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+
+        .final-ans {
+            margin-top: 10px;
+            padding: 6px 12px;
+            background-color: #eafaf1;
+            border-left: 3px solid #1e8449;
+            font-weight: bold;
+            color: #145a32;
+            border-radius: 0 4px 4px 0;
+            display: inline-block;
+            max-width: 100%;
+        }
+
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 12px;
+                font-size: 10.5pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+            .solution-card {
+                padding: 10px 12px;
+            }
+            .q-header {
+                flex-direction: column;
+                gap: 6px;
+            }
+            .marks-badge {
+                align-self: flex-end;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .solution-card {
+                border: 1px solid #aaa;
+                border-left: 4px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTIONS &amp; MARKING SCHEME: MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 8 (CBSE)</span>
+            <span>Subject: Mathematics (Simple Interest)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A (10 Marks — 2 Marks Each)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Find the simple interest and amount on ₹$4,500$ for $3$ years at $6\%$ per annum.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: Principal ($P$) = ₹$4,500$, Rate ($R$) = $6\%$ p.a., Time ($T$) = $3$ years.
+            <div class="eq-block">
+                $$\text{Simple Interest (SI)} = \frac{P \times R \times T}{100} = \frac{4500 \times 6 \times 3}{100} = 45 \times 18 = \text{₹}810 \quad \text{(1 Mark)}$$
+            </div>
+            <div class="eq-block">
+                $$\text{Amount (A)} = P + \text{SI} = 4500 + 810 = \text{₹}5,310 \quad \text{(1 Mark)}$$
+            </div>
+            <div class="final-ans">Answers: Simple Interest = ₹$810$ &nbsp;|&nbsp; Amount = ₹$5,310$</div>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Calculate the simple interest on ₹$8,000$ for $9$ months at $10\%$ per annum.</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{₹}8,000$, $R = 10\%$ p.a.<br>
+            Converting months to years: $T = \frac{9}{12}\text{ year} = \frac{3}{4}\text{ year}$. <em>(0.5 Mark)</em>
+            <div class="eq-block">
+                $$\text{SI} = \frac{P \times R \times T}{100} = \frac{8000 \times 10 \times 3}{100 \times 4} = 20 \times 30 = \text{₹}600 \quad \text{(1.5 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: Simple Interest = ₹$600$</div>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. What principal sum will earn a simple interest of ₹$750$ in $2\frac{1}{2}$ years at $5\%$ per annum?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $\text{SI} = \text{₹}750$, $R = 5\%$ p.a., $T = 2\frac{1}{2}\text{ years} = \frac{5}{2}\text{ years}$.
+            <div class="eq-block">
+                $$P = \frac{\text{SI} \times 100}{R \times T} = \frac{750 \times 100}{5 \times \frac{5}{2}} = \frac{750 \times 100 \times 2}{25} = 30 \times 200 = \text{₹}6,000 \quad \text{(2 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: Principal Sum = ₹$6,000$</div>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. At what rate percent per annum will ₹$3,200$ yield a simple interest of ₹$640$ in $4$ years?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{₹}3,200$, $\text{SI} = \text{₹}640$, $T = 4$ years.
+            <div class="eq-block">
+                $$R = \frac{\text{SI} \times 100}{P \times T} = \frac{640 \times 100}{3200 \times 4} = \frac{20}{4} = 5\% \text{ per annum} \quad \text{(2 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: Rate of Interest = $5\%$ per annum</div>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. In how many years will ₹$5,000$ amount to ₹$6,200$ at $8\%$ per annum simple interest?</div>
+            <div class="marks-badge">2 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{₹}5,000$, $A = \text{₹}6,200$, $R = 8\%$ p.a.<br>
+            $\text{SI} = A - P = 6200 - 5000 = \text{₹}1,200$. <em>(0.5 Mark)</em>
+            <div class="eq-block">
+                $$T = \frac{\text{SI} \times 100}{P \times R} = \frac{1200 \times 100}{5000 \times 8} = \frac{120}{40} = 3\text{ years} \quad \text{(1.5 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: Time = $3$ years</div>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B (15 Marks — 3 Marks Each)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. Rohan deposits ₹$7,300$ on $12\text{th March } 2026$ and withdraws on $24\text{th May } 2026$ at $5\%$ p.a. Find SI and amount.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>Step 1: Calculate the exact number of days (1 Mark):</strong><br>
+            Days remaining in March ($31 - 12$) = $19$ days<br>
+            Days in April = $30$ days<br>
+            Days in May = $24$ days<br>
+            Total days = $19 + 30 + 24 = 73$ days.<br>
+            Therefore, Time ($T$) = $\frac{73}{365}\text{ year} = \frac{1}{5}\text{ year}$.<br><br>
+            <strong>Step 2: Calculate SI and Amount (2 Marks):</strong>
+            <div class="eq-block">
+                $$\text{SI} = \frac{7300 \times 5 \times 1}{100 \times 5} = \text{₹}73$$
+                $$\text{Amount} = P + \text{SI} = 7300 + 73 = \text{₹}7,373$$
+            </div>
+            <div class="final-ans">Answers: Interest Earned = ₹$73$ &nbsp;|&nbsp; Amount Received = ₹$7,373$</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. A sum amounts to ₹$6,720$ in $2$ years and to ₹$7,800$ in $5$ years at simple interest. Find the principal and rate.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Amount in $5$ years = $P + \text{SI for } 5\text{ years} = \text{₹}7,800$<br>
+            Amount in $2$ years = $P + \text{SI for } 2\text{ years} = \text{₹}6,720$<br>
+            Subtracting the two equations:
+            <div class="eq-block">
+                $$\text{SI for } (5 - 2) = 3\text{ years} = 7800 - 6720 = \text{₹}1,080$$
+                $$\text{SI for } 1\text{ year} = \frac{1080}{3} = \text{₹}360 \quad \text{(1 Mark)}$$
+            </div>
+            Therefore, $\text{SI for } 2\text{ years} = 2 \times 360 = \text{₹}720$.<br>
+            <strong>Principal ($P$):</strong> $6720 - 720 = \text{₹}6,000$. <em>(1 Mark)</em><br>
+            <strong>Rate ($R$):</strong>
+            <div class="eq-block">
+                $$R = \frac{\text{SI} \times 100}{P \times T} = \frac{360 \times 100}{6000 \times 1} = 6\% \text{ p.a.} \quad \text{(1 Mark)}$$
+            </div>
+            <div class="final-ans">Answers: Principal = ₹$6,000$ &nbsp;|&nbsp; Rate = $6\%$ per annum</div>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. In how many years will a sum of money double itself at $12\frac{1}{2}\%$ per annum simple interest?</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the Principal ($P$) = ₹$x$.<br>
+            Since the sum doubles itself, Amount ($A$) = ₹$2x$.<br>
+            Therefore, $\text{SI} = A - P = 2x - x = \text{₹}x$. <em>(1 Mark)</em><br>
+            Rate ($R$) = $12\frac{1}{2}\% = \frac{25}{2}\%$ p.a.
+            <div class="eq-block">
+                $$T = \frac{\text{SI} \times 100}{P \times R} = \frac{x \times 100}{x \times \frac{25}{2}} = \frac{100 \times 2}{25} = 4 \times 2 = 8\text{ years} \quad \text{(2 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: Time = $8$ years</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. Ananya borrowed ₹$12,000$ at $9\%$ p.a. for $3$ years $4$ months. She paid ₹$13,500$ and a wristwatch. Find the cost of the watch.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Given: $P = \text{₹}12,000$, $R = 9\%$ p.a.<br>
+            $T = 3\text{ years } 4\text{ months} = 3 + \frac{4}{12} = 3\frac{1}{3}\text{ years} = \frac{10}{3}\text{ years}$. <em>(0.5 Mark)</em>
+            <div class="eq-block">
+                $$\text{SI} = \frac{12000 \times 9 \times 10}{100 \times 3} = 120 \times 30 = \text{₹}3,600 \quad \text{(1.5 Marks)}$$
+            </div>
+            Total Amount to be repaid ($A$) = $12000 + 3600 = \text{₹}15,600$.<br>
+            Cost of the wristwatch = $\text{Total Amount} - \text{Cash Paid} = 15600 - 13500 = \text{₹}2,100$. <em>(1 Mark)</em>
+            <div class="final-ans">Answer: Cost of the wristwatch = ₹$2,100$</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. SI on a sum for $4$ years at $7\%$ p.a. is ₹$360$ more than SI on the same sum for $2\frac{1}{2}$ years at $8\%$ p.a. Find the sum.</div>
+            <div class="marks-badge">3 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the required Principal sum be ₹$P$.<br>
+            First Case: $\text{SI}_1 = \frac{P \times 7 \times 4}{100} = \frac{28P}{100}$<br>
+            Second Case: $\text{SI}_2 = \frac{P \times 8 \times 2.5}{100} = \frac{20P}{100}$ <em>(1 Mark)</em><br><br>
+            According to the problem:
+            <div class="eq-block">
+                $$\text{SI}_1 - \text{SI}_2 = 360$$
+                $$\frac{28P}{100} - \frac{20P}{100} = 360 \implies \frac{8P}{100} = 360$$
+                $$P = \frac{360 \times 100}{8} = 45 \times 100 = \text{₹}4,500 \quad \text{(2 Marks)}$$
+            </div>
+            <div class="final-ans">Answer: The required sum is ₹$4,500$</div>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C (15 Marks — 5 Marks Each)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. Mr. Sharma lent ₹$15,000$ to Kartik at $8\%$ for $3$ yrs and ₹$18,000$ to Neha at $10\%$ for $2\frac{1}{2}$ yrs. Find individual SI, total SI, and total amount.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Individual Simple Interests (3 Marks):</strong>
+            <div class="eq-block">
+                $$\text{SI from Kartik} = \frac{15000 \times 8 \times 3}{100} = 150 \times 24 = \text{₹}3,600 \quad \text{(1.5 Marks)}$$
+                $$\text{SI from Neha} = \frac{18000 \times 10 \times 5}{100 \times 2} = 90 \times 50 = \text{₹}4,500 \quad \text{(1.5 Marks)}$$
+            </div>
+            <strong>(b) Total SI and Total Amount Returned (2 Marks):</strong>
+            <div class="eq-block">
+                $$\text{Total SI Earned} = 3600 + 4500 = \text{₹}8,100 \quad \text{(1 Mark)}$$
+                $$\text{Total Principal Lent} = 15000 + 18000 = \text{₹}33,000$$
+                $$\text{Total Amount Returned} = 33000 + 8100 = \text{₹}41,100 \quad \text{(1 Mark)}$$
+            </div>
+            <div class="final-ans">Answers: (a) Kartik = ₹$3,600$, Neha = ₹$4,500$ &nbsp;|&nbsp; (b) Total SI = ₹$8,100$, Total Amount = ₹$41,100$</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. A sum of money triples itself in $16$ years. (a) Find the rate p.a., (b) In how many years will it become $5$ times itself?</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            <strong>(a) Find Rate Percent per annum (2.5 Marks):</strong><br>
+            Let Principal ($P$) = ₹$x$. Since it triples, Amount ($A$) = ₹$3x$.<br>
+            $\text{SI} = 3x - x = \text{₹}2x$, and Time ($T$) = $16$ years.
+            <div class="eq-block">
+                $$R = \frac{\text{SI} \times 100}{P \times T} = \frac{2x \times 100}{x \times 16} = \frac{200}{16} = 12.5\% \text{ (or } 12\frac{1}{2}\%\text{) p.a.}$$
+            </div>
+            <strong>(b) Time to become $5$ times itself (2.5 Marks):</strong><br>
+            New Amount ($A'$) = ₹$5x \implies \text{New SI} = 5x - x = \text{₹}4x$, Rate ($R$) = $12.5\%$ p.a.
+            <div class="eq-block">
+                $$T' = \frac{\text{SI}' \times 100}{P \times R} = \frac{4x \times 100}{x \times 12.5} = \frac{400}{12.5} = 32\text{ years}$$
+            </div>
+            <div class="final-ans">Answers: (a) Rate = $12.5\%$ per annum &nbsp;|&nbsp; (b) Time = $32$ years</div>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. Divide ₹$20,000$ into two parts so that SI on the 1st part for $2$ yrs at $6\%$ equals SI on the 2nd part for $3$ yrs at $8\%$.</div>
+            <div class="marks-badge">5 Marks</div>
+        </div>
+        <div class="sol-body">
+            <span class="sol-label">Solution:</span><br>
+            Let the first part be ₹$x$. Then the second part = ₹$(20000 - x)$. <em>(1 Mark)</em><br>
+            According to the question, $\text{SI}_1 = \text{SI}_2$:
+            <div class="eq-block">
+                $$\frac{x \times 6 \times 2}{100} = \frac{(20000 - x) \times 8 \times 3}{100} \quad \text{(1 Mark)}$$
+                $$12x = 24(20000 - x)$$
+                $$\text{Dividing both sides by } 12: \quad x = 2(20000 - x)$$
+                $$x = 40000 - 2x \implies 3x = 40000 \implies x = \text{₹}13,333.33 \text{ (or ₹}13,333\frac{1}{3}\text{)} \quad \text{(1.5 Marks)}$$
+            </div>
+            Second part = $20000 - 13333\frac{1}{3} = \text{₹}6,666\frac{2}{3}$ (or ₹$6,666.67$). <em>(0.5 Mark)</em><br><br>
+            <strong>Equal Simple Interest earned on each part (1 Mark):</strong>
+            <div class="eq-block">
+                $$\text{SI} = \frac{\frac{40000}{3} \times 6 \times 2}{100} = \frac{400 \times 12}{3} = \text{₹}1,600$$
+            </div>
+            <div class="final-ans">Answers: Parts are ₹$13,333\frac{1}{3}$ (₹$13,333.33$) and ₹$6,666\frac{2}{3}$ (₹$6,666.67$) &nbsp;|&nbsp; Equal SI = ₹$1,600$</div>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 25 (Class 7 CBSE Mathematics - The Triangle and its Properties)</title>
+    <!-- MathJax Configuration for Responsive Equations -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                linebreaks: { automatic: true, width: "container" }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+        
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 500px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 8px 5px;
+        }
+
+        .instructions {
+            margin-top: 12px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .instructions ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            text-decoration: underline;
+            font-size: 13pt;
+            background-color: #f9f9f9;
+            padding: 6px;
+            border-radius: 4px;
+        }
+
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+        }
+
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .q-left {
+            display: flex;
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .q-num {
+            font-weight: bold;
+            width: 38px;
+            flex-shrink: 0;
+        }
+
+        .q-content {
+            flex-grow: 1;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+
+        .sub-question {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        .diagram-box {
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        mjx-container {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .q-num {
+                width: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+            }
+            .section-header {
+                background-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Institute Watermark -->
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark" onerror="this.style.display='none'">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">MINOR TEST - 25</div>
+        <div class="exam-details">
+            <span>Class: Class 7 (CBSE)</span>
+            <span>Subject: Mathematics (The Triangle and its Properties)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions (NCERT / CBSE Curriculum Standard):</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The question paper is divided into three sections: <strong>Section A</strong> (10 Marks), <strong>Section B</strong> (15 Marks), and <strong>Section C</strong> (15 Marks).</li>
+                <li>State the geometric properties clearly (e.g., <em>Angle Sum Property, Exterior Angle Property, Pythagoras Property, Triangle Inequality</em>) in every solution.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Section A: 5 Questions x 2 Marks = 10 Marks -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Very Short Answer Type Questions — 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q1.</div>
+            <div class="q-content">
+                In $\triangle PQR$, $D$ is the mid-point of side $\overline{QR}$ and $PM \perp QR$.
+                <div class="sub-question">(a) What is $\overline{PM}$ called?</div>
+                <div class="sub-question">(b) What is $\overline{PD}$ called? Is $QM = MR$?</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q2.</div>
+            <div class="q-content">
+                Find the value of the unknown exterior angle $x$ if the two interior opposite angles of a triangle are $55^\circ$ and $65^\circ$. State the property used.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q3.</div>
+            <div class="q-content">
+                Is it possible to have a triangle with sides of lengths $3\text{ cm}$, $6\text{ cm}$, and $7\text{ cm}$? Justify your answer using the triangle inequality property.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q4.</div>
+            <div class="q-content">
+                Find the value of $x$ in an isosceles triangle where the vertical angle is $100^\circ$ and each of the two equal base angles is $x$.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q5.</div>
+            <div class="q-content">
+                $\triangle ABC$ is right-angled at $C$. If $AC = 5\text{ cm}$ and $BC = 12\text{ cm}$, find the length of the hypotenuse $AB$.
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- Section B: 5 Questions x 3 Marks = 15 Marks -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type Questions — 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q6.</div>
+            <div class="q-content">
+                In the given figure, find the values of the unknown angles $x$ and $y$:
+                <div class="diagram-box">
+                    <svg width="260" height="145" viewBox="0 0 260 145" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- Base line extended -->
+                        <line x1="25" y1="115" x2="245" y2="115" stroke="#000" stroke-width="1.8"/>
+                        <!-- Triangle sides -->
+                        <line x1="45" y1="115" x2="120" y2="25" stroke="#000" stroke-width="1.8"/>
+                        <line x1="120" y1="25" x2="180" y2="115" stroke="#000" stroke-width="1.8"/>
+                        <!-- Angle arcs & labels -->
+                        <text x="64" y="108" font-family="Times New Roman" font-size="14" font-weight="bold">50°</text>
+                        <text x="114" y="54" font-family="Times New Roman" font-size="14" font-weight="bold">x</text>
+                        <text x="155" y="108" font-family="Times New Roman" font-size="14" font-weight="bold">y</text>
+                        <text x="192" y="106" font-family="Times New Roman" font-size="14" font-weight="bold">120°</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q7.</div>
+            <div class="q-content">
+                The three angles of a triangle are in the ratio $2 : 3 : 4$. Find the measure of each angle of the triangle.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q8.</div>
+            <div class="q-content">
+                $AM$ is a median of $\triangle ABC$. Prove that:
+                $$AB + BC + CA > 2AM$$
+                <em>(Hint: Consider the sides of $\triangle ABM$ and $\triangle AMC$ separately.)</em>
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q9.</div>
+            <div class="q-content">
+                A $15\text{ m}$ long ladder reached a window $12\text{ m}$ high from the ground on placing it against a wall at a distance $a$. Find the distance of the foot of the ladder from the wall.
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q10.</div>
+            <div class="q-content">
+                Determine whether the triangle whose sides have lengths $6.5\text{ cm}$, $6\text{ cm}$, and $2.5\text{ cm}$ is a right-angled triangle. In case of a right-angled triangle, identify the right angle (opposite to the longest side).
+            </div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- Section C: 3 Questions x 5 Marks = 15 Marks -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Long Answer Type Questions — 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q11.</div>
+            <div class="q-content">
+                A tree is broken at a height of $5\text{ m}$ from the ground and its top touches the ground at a distance of $12\text{ m}$ from the base of the tree. Find the original height of the tree. (Draw a neat labelled sketch).
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q12.</div>
+            <div class="q-content">
+                Find the perimeter of a rectangle whose length is $40\text{ cm}$ and a diagonal is $41\text{ cm}$.
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-left">
+            <div class="q-num">Q13.</div>
+            <div class="q-content">
+                Answer the following questions based on triangle properties:
+                <div class="sub-question">(a) The lengths of two sides of a triangle are $12\text{ cm}$ and $15\text{ cm}$. Between what two measures should the length of the third side fall? (3 Marks)</div>
+                <div class="sub-question">(b) Find the values of $x$ and $y$ in the given figure where vertical opposite angles and linear pairs are formed: (2 Marks)</div>
+                <div class="diagram-box">
+                    <svg width="240" height="150" viewBox="0 0 240 150" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                        <!-- Extended lines at top vertex -->
+                        <line x1="85" y1="15" x2="170" y2="125" stroke="#000" stroke-width="1.8"/>
+                        <line x1="155" y1="15" x2="70" y2="125" stroke="#000" stroke-width="1.8"/>
+                        <!-- Base line -->
+                        <line x1="70" y1="125" x2="170" y2="125" stroke="#000" stroke-width="1.8"/>
+                        <!-- Labels -->
+                        <text x="114" y="34" font-family="Times New Roman" font-size="14" font-weight="bold">90°</text>
+                        <text x="115" y="72" font-family="Times New Roman" font-size="14" font-weight="bold">y</text>
+                        <text x="88" y="118" font-family="Times New Roman" font-size="14" font-weight="bold">x</text>
+                        <text x="145" y="118" font-family="Times New Roman" font-size="14" font-weight="bold">x</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>
