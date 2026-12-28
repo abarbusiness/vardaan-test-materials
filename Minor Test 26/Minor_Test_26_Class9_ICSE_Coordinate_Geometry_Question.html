@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 26 (Class 9 ICSE)</title>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                scale: 1,
+                matchFontHeight: true
+            },
+            options: {
+                enableMenu: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page {
+            size: A4;
+            margin: 18mm;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            max-width: 210mm;
+            width: 100%;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: #000;
+            background-color: #ffffff;
+            position: relative;
+        }
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            max-width: 520px;
+            opacity: 0.12;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+        .institute-name {
+            font-size: 24pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+        .exam-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px 16px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 6px 4px;
+            text-align: left;
+        }
+        .instructions {
+            margin-top: 10px;
+            font-size: 10.5pt;
+            font-style: italic;
+            text-align: left;
+        }
+        .instructions ul {
+            margin: 5px 0 0 0;
+            padding-left: 20px;
+        }
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 15px;
+            text-decoration: underline;
+            font-size: 13pt;
+            page-break-after: avoid;
+        }
+        .marks-info {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            display: block;
+            margin-top: 2px;
+            text-decoration: none;
+        }
+        .question-container {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            page-break-inside: avoid;
+        }
+        .q-num {
+            font-weight: bold;
+            min-width: 36px;
+            flex-shrink: 0;
+        }
+        .q-content {
+            flex-grow: 1;
+            min-width: 0;
+        }
+        .q-marks {
+            font-weight: bold;
+            white-space: nowrap;
+            margin-left: 10px;
+            flex-shrink: 0;
+            font-size: 11pt;
+        }
+        .sub-question {
+            margin-left: 18px;
+            margin-top: 5px;
+        }
+        .points-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(120px, 1fr));
+            gap: 6px 20px;
+            margin-top: 6px;
+            margin-left: 18px;
+        }
+        .value-table {
+            border-collapse: collapse;
+            margin: 10px 0 6px 18px;
+            width: auto;
+            min-width: 240px;
+        }
+        .value-table th, .value-table td {
+            border: 1px solid #000;
+            padding: 5px 16px;
+            text-align: center;
+        }
+        .math-chunk {
+            overflow-x: auto;
+            max-width: 100%;
+            margin: 4px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        /* Tablet responsiveness */
+        @media screen and (max-width: 900px) {
+            body {
+                padding: 24px 20px;
+                min-height: auto;
+            }
+            .institute-name {
+                font-size: 20pt;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 16px 12px;
+                font-size: 11pt;
+            }
+            .institute-name {
+                font-size: 16pt;
+                letter-spacing: 0.5px;
+            }
+            .test-name {
+                font-size: 12pt;
+            }
+            .exam-details {
+                font-size: 10pt;
+                flex-direction: column;
+                gap: 4px;
+            }
+            .question-container {
+                flex-wrap: wrap;
+                gap: 4px;
+            }
+            .q-num {
+                min-width: 28px;
+            }
+            .q-marks {
+                font-size: 10pt;
+                margin-left: auto;
+            }
+            .points-grid {
+                grid-template-columns: 1fr;
+                margin-left: 10px;
+            }
+            .sub-question {
+                margin-left: 10px;
+            }
+            .value-table {
+                margin-left: 0;
+                width: 100%;
+                min-width: 0;
+            }
+            .value-table th, .value-table td {
+                padding: 5px 8px;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: none;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">Minor Test 26 &mdash; Coordinate Geometry</div>
+        <div class="exam-details">
+            <span>Class: 9 ICSE</span>
+            <span>Subject: Mathematics</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+        <div class="instructions">
+            <strong>General Instructions:</strong>
+            <ul>
+                <li>All questions are compulsory.</li>
+                <li>The paper is divided into three sections: Section A, Section B, and Section C.</li>
+                <li>Show all necessary steps clearly. Use graph paper for graphical questions.</li>
+                <li>Write your answers neatly and legibly.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">
+        SECTION A (10 Marks)
+        <span class="marks-info">(Attempt all questions &ndash; 2 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q1.</div>
+        <div class="q-content">
+            State the quadrant or the axis on which each of the following points lies:
+            <div class="points-grid">
+                <div>(a) $A(3, -5)$</div>
+                <div>(b) $B(-4, -2)$</div>
+                <div>(c) $C(0, 6)$</div>
+                <div>(d) $D(-7, 0)$</div>
+            </div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q2.</div>
+        <div class="q-content">
+            For the point $P(-6, 8)$:
+            <div class="sub-question">(a) Write its abscissa and ordinate.</div>
+            <div class="sub-question">(b) Write its perpendicular distance from the $x$-axis and the $y$-axis.</div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q3.</div>
+        <div class="q-content">
+            In the linear equation $y = 3x + 2$:
+            <div class="sub-question">(a) Identify the independent variable and the dependent variable.</div>
+            <div class="sub-question">(b) Find the value of $y$ when $x = 4$.</div>
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q4.</div>
+        <div class="q-content">
+            Find the distance of the point $A(3, 4)$ from the origin $O(0, 0)$.
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q5.</div>
+        <div class="q-content">
+            Check whether the point $(2, 5)$ lies on the straight line $2x + y = 9$. Show your working.
+        </div>
+        <div class="q-marks">[2]</div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">
+        SECTION B (15 Marks)
+        <span class="marks-info">(Short Answer Type &ndash; 3 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q6.</div>
+        <div class="q-content">
+            Find the distance between the points $A(1, 2)$ and $B(4, 6)$ using the distance formula.
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q7.</div>
+        <div class="q-content">
+            Find the distance between the points $P(-2, 3)$ and $Q(6, 9)$ using the distance formula.
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q8.</div>
+        <div class="q-content">
+            Complete the following table of values for the linear equation $y = 2x - 1$, and write the three ordered pairs $(x, y)$:
+            <table class="value-table">
+                <tr>
+                    <th>$x$</th>
+                    <td>$0$</td>
+                    <td>$1$</td>
+                    <td>$3$</td>
+                </tr>
+                <tr>
+                    <th>$y$</th>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                </tr>
+            </table>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q9.</div>
+        <div class="q-content">
+            Find the coordinates of the points where the line $x + 2y = 6$ intersects:
+            <div class="sub-question">(a) the $x$-axis</div>
+            <div class="sub-question">(b) the $y$-axis</div>
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q10.</div>
+        <div class="q-content">
+            Show that the points $A(0, 0)$, $B(3, 0)$, and $C(0, 4)$ form a right-angled triangle.
+        </div>
+        <div class="q-marks">[3]</div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">
+        SECTION C (15 Marks)
+        <span class="marks-info">(Long Answer Type &ndash; 5 Marks Each)</span>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q11.</div>
+        <div class="q-content">
+            Solve the following pair of simultaneous linear equations graphically:
+            <div class="sub-question">$x + y = 5$</div>
+            <div class="sub-question">$x - y = 1$</div>
+            <div style="margin-top: 6px;">Prepare a table of at least three points for each equation, draw both lines on the same graph paper, and state the coordinates of their point of intersection.</div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q12.</div>
+        <div class="q-content">
+            Prove that the triangle with vertices $A(0, 2)$, $B(3, 6)$, and $C(6, 2)$ is an isosceles triangle. Also, find its perimeter.
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="question-container">
+        <div class="q-num">Q13.</div>
+        <div class="q-content">
+            Draw the graph of the linear equation $2x + y = 4$.
+            <div class="sub-question">(a) Prepare a table of at least three points for the equation.</div>
+            <div class="sub-question">(b) Write the coordinates of the points $A$ and $B$ where the line cuts the $x$-axis and $y$-axis respectively.</div>
+            <div class="sub-question">(c) Find the area of $	riangle AOB$ formed by the line and the coordinate axes (where $O$ is the origin).</div>
+        </div>
+        <div class="q-marks">[5]</div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>

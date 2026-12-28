@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardaan Learning Institute - Minor Test 26 (Detailed Solutions)</title>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            chtml: {
+                displayAlign: 'left',
+                linebreaks: { automatic: true, width: "container" }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @page { size: A4; margin: 18mm; }
+        * { box-sizing: border-box; }
+        body {
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+            line-height: 1.55;
+            color: #111;
+            background-color: #ffffff;
+            position: relative;
+        }
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            max-width: 550px;
+            opacity: 0.10;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+        .institute-name {
+            font-size: 22pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+        .test-name {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #1b5e20;
+            text-decoration: underline;
+        }
+        .exam-details {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 11pt;
+            border-top: 1px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 6px 0;
+        }
+        .section-header {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 14px;
+            font-size: 13pt;
+            background-color: #f4f4f4;
+            border-top: 1.5px solid #000;
+            border-bottom: 1.5px solid #000;
+            padding: 5px 8px;
+        }
+        .solution-card {
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px dashed #999;
+        }
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: bold;
+            background-color: #fafafa;
+            padding: 8px 10px;
+            border-left: 4px solid #222;
+            margin-bottom: 8px;
+        }
+        .q-text {
+            flex-grow: 1;
+            min-width: 0;
+        }
+        .marks-badge {
+            flex-shrink: 0;
+            white-space: nowrap;
+            font-size: 10.5pt;
+            font-weight: bold;
+            background-color: #e8f5e9;
+            color: #1b5e20;
+            border: 1px solid #1b5e20;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .ans-body {
+            padding-left: 12px;
+        }
+        .ans-label {
+            font-weight: bold;
+            color: #1b5e20;
+            text-decoration: underline;
+            margin-bottom: 4px;
+            display: inline-block;
+        }
+        .math-chunk {
+            margin: 6px 0;
+            padding: 6px 10px;
+            background-color: #f9fbf9;
+            border-left: 3px solid #2e7d32;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        .final-ans {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 4px 10px;
+            background-color: #e8f5e9;
+            border: 1px solid #2e7d32;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #1b5e20;
+        }
+        table.diff-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+            font-size: 11pt;
+        }
+        table.diff-table th, table.diff-table td {
+            border: 1px solid #333;
+            padding: 6px 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+        table.diff-table th {
+            background-color: #efefef;
+        }
+        .ans-body ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+        .footer {
+            margin-top: 35px;
+            text-align: center;
+            font-size: 10pt;
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+        }
+
+        /* Tablet Responsive */
+        @media screen and (max-width: 1024px) {
+            body { padding: 12mm; }
+        }
+
+        /* Mobile Responsive + Equation Chunking */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 14px 12px;
+                font-size: 11pt;
+            }
+            .institute-name { font-size: 16pt; }
+            .test-name { font-size: 12pt; }
+            .exam-details {
+                flex-direction: column;
+                align-items: flex-start;
+                font-size: 10pt;
+            }
+            .q-header {
+                flex-direction: row;
+                padding: 6px 8px;
+                gap: 8px;
+            }
+            .marks-badge {
+                font-size: 9.5pt;
+                padding: 2px 6px;
+            }
+            .ans-body {
+                padding-left: 4px;
+            }
+            .math-chunk {
+                padding: 6px 8px;
+                font-size: 10.5pt;
+            }
+            table.diff-table {
+                font-size: 10pt;
+            }
+        }
+
+        @media print {
+            body {
+                width: 100%;
+                max-width: none;
+                margin: 0;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .solution-card {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="https://res.cloudinary.com/dxwszplz7/image/upload/v1765105606/VARDAAN_watermark_jxdqqb.jpg" alt="Watermark" class="watermark">
+
+    <div class="header">
+        <h1 class="institute-name">VARDAAN LEARNING INSTITUTE</h1>
+        <div class="test-name">DETAILED SOLUTION KEY – Minor Test 26</div>
+        <div class="exam-details">
+            <span>Class: 9 CBSE</span>
+            <span>Subject: Science (Sound; Work, Energy & Power)</span>
+            <span>Time: 1 Hour</span>
+            <span>Max. Marks: 40</span>
+        </div>
+    </div>
+
+    <!-- SECTION A -->
+    <div class="section-header">SECTION A (10 Marks – 2 Marks Each)</div>
+
+    <!-- Q1 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q1. Define Work in science. Write its mathematical formula and SI unit.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <ul>
+                <li><strong>Definition:</strong> In science, work is said to be done when a force acts on an object and displaces it in the direction of the force.</li>
+                <li><strong>Formula:</strong>
+                    <div class="math-chunk">
+                        $$W = F \times s$$
+                    </div>
+                    where $W$ = Work done, $F$ = Force applied, and $s$ = Displacement.
+                </li>
+                <li><strong>SI Unit:</strong> Joule ($\text{J}$) or Newton-metre ($\text{N}\cdot\text{m}$).</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q2. Define Frequency and Time Period of a sound wave. Write the relation between them.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <ul>
+                <li><strong>Frequency ($\nu$):</strong> The number of complete oscillations (vibrations) per unit time is called frequency. Its SI unit is Hertz ($\text{Hz}$).</li>
+                <li><strong>Time Period ($T$):</strong> The time taken by two consecutive compressions or rarefactions to cross a fixed point (or time taken for one complete oscillation) is called time period. Its SI unit is second ($\text{s}$).</li>
+                <li><strong>Relation:</strong>
+                    <div class="math-chunk">
+                        $$\nu = \frac{1}{T}$$
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q3. Write the mathematical formulas for Kinetic Energy and Potential Energy of an object of mass $m$.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <ul>
+                <li><strong>Kinetic Energy ($E_k$):</strong>
+                    <div class="math-chunk">
+                        $$E_k = \frac{1}{2}mv^2$$
+                    </div>
+                    (where $m$ = mass of the object, $v$ = velocity of the object)
+                </li>
+                <li><strong>Potential Energy ($E_p$):</strong>
+                    <div class="math-chunk">
+                        $$E_p = mgh$$
+                    </div>
+                    (where $m$ = mass, $g$ = acceleration due to gravity, $h$ = height)
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q4. What is an Echo? What is the minimum distance required from a reflecting surface to hear a distinct echo in air (at $22^\circ\text{C}$)?</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <ul>
+                <li><strong>Echo:</strong> The repetition of sound caused by the reflection of sound waves from a hard reflecting surface (like a cliff or tall building) is called an echo.</li>
+                <li><strong>Minimum Distance:</strong> The minimum distance required to hear a distinct echo in air at $22^\circ\text{C}$ is <strong>$17.2\text{ m}$</strong>.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q5. Define Power and 1 Watt.</div>
+            <div class="marks-badge">[2 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <ul>
+                <li><strong>Power:</strong> Power is defined as the rate of doing work (or the rate of transfer of energy).
+                    <div class="math-chunk">
+                        $$P = \frac{W}{t}$$
+                    </div>
+                </li>
+                <li><strong>1 Watt:</strong> Power is said to be $1\text{ Watt}$ when $1\text{ Joule}$ of work is done in $1\text{ second}$.
+                    <div class="math-chunk">
+                        $$1\text{ W} = \frac{1\text{ J}}{1\text{ s}}$$
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION B -->
+    <div class="section-header">SECTION B (15 Marks – 3 Marks Each)</div>
+
+    <!-- Q6 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q6. A boy pushes a box with a constant force of $20\text{ N}$ and moves it through a distance of $5\text{ m}$ in the direction of the force. Calculate the work done by the boy.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>Given:</strong></p>
+            <ul>
+                <li>Force ($F$) = $20\text{ N}$</li>
+                <li>Displacement ($s$) = $5\text{ m}$</li>
+            </ul>
+            <p><strong>Formula & Calculation:</strong></p>
+            <div class="math-chunk">
+                $$\begin{aligned}
+                W &= F \times s \\[4pt]
+                W &= 20\text{ N} \times 5\text{ m} \\[4pt]
+                W &= 100\text{ J}
+                \end{aligned}$$
+            </div>
+            <div class="final-ans">Answer: Work done by the boy = $100\text{ J}$</div>
+        </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q7. Write any three simple differences between Pitch and Loudness of a sound.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <table class="diff-table">
+                <thead>
+                    <tr>
+                        <th>Basis</th>
+                        <th>Pitch</th>
+                        <th>Loudness</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Meaning</strong></td>
+                        <td>It tells how shrill or flat (grave) a sound is.</td>
+                        <td>It tells how loud or soft a sound is.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Depends on</strong></td>
+                        <td>It depends on the <strong>frequency</strong> of the sound wave.</td>
+                        <td>It depends on the <strong>amplitude</strong> of the sound wave.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Example</strong></td>
+                        <td>A whistle or bird's chirp has high pitch; a drum has low pitch.</td>
+                        <td>Shouting has high loudness; whispering has low loudness.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q8. Find the Potential Energy of a bag of mass $10\text{ kg}$ raised to a height of $5\text{ m}$ above the ground. (Take $g = 10\text{ m/s}^2$)</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>Given:</strong></p>
+            <ul>
+                <li>Mass ($m$) = $10\text{ kg}$</li>
+                <li>Height ($h$) = $5\text{ m}$</li>
+                <li>Acceleration due to gravity ($g$) = $10\text{ m/s}^2$</li>
+            </ul>
+            <p><strong>Formula & Calculation:</strong></p>
+            <div class="math-chunk">
+                $$\begin{aligned}
+                E_p &= m \times g \times h \\[4pt]
+                E_p &= 10 \times 10 \times 5 \\[4pt]
+                E_p &= 500\text{ J}
+                \end{aligned}$$
+            </div>
+            <div class="final-ans">Answer: Potential Energy of the bag = $500\text{ J}$</div>
+        </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q9. A sound wave has a frequency of $500\text{ Hz}$ and a wavelength of $0.6\text{ m}$. Calculate the speed of the sound wave.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>Given:</strong></p>
+            <ul>
+                <li>Frequency ($\nu$) = $500\text{ Hz}$</li>
+                <li>Wavelength ($\lambda$) = $0.6\text{ m}$</li>
+            </ul>
+            <p><strong>Formula & Calculation:</strong></p>
+            <div class="math-chunk">
+                $$\begin{aligned}
+                v &= \lambda \times \nu \\[4pt]
+                v &= 0.6 \times 500 \\[4pt]
+                v &= 300\text{ m/s}
+                \end{aligned}$$
+            </div>
+            <div class="final-ans">Answer: Speed of the sound wave = $300\text{ m/s}$</div>
+        </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q10. What is Reverberation? Write any two simple ways to reduce excessive reverberation in an auditorium or cinema hall.</div>
+            <div class="marks-badge">[3 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>Reverberation:</strong> The persistence of sound in a big hall due to repeated reflections from the walls, ceiling, and floor is called reverberation.</p>
+            <p><strong>Two ways to reduce reverberation:</strong></p>
+            <ul>
+                <li>Covering the roof and walls of the auditorium with sound-absorbent materials like compressed fibreboard, rough plaster, or heavy draperies (curtains).</li>
+                <li>Using cushioned seats made of sound-absorbing fabric.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION C -->
+    <div class="section-header">SECTION C (15 Marks – 5 Marks Each)</div>
+
+    <!-- Q11 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q11. (a) State the Law of Conservation of Energy. (2 Marks)<br>(b) Calculate the Kinetic Energy of an object of mass $4\text{ kg}$ moving with a uniform velocity of $5\text{ m/s}$. (3 Marks)</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>(a) Law of Conservation of Energy (2 Marks):</strong><br>
+            Energy can neither be created nor be destroyed; it can only be converted from one form to another. The total energy before and after any transformation always remains constant.</p>
+
+            <p><strong>(b) Numerical Calculation (3 Marks):</strong></p>
+            <ul>
+                <li>Mass ($m$) = $4\text{ kg}$</li>
+                <li>Velocity ($v$) = $5\text{ m/s}$</li>
+            </ul>
+            <div class="math-chunk">
+                $$\begin{aligned}
+                E_k &= \frac{1}{2} m v^2 \\[6pt]
+                E_k &= \frac{1}{2} \times 4 \times (5)^2 \\[6pt]
+                E_k &= 2 \times 25 \\[4pt]
+                E_k &= 50\text{ J}
+                \end{aligned}$$
+            </div>
+            <div class="final-ans">Answer: Kinetic Energy = $50\text{ J}$</div>
+        </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q12. (a) Why is sound called a longitudinal wave? Define Compression and Rarefaction. (3 Marks)<br>(b) What is the audible range of hearing for normal human beings? Define Infrasound and Ultrasound. (2 Marks)</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>(a) Longitudinal Wave, Compression & Rarefaction (3 Marks):</strong></p>
+            <ul>
+                <li><strong>Why longitudinal:</strong> Sound is called a longitudinal wave because the particles of the medium vibrate <strong>back and forth parallel</strong> to the direction in which the sound wave travels.</li>
+                <li><strong>Compression:</strong> A region in a longitudinal wave where the particles of the medium are crowded together, creating <strong>high pressure and high density</strong>.</li>
+                <li><strong>Rarefaction:</strong> A region in a longitudinal wave where the particles of the medium are spread apart, creating <strong>low pressure and low density</strong>.</li>
+            </ul>
+
+            <p><strong>(b) Range of Hearing (2 Marks):</strong></p>
+            <ul>
+                <li><strong>Audible Range for Humans:</strong> $20\text{ Hz}$ to $20,000\text{ Hz}$ ($20\text{ kHz}$).</li>
+                <li><strong>Infrasound:</strong> Sound waves with frequencies <strong>less than $20\text{ Hz}$</strong>.</li>
+                <li><strong>Ultrasound:</strong> Sound waves with frequencies <strong>greater than $20,000\text{ Hz}$ ($20\text{ kHz}$)</strong>.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="solution-card">
+        <div class="q-header">
+            <div class="q-text">Q13. (a) State the two necessary conditions for work to be done in science. Give one simple example of zero work. (3 Marks)<br>(b) Write any two practical uses of Ultrasound. (2 Marks)</div>
+            <div class="marks-badge">[5 Marks]</div>
+        </div>
+        <div class="ans-body">
+            <span class="ans-label">Solution:</span>
+            <p><strong>(a) Conditions for Work & Zero Work (3 Marks):</strong></p>
+            <ul>
+                <li><strong>Condition 1:</strong> A force must act on the object ($F \neq 0$).</li>
+                <li><strong>Condition 2:</strong> The object must be displaced ($s \neq 0$) in the direction of the force (or have a component of displacement along the force).</li>
+                <li><strong>Example of Zero Work:</strong> Pushing a rigid wall that does not move (displacement $s = 0$, so $W = 0$), <em>or</em> a coolie walking horizontally while carrying a load on his head (force is perpendicular to displacement).</li>
+            </ul>
+
+            <p><strong>(b) Two Practical Uses of Ultrasound (2 Marks):</strong></p>
+            <ul>
+                <li><strong>Medical imaging (Ultrasonography):</strong> Used to examine internal organs (like liver, kidney, heart) and monitor the growth of a foetus.</li>
+                <li><strong>Detecting cracks in metal blocks:</strong> Used in industries to find hidden cracks and flaws inside large metal structures without damaging them.</li>
+                <li><em>(Other valid NCERT points: Cleaning hard-to-reach parts, Echocardiography, breaking kidney stones into fine grains.)</em></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">Created by Team Vardaan</div>
+</body>
+</html>
